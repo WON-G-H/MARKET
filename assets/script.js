@@ -256,7 +256,7 @@ function cardNews(){
   `<div class="cn-stage"><div class="cn-export"><span class="cn-export-status" role="status" aria-live="polite"></span><button type="button" data-cn-download data-cn-count="${news.cards.length}" ${cardNewsExporting?'disabled':''} aria-label="선택한 ${unit} 카드 전체 ZIP 다운로드">${cardNewsExporting?'이미지 생성 중…':`전체 이미지 다운로드 (${news.cards.length}장) ↓`}</button></div><article class="cn-card cn-kind-${esc(card.kind)}" aria-label="${number} / ${total}"><div class="cn-top"><span class="cn-mark">${esc(card.eyebrow)}</span><span>${number} / ${total}</span></div><h2>${esc(card.title)}</h2>${card.summary?`<section class="cn-summary"><span>핵심</span><p>${esc(card.summary)}</p></section>`:''}${rows?`<div class="cn-evidence"><div class="cn-evidence-head"><span>항목</span><span>내용</span></div>${rows}</div>`:''}<div class="cn-foot"><span>${esc(card.source)} · ${esc(card.sourceDate)}</span><button ${source}>원문 보기 ↗</button></div></article>`+
   `<div class="cn-controls"><button data-cn-page="${cardNewsPage-1}" ${cardNewsPage===0?'disabled':''}>← 이전 장</button><span>${number} / ${total}</span><button data-cn-page="${cardNewsPage+1}" ${cardNewsPage===news.cards.length-1?'disabled':''}>다음 장 →</button></div></div></div>`;
 }
-const renders={heatmap:()=>window.MarketHeatmap.render(),dashboard:()=>dashboard().replace('<div class="dashboard-report">',weeklySummary()+'<div class="dashboard-report">'),daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea,ideas,portfolio,calendar:macroCalendar,cardnews:cardNews};
+const renders={quant:()=>window.MarketQuant.render(),heatmap:()=>window.MarketHeatmap.render(),dashboard:()=>dashboard().replace('<div class="dashboard-report">',weeklySummary()+'<div class="dashboard-report">'),daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea,ideas,portfolio,calendar:macroCalendar,cardnews:cardNews};
 function show(view,push=true,render=renders[view]){nav.forEach(n=>n.classList.toggle('active',n.dataset.view===(view==='macro-reports'?'macro-events':view)));content.innerHTML=render();content.dataset.view=view;bind();window.scrollTo(0,0);if(push)location.hash=view}
 
 function setCardNewsPage(page){
@@ -314,7 +314,7 @@ function bindReader(){
  });
  bindCardNews();
 }
-function bind(){bindReader();bindMacroTraderFilters();if(content.querySelectorAll("[data-hm-market]").length)window.MarketHeatmap.bind(content);content.querySelectorAll("[data-week]").forEach(b=>b.onclick=()=>showWeek(b.dataset.week));content.querySelectorAll("[data-hypothesis]").forEach(b=>b.onclick=e=>{e.preventDefault();document.getElementById(b.dataset.hypothesis)?.scrollIntoView({behavior:"smooth"})});content.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>show(b.dataset.jump));content.querySelectorAll('[data-log]').forEach(b=>b.onclick=()=>{content.innerHTML=dailyDetail(b.dataset.log);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-idea]').forEach(b=>b.onclick=()=>{content.innerHTML=ideaDetail(b.dataset.idea);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{content.innerHTML=ideas(b.dataset.filter);bind()});content.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>{const dialog=document.getElementById('eventDialog'),detail=document.getElementById('eventDetail');detail.innerHTML=eventDetail(b.dataset.event);dialog.showModal()});content.querySelectorAll('[data-dialog-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());content.querySelectorAll('[data-cal-shift]').forEach(b=>b.onclick=()=>{const [y,m]=calendarMonth.split('-').map(Number),d=new Date(y,m-1+Number(b.dataset.calShift),1);calendarMonth=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;content.innerHTML=macroCalendar();bind()});content.querySelectorAll('[data-cal-today]').forEach(b=>b.onclick=()=>{calendarMonth=data.calendar.today.slice(0,7);content.innerHTML=macroCalendar();bind()})}
+function bind(){bindReader();bindMacroTraderFilters();window.MarketQuant?.bind(content);if(content.querySelectorAll("[data-hm-market]").length)window.MarketHeatmap.bind(content);content.querySelectorAll("[data-week]").forEach(b=>b.onclick=()=>showWeek(b.dataset.week));content.querySelectorAll("[data-hypothesis]").forEach(b=>b.onclick=e=>{e.preventDefault();document.getElementById(b.dataset.hypothesis)?.scrollIntoView({behavior:"smooth"})});content.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>show(b.dataset.jump));content.querySelectorAll('[data-log]').forEach(b=>b.onclick=()=>{content.innerHTML=dailyDetail(b.dataset.log);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-idea]').forEach(b=>b.onclick=()=>{content.innerHTML=ideaDetail(b.dataset.idea);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{content.innerHTML=ideas(b.dataset.filter);bind()});content.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>{const dialog=document.getElementById('eventDialog'),detail=document.getElementById('eventDetail');detail.innerHTML=eventDetail(b.dataset.event);dialog.showModal()});content.querySelectorAll('[data-dialog-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());content.querySelectorAll('[data-cal-shift]').forEach(b=>b.onclick=()=>{const [y,m]=calendarMonth.split('-').map(Number),d=new Date(y,m-1+Number(b.dataset.calShift),1);calendarMonth=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;content.innerHTML=macroCalendar();bind()});content.querySelectorAll('[data-cal-today]').forEach(b=>b.onclick=()=>{calendarMonth=data.calendar.today.slice(0,7);content.innerHTML=macroCalendar();bind()})}
 
 const viewPicker=document.getElementById('viewMode');
 let viewMode='auto';try{viewMode=localStorage.getItem('market-ledger-view')||'auto';}catch{}
@@ -332,6 +332,10 @@ nav.forEach(n=>n.onclick=()=>{show(n.dataset.view);document.getElementById('side
 function showWeek(id,push=true){nav.forEach(n=>n.classList.toggle('active',n.dataset.view==='weekly'));content.innerHTML=weeklyDetail(id);content.dataset.view='weekly';content.dataset.week=id;bind();window.scrollTo(0,0);if(push)location.hash='weekly/'+id}
 function route(){
  const hash=location.hash.slice(1);
+ if(hash.startsWith('quant?')){
+  show('quant',false,()=>window.MarketQuant.render(hash.slice('quant?'.length)));
+  return;
+ }
  if(hash.startsWith('macro-trader/')){
   let id;
   try{id=decodeURIComponent(hash.slice('macro-trader/'.length))}catch{id=''}
@@ -386,8 +390,10 @@ globalSearch.addEventListener('input',event=>{
  const weeklyMatch=item=>JSON.stringify(item,(key,value)=>['ideaUpdates','ideaIds','validation','comparison','migrationNote'].includes(key)?undefined:value).toLowerCase().includes(q);
  const logs=data.daily.filter(match),weeks=data.weekly.filter(weeklyMatch),mrs=data.macroReports.filter(match),mes=data.macroEvents.filter(match);
  const posts=data.macroTrader.filter(entry=>matchMacroTrader(entry,q)),ds=data.decisions.filter(match),es=data.calendar.events.filter(match);
- const count=logs.length+weeks.length+mrs.length+mes.length+posts.length+ds.length+es.length;
+ const quantRows=window.MarketQuant?.search(q)||[];
+ const count=logs.length+weeks.length+mrs.length+mes.length+posts.length+ds.length+es.length+quantRows.length;
  content.innerHTML=head('SEARCH','검색 결과',description,count+' RESULTS')
+  +(quantRows.length?'<h2>Quant</h2><div class="archive">'+quantRows.map(row=>'<a class="archive-row" href="'+esc(row.url)+'"><span><b>'+esc(row.title)+'</b><small>'+esc(row.summary)+'</small></span></a>').join('')+'</div>':'')
   +(mes.length?'<h2>Macro Casebook</h2>'+window.MacroEvents.rows(mes):'')
   +(posts.length?'<h2>Macro Trader</h2><div class="archive">'+macroTraderRows(posts)+'</div>':'')
   +(logs.length?'<h2>Daily</h2>'+dailyArchive(logs):'')
