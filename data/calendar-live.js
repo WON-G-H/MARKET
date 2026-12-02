@@ -1,7 +1,7 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-11-30T15:07:01.357519+00:00",
-  "today": "2026-12-01",
+  "checkedAt": "2026-12-02T14:35:21.571275+00:00",
+  "today": "2026-12-02",
   "status": "partial",
   "sources": {
     "bea": {
@@ -15,7 +15,7 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "3f8adce49960c56de7e1424a6a6461218d86a8e209ab312ca4e0db840b91921f",
+      "sha256": "b9b050aafc7dbb08611b98d8e5e40fcdcb8e61f1f3b328e91e6a3e66b4b76b48",
       "events": 3
     },
     "te": {
@@ -2889,7 +2889,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-01",
       "scheduledAt": "2026-12-01T15:00:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "55.5",
       "consensus": "확인 필요",
@@ -2923,7 +2923,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-01",
       "scheduledAt": "2026-12-01T15:00:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "7.523M",
       "consensus": "확인 필요",

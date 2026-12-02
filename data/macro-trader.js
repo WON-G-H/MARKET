@@ -335,3 +335,97 @@ window.MARKET_LEDGER.macroTrader.items.push({
   "originalEncodingNote": "사용자가 제공한 본문 전체·강조·인용문과 출처를 보존. original은 HTML 문자 표기만 해독했다. 4142%는 원문대로 유지하며 해석상 한계를 별도 명시. 사진 캡션은 intake에 보관."
 });
 window.MARKET_LEDGER.macroTrader.updatedAt="2026-11-30";
+
+window.MARKET_LEDGER.macroTrader.items.push({
+  "id": "2026-12-01-korea-exports-equity-divergence",
+  "date": "2026-12-01",
+  "time": "14:15",
+  "originalTitle": "제목 미기재 · 제공 영문 발췌",
+  "title": "한국 수출의 강세와 코스피 조정의 엇갈림",
+  "topic": "한국시장·수출",
+  "tags": [
+    "수출",
+    "코스피",
+    "실물과 주가"
+  ],
+  "summary": "강해지는 수출 지표와 두 달간 주가 하락을 대비한 영문 사진 캡션이다.",
+  "points": [
+    {
+      "title": "실물과 가격의 시차",
+      "text": "명목 수출 호조와 주가의 기대·할인율·수급은 동시에 다른 방향을 보일 수 있다는 관찰이다."
+    }
+  ],
+  "limits": "사진·전체 기사·하락률 산출표는 제공되지 않았다. ‘2008년 이후 최대2개월 하락’과4개월 연속 가속은 원문 주장으로 보존했으며 지수 빈티지·비교기간을 독립 재현하지 않았다. 수출100.2%는 산업통상부로 확인했다.",
+  "source": "Macro Trader 제공 영문 발췌 · 인용 원출처 미기재",
+  "originalRaw": "***The fundamentals for South Korea’s economy are strengthening, which is creating a stark contrast with the sustained slide in the benchmark Kospi index of equities.&#x20;**&#x4E;ovember exports soared more than 100% from a year ago, accelerating for a fourth-straight month, while stocks just completed their biggest 2-month drop since 2008.*",
+  "original": "***The fundamentals for South Korea’s economy are strengthening, which is creating a stark contrast with the sustained slide in the benchmark Kospi index of equities. **November exports soared more than 100% from a year ago, accelerating for a fourth-straight month, while stocks just completed their biggest 2-month drop since 2008.*",
+  "recordedAt": "2026-12-02",
+  "originalEncodingNote": "제공된 본문 전체를 보존. original에는 HTML 문자 표기만 해독했다. 짧은 사진 캡션은 전체 기사로 확대하지 않았으며 실제 이미지·서한PDF는 미제공."
+});
+
+window.MARKET_LEDGER.macroTrader.items.push({
+  "id": "2026-12-02-warren-buffett-passing",
+  "date": "2026-12-02",
+  "time": "08:18",
+  "originalTitle": "제목 미기재 · 제공 영문 발췌",
+  "title": "워런 버핏 별세 공표 · 영문 발췌 보관",
+  "topic": "투자사·인물",
+  "tags": [
+    "워런 버핏",
+    "Berkshire",
+    "원문 발췌"
+  ],
+  "summary": "Berkshire가 미국1일 명예회장의96세 별세를 발표한 사실을 제공 영문과 함께 보관한다.",
+  "points": [
+    {
+      "title": "공식 발표와 확인 범위",
+      "text": "Berkshire 공식12/1 발표로 사망 사실·나이를 대조했다. 사인은 추정하지 않으며 주가·시장 충격은 별도 근거가 없다."
+    }
+  ],
+  "limits": "원출처가 적히지 않은 짧은 영문 발췌다. 사진과 게시물의 Warren Buffett Letters.pdf 실제 파일은 제공되지 않아 읽거나 요약하지 않았다.",
+  "source": "Macro Trader 제공 영문 발췌 · Berkshire 공식 발표로 사실 대조",
+  "originalRaw": "Warren Buffett, the superstar investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. Berkshire Hathaway announced his death without citing a cause.",
+  "original": "Warren Buffett, the superstar investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. Berkshire Hathaway announced his death without citing a cause.",
+  "recordedAt": "2026-12-02",
+  "originalEncodingNote": "제공된 본문 전체를 보존. original에는 HTML 문자 표기만 해독했다. 짧은 사진 캡션은 전체 기사로 확대하지 않았으며 실제 이미지·서한PDF는 미제공."
+});
+
+window.MARKET_LEDGER.macroTrader.items.push({
+  "id": "2026-12-02-fed-options-cuts-2027",
+  "date": "2026-12-02",
+  "time": "09:53",
+  "originalTitle": "Fed Policy: Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+  "title": "단기 인상 전망 속 먼 구간의 인하 헤지",
+  "topic": "금리·파생상품",
+  "tags": [
+    "SOFR",
+    "연준",
+    "인상",
+    "인하 헤지",
+    "옵션 만기",
+    "꼬리위험"
+  ],
+  "summary": "단기 인상 기대와2027년 이후 인하 위험에 대비하는 옵션 거래가 공존한다. 포지션의 비대칭 보상과 시장 전체 전망을 구분한다.",
+  "points": [
+    {
+      "title": "계약 수와 프리미엄",
+      "text": "약27만계약·4천만달러는 제공 글의 거래 규모와 프리미엄이다. 투자자 수·명목 원금·인하 확률이 아니다."
+    },
+    {
+      "title": "옵션 만기와 기초의 차이",
+      "text": "Bloomberg 재게재 기사에는2027년6월 옵션 만기와2028년6월 SOFR 선물 기초인 mid-curve call spread로 설명돼 있다. 실제 인하 전에 기대 변화로 평가손익이 생길 수 있다."
+    },
+    {
+      "title": "동결 주장과 기준 전망",
+      "text": "Apollo의 동결 의견은 기관 해석이며 연준 결정이 아니다. 인상 뒤 침체에 대비하는 거래는 당장 인하가 시장 컨센서스라는 뜻이 아니다."
+    }
+  ],
+  "limits": "Bloomberg의 Mint 재게재 본문과 거래 구조를 대조했다. 거래소 주문·장부·주체·전체 헤지 포트폴리오는 직접 확보하지 못했다. 프리미엄을 전체 위험이나 확정 이익으로 쓰지 않으며 SOFR 선물과 정책금리도 완전히 같은 수치가 아니다.",
+  "source": "Bloomberg",
+  "originalRaw": "**Fed Policy: Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027**\n\n트레이더들이 향후 몇 달간의 금리 인상 기대를 굳히고 있는 와중에도, 연준이 이르면 1년 뒤 인하로 방향을 틀 경우 큰 수익을 내는 대규모 포지션이 옵션시장에서 쌓이고 있다.\n\n연준이 인플레이션 억제에 주력하다 경제 성장에 타격을 줘 급격한 정책 전환에 나서야 하는 상황에 대비하려는 베팅이 최근 몇 주간 폭발적으로 늘었다. 경제 성장의 핵심 동력인 인공지능(AI) 투자 붐에 대한 의구심이 커진 것도 경제 전망을 둘러싼 불안을 키우고 있다.\n\n이 같은 대규모 거래는 담보부 익일물 금리(SOFR) 연계 파생상품 시장에서 이뤄졌다. 해당 옵션 포지션은 27만 계약으로 불어났으며 계약 가격인 프리미엄 기준으로는 약 4,000만 달러에 해당한다.\n\n컨스티튜션 캐피탈의 금리 데스크 헤드 Jeff Schuh는 “메시지는 매우 명확하다”며 “트레이더들은 연준이 보다 공격적으로 금리 인하로 전환할 가능성에 대비하기 위해 계속 비용을 지불하고 있다는 것”이라고 말했다.\n\n이 같은 대규모 포지션은 단기 금리 전망과는 정반대 방향을 가리키고 있다. 금리 선물시장에는 연준이 다음 주 통화정책회의에서 현재 3.75~4%인 기준금리를 25bp 인상할 가능성이 완전히 반영돼 있다. 이어 내년 중반까지 2~3차례 추가 인상이 이뤄져 정책금리가 약 4.75%에서 정점을 찍을 것으로 보고 있다.\n\n지난 9월 시작된 이번 긴축 사이클은 수년간 연준 목표치를 웃돌아 온 인플레이션을 잡기 위해 불가피한 조치로 여겨진다. 그러나 최근 급부상한 SOFR 옵션 베팅은 금리 인상이 경제에 지나친 충격을 줘 연준이 결국 피봇(정책 전환)에 나서야만 하고, 2028년까지 기준금리가 3% 수준으로 내려가는 상황에 대비한 헤지다.\n\n아폴로 글로벌 매니지먼트의 수석 이코노미스트 Torsten Slok은 보고서에서 연준은 성장에 타격을 줄 수 있는 “큰 실수”를 피하기 위해 다음 주 회의에서 금리를 동결해야 한다고 주장했다.\n\n- Bloomberg.",
+  "original": "**Fed Policy: Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027**\n\n트레이더들이 향후 몇 달간의 금리 인상 기대를 굳히고 있는 와중에도, 연준이 이르면 1년 뒤 인하로 방향을 틀 경우 큰 수익을 내는 대규모 포지션이 옵션시장에서 쌓이고 있다.\n\n연준이 인플레이션 억제에 주력하다 경제 성장에 타격을 줘 급격한 정책 전환에 나서야 하는 상황에 대비하려는 베팅이 최근 몇 주간 폭발적으로 늘었다. 경제 성장의 핵심 동력인 인공지능(AI) 투자 붐에 대한 의구심이 커진 것도 경제 전망을 둘러싼 불안을 키우고 있다.\n\n이 같은 대규모 거래는 담보부 익일물 금리(SOFR) 연계 파생상품 시장에서 이뤄졌다. 해당 옵션 포지션은 27만 계약으로 불어났으며 계약 가격인 프리미엄 기준으로는 약 4,000만 달러에 해당한다.\n\n컨스티튜션 캐피탈의 금리 데스크 헤드 Jeff Schuh는 “메시지는 매우 명확하다”며 “트레이더들은 연준이 보다 공격적으로 금리 인하로 전환할 가능성에 대비하기 위해 계속 비용을 지불하고 있다는 것”이라고 말했다.\n\n이 같은 대규모 포지션은 단기 금리 전망과는 정반대 방향을 가리키고 있다. 금리 선물시장에는 연준이 다음 주 통화정책회의에서 현재 3.75~4%인 기준금리를 25bp 인상할 가능성이 완전히 반영돼 있다. 이어 내년 중반까지 2~3차례 추가 인상이 이뤄져 정책금리가 약 4.75%에서 정점을 찍을 것으로 보고 있다.\n\n지난 9월 시작된 이번 긴축 사이클은 수년간 연준 목표치를 웃돌아 온 인플레이션을 잡기 위해 불가피한 조치로 여겨진다. 그러나 최근 급부상한 SOFR 옵션 베팅은 금리 인상이 경제에 지나친 충격을 줘 연준이 결국 피봇(정책 전환)에 나서야만 하고, 2028년까지 기준금리가 3% 수준으로 내려가는 상황에 대비한 헤지다.\n\n아폴로 글로벌 매니지먼트의 수석 이코노미스트 Torsten Slok은 보고서에서 연준은 성장에 타격을 줄 수 있는 “큰 실수”를 피하기 위해 다음 주 회의에서 금리를 동결해야 한다고 주장했다.\n\n- Bloomberg.",
+  "recordedAt": "2026-12-02",
+  "originalEncodingNote": "제공된 본문 전체를 보존. original에는 HTML 문자 표기만 해독했다. 짧은 사진 캡션은 전체 기사로 확대하지 않았으며 실제 이미지·서한PDF는 미제공."
+});
+
+window.MARKET_LEDGER.macroTrader.updatedAt="2026-12-02";

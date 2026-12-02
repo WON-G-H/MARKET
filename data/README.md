@@ -10,6 +10,7 @@ The website renders data registered under `window.MARKET_LEDGER`.
 - `quant.js`: browser-ready sector PER/PBR Z-Score history from user-supplied reports
 - `quant/observations.json`: canonical Quant snapshots; source images and extraction evidence are stored alongside it
 - `quant/crowding.json` and `quant-crowding.js`: separate Mirae crowding observations and dated flow reports; identical canonical/browser data
+- `quant/sector-factors.json` and `quant-sector-factors.js`: independent Shinhan WI26 explicit earnings/36-month PER Z/flow tables
 - `portfolio.js`: portfolio and decision records
 - `daily/daily-YYYY-MM.js`: monthly Daily Research archive and its addenda
 - `weekly/weekly-YYYY.js`: annual Weekly Report archive
@@ -27,6 +28,8 @@ Idea Lab 보관함은 `index.html#ideas`로 접근한다. 보관함에 들어간
 Quant는 `index.html#quant`로 접근한다. 날짜·비교일·PER/PBR·섹터 선택은 URL에 유지되며, 전체 검색에서도 섹터별 화면을 찾을 수 있다. `quant/observations.json`의 값을 `quant.js`에 그대로 담아 로컬에서도 네트워크 요청 없이 읽는다. canonical JSON과 표시용 JS를 따로 편집하지 않는다. `tools/quant_extract.py`로 같은 Chartbook의 실제 현재값 마커를 추출한 뒤 원도표를 대조하고 `tools/quant_store.py --input <draft.json> --reviewed`로 누적한다. 추출 과정의 좌표·축·파일 해시와 원도표 이미지를 함께 보존한다. 차트 판독 근사치는 소수 첫째 자리로 표시하며 실제 관측일이 없으면 발행일을 종가일로 바꾸지 않는다. 수치나 산출 기준이 불명확하면 빈칸·미확인으로 남기고 다른 지표의 점수를 가져와 채우지 않는다. 상세 규칙은 `../research-notes/quant-operating-guide.md` 참조.
 
 Quant의 `#quant?series=crowding` 탭은 미래에셋 쏠림·수급을 독립 표시한다. `quant/crowding.json`과 `quant-crowding.js`는 같은 자료를 담는다. 쏠림은 관측일·게시일·상대 비교 구간을 보존하며 산식 미확인 값에는 σ나 매매 의미를 부여하지 않는다. 업종명만 제공되면 점수를 생성하지 않는다. Weekly Flow는 매매 기간·상품·시장·주체·단위를 따로 기록한다. `assets/quant-crowding.js`는 기존 Quant 라우팅에 탭·검색·CSV를 추가하며 기존 밸류에이션 저장 및 추출 경로는 유지한다.
+
+기본 Quant는 `series=sector-factors`의 최신 WI26 표를 연다. 12/2 Tactical Insight17쪽의 명시 수치와 원표 이미지를 보존하고26개 업종의 PER Z(36개월)·EPS3M 로그변화·2027F 리비전을 차트로 전환한다. 외국인·기관20일/시총 비율도 별도 표시한다. canonical/browser 자료는 동일하며 기존 대분류 근사치·쏠림과 합치지 않는다. 별도 관측일 미기재는null로 남기고 발행일을 표시한다. 같은 계열의 다음 표는 snapshots에 누적한다.
 
 Phase 2: `tools/collect-market.ps1` collects official Treasury CMT rates and updates only the two Treasury Dashboard cards in `core.js`, plus `marketDataStatus`. It refreshes the `core.js` cache version in `index.html`. `dashboard.judgmentAsOf` is maintained by the AI author when the Dashboard interpretation changes, never by the collector. Macro, Korea, Regime and historical reports are not synchronized automatically. Use `-CollectOnly` for collection without Dashboard writes. See `tools/README.md` for details.
 

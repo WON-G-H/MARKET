@@ -5,7 +5,7 @@
   const signed = v => v == null ? '—' : (v > 0 ? '+' : '') + v.toFixed(2);
   const delta = (m, period) => m.comparisons.find(x => x.period === period)?.value == null ? null : Math.round((m.value - m.comparisons.find(x => x.period === period).value)*100)/100;
   function tabs(active) {
-    return `<nav class="qc-tabs" aria-label="Quant 자료 계열"><a href="#quant?series=valuation" ${active==='valuation'?'aria-current="page"':''}>밸류에이션 <small>PER · PBR</small></a><a href="#quant?series=crowding" ${active==='crowding'?'aria-current="page"':''}>쏠림·수급 <small>미래에셋</small></a></nav>`;
+    return `<nav class="qc-tabs" aria-label="Quant 자료 계열"><a href="#quant?series=valuation" ${active==='valuation'?'aria-current="page"':''}>밸류에이션 <small>PER · PBR</small></a><a href="#quant?series=sector-factors" ${active==='sector-factors'?'aria-current="page"':''}>업종 이익·PER <small>26개 업종</small></a><a href="#quant?series=crowding" ${active==='crowding'?'aria-current="page"':''}>쏠림·수급 <small>미래에셋</small></a></nav>`;
   }
   function chart(s) {
     const labels=['1개월 전','1주일 전',s.observedAt.slice(5).replace('-','/')];
