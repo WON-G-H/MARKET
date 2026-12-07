@@ -7685,3 +7685,854 @@ window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-03";window.MARKET_LEDGER.mac
   ],
   "reason": "반복 사건에 새 관측만 날짜 붙여 추가. SALP 의견·예산·암호보안은Daily와원자료에보존. 기술위험과가격시각미확인연결로독립사건을과다생성하지않음."
 });
+
+window.MARKET_LEDGER.macroEvents.events.push({
+  "id": "2026-12-04-openai-revenue-miss-ai-selloff",
+  "eventDate": "2026-12-04",
+  "eventTime": "한국 4일 장중 · 미국 4일 정규장 후속",
+  "koreaAttributionDate": "2026-12-04",
+  "recordedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "coverage": "한국 4일 정규장과 미국 4일 종가. 미국 고용은 한국 7일 선행 정보.",
+  "category": "기업실적·AI 투자",
+  "phase": "고객 수익성 재평가 · 실제 투자 집행 추적",
+  "title": "OpenAI 매출 목표 미달 보도와 한국 양 시장 매도 사이드카",
+  "subtitle": "연환산 매출 보도가 조달·투자 회수 기대를 흔든 날",
+  "tags": [
+    "OpenAI",
+    "AI 수익성",
+    "외국인",
+    "매도 사이드카",
+    "코스피",
+    "나스닥"
+  ],
+  "summary": [
+    "OpenAI의 11월 말 연환산 매출 약 500억달러가 두 달 전과 비슷하고 내부 목표에 미달했다는 보도가 전해졌다. 집행 예정인 컴퓨팅 계약을 매출과 신규 자금으로 감당할 수 있는지가 쟁점이 됐다. 연환산 매출은 분기 회계 실적과 다르며 확인된 주문 취소는 없었다.",
+    "코스피는 오전 고점 뒤 하락 전환했고 코스닥 14:13, 코스피 14:43 매도 사이드카가 발동됐다. 프로그램 매도호가가 일시 정지됐다. 코스피 -5.01%, 코스닥 -5.92%로 마감했고 코스피 상승 종목은 127개, 하락 종목은 759개였다."
+  ],
+  "highlights": [
+    {
+      "label": "한국",
+      "value": "코스피 -5.01% · 코스닥 -5.92%"
+    },
+    {
+      "label": "시장 조치",
+      "value": "코스닥 14:13 · 코스피 14:43 매도 사이드카"
+    },
+    {
+      "label": "미국 후속",
+      "value": "나스닥 -2.37% · S&P500 -1.47%"
+    }
+  ],
+  "background": [
+    "한국은 미국 3일 SOX 3.90% 상승과 미국 인허가법 서명을 배경으로 강하게 출발했다. 코스피는 직전 6거래일 반등으로 5,500선을 회복한 뒤 오전 5,682.55까지 올랐다. 단기 수익이 쌓인 상태에서 AI 고객의 현금 조달과 수익성은 시장의 약한 연결고리였다."
+  ],
+  "trigger": [
+    "OpenAI의 11월 말 연환산 매출 약 500억달러가 두 달 전과 비슷하고 내부 목표에 미달했다는 보도가 전해졌다. 집행 예정인 컴퓨팅 계약을 매출과 신규 자금으로 감당할 수 있는지가 쟁점이 됐다. 연환산 매출은 분기 회계 실적과 다르며 확인된 주문 취소는 없었다."
+  ],
+  "transmission": [
+    "코스피는 오전 고점 뒤 하락 전환했고 코스닥 14:13, 코스피 14:43 매도 사이드카가 발동됐다. 프로그램 매도호가가 일시 정지됐다. 코스피 -5.01%, 코스닥 -5.92%로 마감했고 코스피 상승 종목은 127개, 하락 종목은 759개였다.",
+    "외국인은 코스피 -9,579억원으로 6거래일 만에 순매도했고 기관은 +4,607억원이었다. 반도체·전력·로봇 하락이 겹쳤다. AI 투자 수익성 재평가에 기존 상승 종목 매물과 암호자산 약세, 엔비디아 청문회 경계가 겹쳤을 수 있다."
+  ],
+  "alternatives": [
+    "외국인은 코스피 -9,579억원으로 6거래일 만에 순매도했고 기관은 +4,607억원이었다. 반도체·전력·로봇 하락이 겹쳤다. AI 투자 수익성 재평가에 기존 상승 종목 매물과 암호자산 약세, 엔비디아 청문회 경계가 겹쳤을 수 있다."
+  ],
+  "aftermath": [
+    "한국 마감 뒤 미국 고용이 6천 명 감소했다. 미국 채권금리는 발표 뒤 내려갔지만 나스닥은 2.37%, S&P500은 1.47% 하락했다. Russell 2000은 0.21% 하락에 그쳤다. 할인율 완화와 AI 이익 전망 하향 압력이 동시에 작용할 수 있다는 사례다.",
+    "같은 주 메타 연계 CoreWeave 대출에 강한 주문이 몰렸다. 우량 고객 계약의 조달 여건과 AI 업계 전체의 현금 회수는 구분할 필요가 있다. 실제 투자·발주 변경, 주말 이후 크레딧, 엔비디아 후속 공시와 주가 폭을 다음 관측으로 남긴다."
+  ],
+  "timeline": [
+    {
+      "at": "2026-12-04",
+      "session": "한국 11시 전후",
+      "title": "5,682.55 고점과 AI 매출 보도",
+      "paragraphs": [
+        "한국은 미국 3일 SOX 3.90% 상승과 미국 인허가법 서명을 배경으로 강하게 출발했다. 코스피는 직전 6거래일 반등으로 5,500선을 회복한 뒤 오전 5,682.55까지 올랐다. 단기 수익이 쌓인 상태에서 AI 고객의 현금 조달과 수익성은 시장의 약한 연결고리였다.",
+        "OpenAI의 11월 말 연환산 매출 약 500억달러가 두 달 전과 비슷하고 내부 목표에 미달했다는 보도가 전해졌다. 집행 예정인 컴퓨팅 계약을 매출과 신규 자금으로 감당할 수 있는지가 쟁점이 됐다. 연환산 매출은 분기 회계 실적과 다르며 확인된 주문 취소는 없었다."
+      ],
+      "sourceIds": [
+        "dec04-close",
+        "dec04-openai"
+      ]
+    },
+    {
+      "at": "2026-12-04",
+      "session": "한국 14:13~15:30",
+      "title": "양 시장 사이드카와 하락 마감",
+      "paragraphs": [
+        "코스피는 오전 고점 뒤 하락 전환했고 코스닥 14:13, 코스피 14:43 매도 사이드카가 발동됐다. 프로그램 매도호가가 일시 정지됐다. 코스피 -5.01%, 코스닥 -5.92%로 마감했고 코스피 상승 종목은 127개, 하락 종목은 759개였다.",
+        "외국인은 코스피 -9,579억원으로 6거래일 만에 순매도했고 기관은 +4,607억원이었다. 반도체·전력·로봇 하락이 겹쳤다. AI 투자 수익성 재평가에 기존 상승 종목 매물과 암호자산 약세, 엔비디아 청문회 경계가 겹쳤을 수 있다."
+      ],
+      "sourceIds": [
+        "dec04-close",
+        "dec04-openai"
+      ]
+    },
+    {
+      "at": "2026-12-04",
+      "session": "한국 22:30 이후 / 미국 4일",
+      "title": "미국 고용과 기술주 후속 반응",
+      "paragraphs": [
+        "한국 마감 뒤 미국 고용이 6천 명 감소했다. 미국 채권금리는 발표 뒤 내려갔지만 나스닥은 2.37%, S&P500은 1.47% 하락했다. Russell 2000은 0.21% 하락에 그쳤다. 할인율 완화와 AI 이익 전망 하향 압력이 동시에 작용할 수 있다는 사례다.",
+        "같은 주 메타 연계 CoreWeave 대출에 강한 주문이 몰렸다. 우량 고객 계약의 조달 여건과 AI 업계 전체의 현금 회수는 구분할 필요가 있다. 실제 투자·발주 변경, 주말 이후 크레딧, 엔비디아 후속 공시와 주가 폭을 다음 관측으로 남긴다."
+      ],
+      "sourceIds": [
+        "dec04-us-close",
+        "dec04-payrolls"
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "market": "한국",
+      "window": "4일 15:30 KST",
+      "observation": "코스피 5,241.55(-5.01%) · 코스닥 711.39(-5.92%)",
+      "interpretation": "외국인 코스피 매도 전환과 반도체·전력·로봇 동반 약세.",
+      "sourceIds": [
+        "dec04-close"
+      ]
+    },
+    {
+      "market": "미국",
+      "window": "4일 종가 ET",
+      "observation": "나스닥 24,186.78(-2.37%) · S&P500 7,297.07(-1.47%)",
+      "interpretation": "대형 AI주의 부담이 중소형주보다 컸다.",
+      "sourceIds": [
+        "dec04-us-close"
+      ]
+    }
+  ],
+  "openQuestions": [
+    "OpenAI의 실제 분기 매출·현금소진과 투자 약정 변경",
+    "고객별 대출·납품·가동과 크레딧 전이",
+    "외국인 현·선물 매도 및 시장 폭 악화 지속 여부"
+  ],
+  "relatedIds": [
+    "2026-11-27-korea-policy-flow-rally",
+    "2026-11-12-nvidia-ceo-transition",
+    "2026-10-14-coreweave-credit-shock",
+    "2026-12-01-us-permitting-bill-house-passage"
+  ],
+  "updates": [
+    {
+      "date": "2026-12-06",
+      "title": "12월 4일 한국과 미국 세션 기록",
+      "paragraphs": [
+        "한국 장중 반전·사이드카와 미국 공개 고용·종가의 이용 시각을 기록했다."
+      ],
+      "sourceIds": [
+        "dec04-close",
+        "dec04-openai",
+        "dec04-us-close",
+        "dec04-payrolls"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dec04-close",
+      "title": "한국 장중 반전·양 시장 사이드카·종가",
+      "publisher": "신한 최종 PDF·한국경제",
+      "publishedAt": "2026-12-04",
+      "observedAt": "한국 4일 09:00~15:30",
+      "url": "https://www.hankyung.com/article/2026120401906",
+      "verification": "신한 1쪽 원표·마감 보도 확인",
+      "note": "주체별 금액은 신한 표. 한국경제의 마감 무렵 잠정 집계와 합산하지 않았다."
+    },
+    {
+      "id": "dec04-openai",
+      "title": "OpenAI 연환산 매출과 내부 목표 미달 보도",
+      "publisher": "WSJ 인용 미래에셋 장중 자료·Bloomberg",
+      "publishedAt": "2026-12-04",
+      "observedAt": "한국 4일 오전·미국 4일 프리마켓",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+      "verification": "제공 장중 원문 및 공개 보도 요약 대조",
+      "note": "500억달러는 연환산 보도이며 회사 공시 매출·계약 취소는 미확인."
+    },
+    {
+      "id": "dec04-us-close",
+      "title": "미국 금요일 종가",
+      "publisher": "AP",
+      "publishedAt": "2026-12-04",
+      "observedAt": "미국 4일 16:00 ET",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "verification": "AP 종가·주간 변화 대조",
+      "note": "한국 거래일 7일 선행."
+    },
+    {
+      "id": "dec04-payrolls",
+      "title": "11월 미국 고용보고서",
+      "publisher": "BLS",
+      "publishedAt": "2026-12-04",
+      "observedAt": "미국 4일 08:30 ET·한국 22:30",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "verification": "공식 보도자료와 가계·사업체 표",
+      "note": "비농업 -6천, 실업 4.0%, 참가율 61.8%."
+    }
+  ],
+  "casebook": {
+    "title": "OpenAI 매출 보도 뒤 한국 기술주 반등이 꺾였다",
+    "cause": "고객 매출 둔화 보도가 조달과 투자 회수 기대를 낮췄다. 단기 상승 뒤의 매물도 컸다.",
+    "impact": "코스피 -5.01%·코스닥 -5.92%, 양 시장 매도 사이드카. 미국 나스닥 -2.37%.",
+    "thesis": "AI 투자의 지속성을 판단하려면 고객의 실제 매출·약정·조달과 공급업체의 현금 회수를 연결해 봐야 한다.",
+    "sections": [
+      {
+        "title": "상승장에서 드러난 고객 수익성 위험",
+        "paragraphs": [
+          "한국은 미국 3일 SOX 3.90% 상승과 미국 인허가법 서명을 배경으로 강하게 출발했다. 코스피는 직전 6거래일 반등으로 5,500선을 회복한 뒤 오전 5,682.55까지 올랐다. 단기 수익이 쌓인 상태에서 AI 고객의 현금 조달과 수익성은 시장의 약한 연결고리였다.",
+          "OpenAI의 11월 말 연환산 매출 약 500억달러가 두 달 전과 비슷하고 내부 목표에 미달했다는 보도가 전해졌다. 집행 예정인 컴퓨팅 계약을 매출과 신규 자금으로 감당할 수 있는지가 쟁점이 됐다. 연환산 매출은 분기 회계 실적과 다르며 확인된 주문 취소는 없었다."
+        ],
+        "sourceIds": [
+          "dec04-close",
+          "dec04-openai"
+        ]
+      },
+      {
+        "title": "한국 양 시장 프로그램 매도 제한과 수급 반전",
+        "paragraphs": [
+          "코스피는 오전 고점 뒤 하락 전환했고 코스닥 14:13, 코스피 14:43 매도 사이드카가 발동됐다. 프로그램 매도호가가 일시 정지됐다. 코스피 -5.01%, 코스닥 -5.92%로 마감했고 코스피 상승 종목은 127개, 하락 종목은 759개였다.",
+          "외국인은 코스피 -9,579억원으로 6거래일 만에 순매도했고 기관은 +4,607억원이었다. 반도체·전력·로봇 하락이 겹쳤다. AI 투자 수익성 재평가에 기존 상승 종목 매물과 암호자산 약세, 엔비디아 청문회 경계가 겹쳤을 수 있다."
+        ],
+        "sourceIds": [
+          "dec04-close",
+          "dec04-openai"
+        ]
+      },
+      {
+        "title": "미국 후속 세션과 다음 확인 조건",
+        "paragraphs": [
+          "한국 마감 뒤 미국 고용이 6천 명 감소했다. 미국 채권금리는 발표 뒤 내려갔지만 나스닥은 2.37%, S&P500은 1.47% 하락했다. Russell 2000은 0.21% 하락에 그쳤다. 할인율 완화와 AI 이익 전망 하향 압력이 동시에 작용할 수 있다는 사례다.",
+          "같은 주 메타 연계 CoreWeave 대출에 강한 주문이 몰렸다. 우량 고객 계약의 조달 여건과 AI 업계 전체의 현금 회수는 구분할 필요가 있다. 실제 투자·발주 변경, 주말 이후 크레딧, 엔비디아 후속 공시와 주가 폭을 다음 관측으로 남긴다."
+        ],
+        "sourceIds": [
+          "dec04-us-close",
+          "dec04-payrolls"
+        ]
+      }
+    ],
+    "editedAt": "2026-12-06",
+    "editorialNote": "보도의 수치와 사업체·시장 관측을 시각별로 연결했다."
+  }
+});
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-27-korea-policy-flow-rally");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-06",
+  "reason": "12월 4일 새 정보와 반응 추가",
+  "previous": {
+    "coverage": "27일 최초,12월3일 한국마감과2일밤 납입보도까지. 실제정책매수액미확인.",
+    "phase": "매수 주체·종목 폭 개선 · 추세 지속 확인"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec04-close",
+    "title": "한국 장중 반전·양 시장 사이드카·종가",
+    "publisher": "신한 최종 PDF·한국경제",
+    "publishedAt": "2026-12-04",
+    "observedAt": "한국 4일 09:00~15:30",
+    "url": "https://www.hankyung.com/article/2026120401906",
+    "verification": "신한 1쪽 원표·마감 보도 확인",
+    "note": "주체별 금액은 신한 표. 한국경제의 마감 무렵 잠정 집계와 합산하지 않았다."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 4일 후속 — 정책 반등 뒤 현물 매도 전환",
+  "paragraphs": [
+    "전일 양 시장 외국인·기관 동반 매수 뒤 코스피는 5.01%, 코스닥은 5.92% 하락했다. 코스피 외국인은 순매도로 전환했고 기관 순매수는 이어졌다. 1차 출자금 납입과 장중 실제 정책 주식 매수는 별도 관측이다."
+  ],
+  "sourceIds": [
+    "dec04-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-04",
+  "session": "미국·한국 정보 이용 시각은 본문과 출처에 표시",
+  "title": "12월 4일 후속 — 정책 반등 뒤 현물 매도 전환",
+  "paragraphs": [
+    "전일 양 시장 외국인·기관 동반 매수 뒤 코스피는 5.01%, 코스닥은 5.92% 하락했다. 코스피 외국인은 순매도로 전환했고 기관 순매수는 이어졌다. 1차 출자금 납입과 장중 실제 정책 주식 매수는 별도 관측이다."
+  ],
+  "sourceIds": [
+    "dec04-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-04",
+  "title": "12월 4일 후속 — 정책 반등 뒤 현물 매도 전환",
+  "paragraphs": [
+    "전일 양 시장 외국인·기관 동반 매수 뒤 코스피는 5.01%, 코스닥은 5.92% 하락했다. 코스피 외국인은 순매도로 전환했고 기관 순매수는 이어졌다. 1차 출자금 납입과 장중 실제 정책 주식 매수는 별도 관측이다."
+  ],
+  "sourceIds": [
+    "dec04-close"
+  ]
+});
+  event.coverage = "한국 4일 정규장 반전까지";
+  event.phase = "매수 저변 회복 후 첫 급락";
+  event.updatedAt = event.casebook.editedAt = '2026-12-06';
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-01-us-permitting-bill-house-passage");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-06",
+  "reason": "12월 4일 새 정보와 반응 추가",
+  "previous": {
+    "coverage": "한국3일15:30 서명예정·전력기기 가격후속. 실제서명결과는미포함.",
+    "phase": "서명 기대 · 지역 집행·통전·회수 확인"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec03-baaja-signed",
+    "title": "BAAJA 서명",
+    "publisher": "백악관",
+    "publishedAt": "미국 2026-12-03",
+    "observedAt": "한국 4일 장 전",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+    "verification": "공식 발표 본문 확인",
+    "note": "연방 절차·송전 권한 변경. 실제 통전 별도."
+  },
+  {
+    "id": "dec04-close",
+    "title": "한국 장중 반전·양 시장 사이드카·종가",
+    "publisher": "신한 최종 PDF·한국경제",
+    "publishedAt": "2026-12-04",
+    "observedAt": "한국 4일 09:00~15:30",
+    "url": "https://www.hankyung.com/article/2026120401906",
+    "verification": "신한 1쪽 원표·마감 보도 확인",
+    "note": "주체별 금액은 신한 표. 한국경제의 마감 무렵 잠정 집계와 합산하지 않았다."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 4일 후속 — 대통령 서명 확인과 전력기기 되돌림",
+  "paragraphs": [
+    "백악관은 미국 12월 3일 H.R.2347 서명을 공식 발표했다. 한국 4일 효성중공업 -9.9%, 두산에너빌리티 -9.5%로 매물이 나왔다. 사업 인허가 개선과 단기 수익률 사이에는 AI 고객 우려와 직전 급등에 따른 매도가 개입했다."
+  ],
+  "sourceIds": [
+    "dec03-baaja-signed",
+    "dec04-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-04",
+  "session": "미국·한국 정보 이용 시각은 본문과 출처에 표시",
+  "title": "12월 4일 후속 — 대통령 서명 확인과 전력기기 되돌림",
+  "paragraphs": [
+    "백악관은 미국 12월 3일 H.R.2347 서명을 공식 발표했다. 한국 4일 효성중공업 -9.9%, 두산에너빌리티 -9.5%로 매물이 나왔다. 사업 인허가 개선과 단기 수익률 사이에는 AI 고객 우려와 직전 급등에 따른 매도가 개입했다."
+  ],
+  "sourceIds": [
+    "dec03-baaja-signed",
+    "dec04-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-04",
+  "title": "12월 4일 후속 — 대통령 서명 확인과 전력기기 되돌림",
+  "paragraphs": [
+    "백악관은 미국 12월 3일 H.R.2347 서명을 공식 발표했다. 한국 4일 효성중공업 -9.9%, 두산에너빌리티 -9.5%로 매물이 나왔다. 사업 인허가 개선과 단기 수익률 사이에는 AI 고객 우려와 직전 급등에 따른 매도가 개입했다."
+  ],
+  "sourceIds": [
+    "dec03-baaja-signed",
+    "dec04-close"
+  ]
+});
+  event.coverage = "미국 3일 서명·한국 4일 반응까지";
+  event.phase = "법률 서명 완료 · 후속 사업 집행";
+  event.updatedAt = event.casebook.editedAt = '2026-12-06';
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-10-14-coreweave-credit-shock");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-06",
+  "reason": "12월 4일 새 정보와 반응 추가",
+  "previous": {
+    "coverage": "10월최초부터한국12월3일대출모집후속. 계약원문·최종인출미확인.",
+    "phase": "계약 기반 조달 수요 · 모회사·프로젝트 위험 구분"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec03-coreweave-pricing",
+    "title": "43억달러 대출 조건 개선",
+    "publisher": "Bloomberg",
+    "publishedAt": "미국 2026-12-03 16:42 ET",
+    "observedAt": "한국 4일 장 전",
+    "url": "https://bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
+    "verification": "발행사 보도 제목·게재 시각 및 제공 전략 대조",
+    "note": "대출 조건 보도. 인출·세부 약정 미확보."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 4일 후속 — 메타 연계 대출 조건 개선 보도",
+  "paragraphs": [
+    "Bloomberg는 미국 3일 16:42 ET 메타 계약 기반 43억달러 대출의 조달 조건이 강한 주문 덕분에 개선됐다고 보도했다. 프로젝트 담보와 지급 계약이 조달 창구를 열었다는 사례다. 회사 전체 차입 여력과 미인출 금액, 소구 조건은 별도 자료가 필요하다."
+  ],
+  "sourceIds": [
+    "dec03-coreweave-pricing"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-04",
+  "session": "미국·한국 정보 이용 시각은 본문과 출처에 표시",
+  "title": "12월 4일 후속 — 메타 연계 대출 조건 개선 보도",
+  "paragraphs": [
+    "Bloomberg는 미국 3일 16:42 ET 메타 계약 기반 43억달러 대출의 조달 조건이 강한 주문 덕분에 개선됐다고 보도했다. 프로젝트 담보와 지급 계약이 조달 창구를 열었다는 사례다. 회사 전체 차입 여력과 미인출 금액, 소구 조건은 별도 자료가 필요하다."
+  ],
+  "sourceIds": [
+    "dec03-coreweave-pricing"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-04",
+  "title": "12월 4일 후속 — 메타 연계 대출 조건 개선 보도",
+  "paragraphs": [
+    "Bloomberg는 미국 3일 16:42 ET 메타 계약 기반 43억달러 대출의 조달 조건이 강한 주문 덕분에 개선됐다고 보도했다. 프로젝트 담보와 지급 계약이 조달 창구를 열었다는 사례다. 회사 전체 차입 여력과 미인출 금액, 소구 조건은 별도 자료가 필요하다."
+  ],
+  "sourceIds": [
+    "dec03-coreweave-pricing"
+  ]
+});
+  event.coverage = "한국 4일 대출 조건 보도까지";
+  event.phase = "계약 기반 조달 진전";
+  event.updatedAt = event.casebook.editedAt = '2026-12-06';
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-06",
+  "reason": "12월 4일 새 정보와 반응 추가",
+  "previous": {
+    "coverage": "미국2일공식서한·한국3일공개정보까지.미국3일공개청문회결과미포함.",
+    "phase": "공시·세무 질의 확대 · 공개 청문회 대기"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec03-senate-hearing",
+    "title": "미국 상원 공개 질의",
+    "publisher": "미 상원 은행위",
+    "publishedAt": "미국 2026-12-03",
+    "observedAt": "한국 4일 00:00 시작",
+    "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+    "verification": "공개 질의 기록",
+    "note": "증언과 법적 판단의 범위가 다름."
+  },
+  {
+    "id": "dec04-nvidia-nt10q",
+    "title": "10-Q 제출 지연 통지·재무보고 내부통제",
+    "publisher": "엔비디아 / SEC",
+    "publishedAt": "미국 2026-12-04 16:45 ET",
+    "observedAt": "한국 5일 06:45 / 7일 선행",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "verification": "회사 SEC 제출 원문 확인",
+    "note": "미국 정규장 이후. 회사는 과거 재무제표 오기 발생은 없었다고 설명."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 4일 후속 — 공개 청문회와 SEC 10-Q 지연 통지",
+  "paragraphs": [
+    "미국 3일 상원 공개 질의에서 황 CEO는 칩 우회 반출 관련 조사 협조와 내부 조사를 설명했다. 한국 4일 마감은 이 정보를 반영할 수 있었고 그 뒤의 SEC 공시는 다음 거래일 정보다.",
+    "미국 4일 16:45 ET 접수된 NT 10-Q는 재무보고 내부통제의 중대한 취약점과 대만 출하 재검토를 밝혔다. 회사는 일부 과거 내부통제 유효성 결론에 대한 신뢰를 철회했고 기존 재무제표에는 오류를 초래하지 않았다고 설명했다. 조사 결과와 10-Q 후속 제출이 남아 있다."
+  ],
+  "sourceIds": [
+    "dec03-senate-hearing",
+    "dec04-nvidia-nt10q"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-04",
+  "session": "미국·한국 정보 이용 시각은 본문과 출처에 표시",
+  "title": "12월 4일 후속 — 공개 청문회와 SEC 10-Q 지연 통지",
+  "paragraphs": [
+    "미국 3일 상원 공개 질의에서 황 CEO는 칩 우회 반출 관련 조사 협조와 내부 조사를 설명했다. 한국 4일 마감은 이 정보를 반영할 수 있었고 그 뒤의 SEC 공시는 다음 거래일 정보다.",
+    "미국 4일 16:45 ET 접수된 NT 10-Q는 재무보고 내부통제의 중대한 취약점과 대만 출하 재검토를 밝혔다. 회사는 일부 과거 내부통제 유효성 결론에 대한 신뢰를 철회했고 기존 재무제표에는 오류를 초래하지 않았다고 설명했다. 조사 결과와 10-Q 후속 제출이 남아 있다."
+  ],
+  "sourceIds": [
+    "dec03-senate-hearing",
+    "dec04-nvidia-nt10q"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-04",
+  "title": "12월 4일 후속 — 공개 청문회와 SEC 10-Q 지연 통지",
+  "paragraphs": [
+    "미국 3일 상원 공개 질의에서 황 CEO는 칩 우회 반출 관련 조사 협조와 내부 조사를 설명했다. 한국 4일 마감은 이 정보를 반영할 수 있었고 그 뒤의 SEC 공시는 다음 거래일 정보다.",
+    "미국 4일 16:45 ET 접수된 NT 10-Q는 재무보고 내부통제의 중대한 취약점과 대만 출하 재검토를 밝혔다. 회사는 일부 과거 내부통제 유효성 결론에 대한 신뢰를 철회했고 기존 재무제표에는 오류를 초래하지 않았다고 설명했다. 조사 결과와 10-Q 후속 제출이 남아 있다."
+  ],
+  "sourceIds": [
+    "dec03-senate-hearing",
+    "dec04-nvidia-nt10q"
+  ]
+});
+  event.coverage = "미국 3일 청문회·미국 4일 장후 SEC 접수까지";
+  event.phase = "공개 감독과 내부통제 후속 공시";
+  event.updatedAt = event.casebook.editedAt = '2026-12-06';
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-30-us-repo-funding-pressure");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-06",
+  "reason": "12월 4일 새 정보와 반응 추가",
+  "previous": {
+    "coverage": "미국11/30금리·12/1까지repo.한국12/2마감후해설까지,미국12/1거래SOFR신규공표값은미포함.",
+    "phase": "월말 조달 압력 · 창구 완충·반복성 점검"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec04-repo-unwind",
+    "title": "일별 레포 총액",
+    "publisher": "뉴욕연은 / FRED",
+    "publishedAt": "미국 2026-12-04 갱신",
+    "observedAt": "미국 11/30~12/4",
+    "url": "https://fred.stlouisfed.org/data/RPONTTLD",
+    "verification": "공식 일별표",
+    "note": "거래액은 잔액과 다름."
+  },
+  {
+    "id": "dec03-sofr-unwind",
+    "title": "SOFR 3.93%",
+    "publisher": "뉴욕연은 / FRED",
+    "publishedAt": "미국 2026-12-04",
+    "observedAt": "미국 12/3 관측",
+    "url": "https://fred.stlouisfed.org/data/SOFR",
+    "verification": "공식 일별표",
+    "note": "한국 4일 22시경 공개."
+  },
+  {
+    "id": "dec03-fed-reserves",
+    "title": "주간 준비금 평균",
+    "publisher": "연준 H.4.1",
+    "publishedAt": "미국 2026-12-03",
+    "observedAt": "12/2 종료 주간",
+    "url": "https://www.federalreserve.gov/releases/h41/20261203/",
+    "verification": "공식 표 1",
+    "note": "준비금 2.905422조달러, 전주비 -582.45억달러."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 4일 후속 — 레포 사용 감소와 주간 준비금 축소",
+  "paragraphs": [
+    "미국 11월 30일 416.68억달러였던 일별 레포 이용액은 12월 1일 340.10억, 2일 26.04억, 3일 10.10억, 4일 0.01억달러로 줄었다. SOFR은 11월 30일 4.03%에서 12월 3일 3.93%로 하락했다. 3일 관측 SOFR과 4일 레포는 각각 공표 시각상 한국 4일 마감 후 정보다.",
+    "12월 2일 종료 주간 준비금 평균은 2.905422조달러로 582.45억달러 감소했다. 월말 가격 압력 완화와 준비금 잔액의 축소가 공존했다. 연말 결제 때 재발하는지 보며 금리 경로와 운영 조치를 각각 확인한다."
+  ],
+  "sourceIds": [
+    "dec04-repo-unwind",
+    "dec03-sofr-unwind",
+    "dec03-fed-reserves"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-04",
+  "session": "미국·한국 정보 이용 시각은 본문과 출처에 표시",
+  "title": "12월 4일 후속 — 레포 사용 감소와 주간 준비금 축소",
+  "paragraphs": [
+    "미국 11월 30일 416.68억달러였던 일별 레포 이용액은 12월 1일 340.10억, 2일 26.04억, 3일 10.10억, 4일 0.01억달러로 줄었다. SOFR은 11월 30일 4.03%에서 12월 3일 3.93%로 하락했다. 3일 관측 SOFR과 4일 레포는 각각 공표 시각상 한국 4일 마감 후 정보다.",
+    "12월 2일 종료 주간 준비금 평균은 2.905422조달러로 582.45억달러 감소했다. 월말 가격 압력 완화와 준비금 잔액의 축소가 공존했다. 연말 결제 때 재발하는지 보며 금리 경로와 운영 조치를 각각 확인한다."
+  ],
+  "sourceIds": [
+    "dec04-repo-unwind",
+    "dec03-sofr-unwind",
+    "dec03-fed-reserves"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-04",
+  "title": "12월 4일 후속 — 레포 사용 감소와 주간 준비금 축소",
+  "paragraphs": [
+    "미국 11월 30일 416.68억달러였던 일별 레포 이용액은 12월 1일 340.10억, 2일 26.04억, 3일 10.10억, 4일 0.01억달러로 줄었다. SOFR은 11월 30일 4.03%에서 12월 3일 3.93%로 하락했다. 3일 관측 SOFR과 4일 레포는 각각 공표 시각상 한국 4일 마감 후 정보다.",
+    "12월 2일 종료 주간 준비금 평균은 2.905422조달러로 582.45억달러 감소했다. 월말 가격 압력 완화와 준비금 잔액의 축소가 공존했다. 연말 결제 때 재발하는지 보며 금리 경로와 운영 조치를 각각 확인한다."
+  ],
+  "sourceIds": [
+    "dec04-repo-unwind",
+    "dec03-sofr-unwind",
+    "dec03-fed-reserves"
+  ]
+});
+  event.coverage = "미국 4일까지 일별 레포와 2일 종료 준비금";
+  event.phase = "단기 레포 압력 완화 · 준비금 감소";
+  event.updatedAt = event.casebook.editedAt = '2026-12-06';
+})();
+
+window.MARKET_LEDGER.macroEvents.updatedAt = '2026-12-06';
+window.MARKET_LEDGER.macroEvents.selectionLog.push({
+  "date": "2026-12-06",
+  "action": "add",
+  "eventId": "2026-12-04-openai-revenue-miss-ai-selloff",
+  "reason": "독립적인 AI 고객 매출 보도와 한국 양 시장 매도 사이드카, 글로벌 기술주 변동을 기록했다."
+});
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item=>item.id==='2026-12-04-openai-revenue-miss-ai-selloff');
+  const sourceId = 'dec04-oracle-cds';
+  event.sources.push({
+  "id": "dec04-oracle-cds",
+  "title": "오라클 5년 CDS 384.87bp",
+  "publisher": "Reuters / Markit",
+  "publishedAt": "미국 2026-12-04 11:20 ET 보도",
+  "observedAt": "미국 4일 정규장 중",
+  "url": "https://www.brecorder.com/news/amp/40452115",
+  "verification": "Reuters 재게재 본문에서 Markit 변동폭과 수준 확인",
+  "note": "장중 개별 호가이며 광범위한 OAS 종가가 아니다."
+});
+  event.casebook.sections.at(-1).paragraphs.push("미국 4일 거래 중 Reuters가 인용한 Markit에서 오라클 5년 CDS는 21.27bp 확대된 384.87bp였다. OpenAI 주요 인프라 공급사의 신용 가격에도 우려가 반영됐다. 특정 회사의 CDS와 미국 시장 전체 OAS는 관측일·대상·구조가 다르다.");
+  event.casebook.sections.at(-1).sourceIds.push(sourceId);
+  event.reactions.push({
+  "market": "오라클 신용",
+  "window": "미국 4일 11:20 ET 보도",
+  "observation": "5년 CDS +21.27bp→384.87bp",
+  "interpretation": "OpenAI 관련 개별 자금조달 위험의 가격 반영. 지수 OAS와 별개 관측.",
+  "sourceIds": [
+    "dec04-oracle-cds"
+  ]
+});
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-07",
+  "reason": "12월 7일 아시아 정규장 및 후속 신용 확인",
+  "previous": {
+    "coverage": "미국 3일 청문회·미국 4일 장후 SEC 접수까지",
+    "phase": "공개 감독과 내부통제 후속 공시"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec07-taiex-close",
+    "title": "대만 가권 38,886.28(-5.07%)",
+    "publisher": "대만 CNA",
+    "publishedAt": "2026-12-07",
+    "observedAt": "대만 7일 마감",
+    "url": "https://focustaiwan.tw/business/202612070013",
+    "verification": "현지 마감 본문 확인",
+    "note": "TSMC -5.31%. 미국 반도체 약세와 출하 검토 등 동시 요인."
+  },
+  {
+    "id": "dec07-kr-close",
+    "title": "한국 7일 종가·장중 범위·환율",
+    "publisher": "신한 최종 PDF·연합뉴스",
+    "publishedAt": "2026-12-07",
+    "observedAt": "한국 7일 정규장 및 15:30",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261207119351008",
+    "verification": "종가·고저·환율 본문과 신한 최종표 대조",
+    "note": "거래주체 수치는 신한 표의 관측 빈티지."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 7일 후속 — 대만 출하 재검토와 가권 급락",
+  "paragraphs": [
+    "미국 4일 장후 NT 10-Q에서 드러난 대만 일부 통제제품 출하 재검토가 아시아 첫 정규장인 7일에 반영됐다. 대만 가권 38,886.28(-5.07%), TSMC -5.31%로 공급망 우려가 집중됐다. 전 거래일 미국 SOX -6.40%도 하락의 배경이었다.",
+    "한국은 삼성전자 -1.8%, SK하이닉스 -1.5%에도 코스피 -0.34%로 낙폭을 줄였다. 코스피 상승 626개·하락 243개로 대만과 다른 반응이었다. 회사 공시는 일부 제품 재검토를 설명했으며 실제 허가·주문·출하 변경은 별도 사실이 확인돼야 한다."
+  ],
+  "sourceIds": [
+    "dec07-taiex-close",
+    "dec07-kr-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-07",
+  "session": "한국·대만 7일 정규장 및 7일 보도의 관측 시각",
+  "title": "12월 7일 후속 — 대만 출하 재검토와 가권 급락",
+  "paragraphs": [
+    "미국 4일 장후 NT 10-Q에서 드러난 대만 일부 통제제품 출하 재검토가 아시아 첫 정규장인 7일에 반영됐다. 대만 가권 38,886.28(-5.07%), TSMC -5.31%로 공급망 우려가 집중됐다. 전 거래일 미국 SOX -6.40%도 하락의 배경이었다.",
+    "한국은 삼성전자 -1.8%, SK하이닉스 -1.5%에도 코스피 -0.34%로 낙폭을 줄였다. 코스피 상승 626개·하락 243개로 대만과 다른 반응이었다. 회사 공시는 일부 제품 재검토를 설명했으며 실제 허가·주문·출하 변경은 별도 사실이 확인돼야 한다."
+  ],
+  "sourceIds": [
+    "dec07-taiex-close",
+    "dec07-kr-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-07",
+  "title": "12월 7일 후속 — 대만 출하 재검토와 가권 급락",
+  "paragraphs": [
+    "미국 4일 장후 NT 10-Q에서 드러난 대만 일부 통제제품 출하 재검토가 아시아 첫 정규장인 7일에 반영됐다. 대만 가권 38,886.28(-5.07%), TSMC -5.31%로 공급망 우려가 집중됐다. 전 거래일 미국 SOX -6.40%도 하락의 배경이었다.",
+    "한국은 삼성전자 -1.8%, SK하이닉스 -1.5%에도 코스피 -0.34%로 낙폭을 줄였다. 코스피 상승 626개·하락 243개로 대만과 다른 반응이었다. 회사 공시는 일부 제품 재검토를 설명했으며 실제 허가·주문·출하 변경은 별도 사실이 확인돼야 한다."
+  ],
+  "sourceIds": [
+    "dec07-taiex-close",
+    "dec07-kr-close"
+  ]
+});
+  event.reactions.push(...[
+  {
+    "market": "대만 반도체",
+    "window": "12월 7일 대만 마감",
+    "observation": "가권 -5.07% · TSMC -5.31%",
+    "interpretation": "미국 반도체 하락과 대만 출하 규제 우려 동반.",
+    "sourceIds": [
+      "dec07-taiex-close"
+    ]
+  }
+]);
+  event.coverage = "미국 4일 장후 공시와 한국·대만 7일 정규장 반응";
+  event.phase = "대만 출하 범위와 후속 10-Q 확인";
+  event.updatedAt = event.casebook.editedAt = "2026-12-07";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-04-openai-revenue-miss-ai-selloff");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-07",
+  "reason": "12월 7일 아시아 정규장 및 후속 신용 확인",
+  "previous": {
+    "coverage": "한국 4일 정규장과 미국 4일 종가. 미국 고용은 한국 7일 선행 정보.",
+    "phase": "고객 수익성 재평가 · 실제 투자 집행 추적"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec07-softbank-cds",
+    "title": "소프트뱅크 5년 CDS 약 585bp",
+    "publisher": "Bloomberg / TBS CROSS DIG",
+    "publishedAt": "2026-12-07",
+    "observedAt": "일본·한국 12월 5일 06:30",
+    "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3138983?display=1",
+    "verification": "Bloomberg 재게재 수치·시각 대조",
+    "note": "7일 신규 호가 대신 7일 보도에 인용된 5일 관측으로 기록."
+  },
+  {
+    "id": "dec07-kr-close",
+    "title": "한국 7일 종가·장중 범위·환율",
+    "publisher": "신한 최종 PDF·연합뉴스",
+    "publishedAt": "2026-12-07",
+    "observedAt": "한국 7일 정규장 및 15:30",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261207119351008",
+    "verification": "종가·고저·환율 본문과 신한 최종표 대조",
+    "note": "거래주체 수치는 신한 표의 관측 빈티지."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 7일 후속 — 소프트뱅크 신용과 한국 종목 폭",
+  "paragraphs": [
+    "Bloomberg가 일본 5일 06:30에 집계한 소프트뱅크 5년 CDS는 약 585bp로 2009년 8월 이후 최고 수준이었다. 7일 보도에서 확인된 값으로, 4일 미국 장중 오라클 CDS 확대와 함께 OpenAI 관련 회사의 조달 우려가 신용 가격에 반영된 사례다. 두 회사의 신용 비용과 실제 조달·부도를 구분한다.",
+    "7일 코스피는 -0.34%, 코스닥 -0.58%였다. 코스피 외국인은 5,863억원 순매도했지만 상승 종목이 626개로 늘었다. 금요일의 광범위한 매도와 달리 대형 반도체 약세와 비반도체 매수가 공존했다. AI 고객 매출 보도 이후 실제 투자 약정과 납품 변경을 계속 관찰한다."
+  ],
+  "sourceIds": [
+    "dec07-softbank-cds",
+    "dec07-kr-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-07",
+  "session": "한국·대만 7일 정규장 및 7일 보도의 관측 시각",
+  "title": "12월 7일 후속 — 소프트뱅크 신용과 한국 종목 폭",
+  "paragraphs": [
+    "Bloomberg가 일본 5일 06:30에 집계한 소프트뱅크 5년 CDS는 약 585bp로 2009년 8월 이후 최고 수준이었다. 7일 보도에서 확인된 값으로, 4일 미국 장중 오라클 CDS 확대와 함께 OpenAI 관련 회사의 조달 우려가 신용 가격에 반영된 사례다. 두 회사의 신용 비용과 실제 조달·부도를 구분한다.",
+    "7일 코스피는 -0.34%, 코스닥 -0.58%였다. 코스피 외국인은 5,863억원 순매도했지만 상승 종목이 626개로 늘었다. 금요일의 광범위한 매도와 달리 대형 반도체 약세와 비반도체 매수가 공존했다. AI 고객 매출 보도 이후 실제 투자 약정과 납품 변경을 계속 관찰한다."
+  ],
+  "sourceIds": [
+    "dec07-softbank-cds",
+    "dec07-kr-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-07",
+  "title": "12월 7일 후속 — 소프트뱅크 신용과 한국 종목 폭",
+  "paragraphs": [
+    "Bloomberg가 일본 5일 06:30에 집계한 소프트뱅크 5년 CDS는 약 585bp로 2009년 8월 이후 최고 수준이었다. 7일 보도에서 확인된 값으로, 4일 미국 장중 오라클 CDS 확대와 함께 OpenAI 관련 회사의 조달 우려가 신용 가격에 반영된 사례다. 두 회사의 신용 비용과 실제 조달·부도를 구분한다.",
+    "7일 코스피는 -0.34%, 코스닥 -0.58%였다. 코스피 외국인은 5,863억원 순매도했지만 상승 종목이 626개로 늘었다. 금요일의 광범위한 매도와 달리 대형 반도체 약세와 비반도체 매수가 공존했다. AI 고객 매출 보도 이후 실제 투자 약정과 납품 변경을 계속 관찰한다."
+  ],
+  "sourceIds": [
+    "dec07-softbank-cds",
+    "dec07-kr-close"
+  ]
+});
+  event.reactions.push(...[
+  {
+    "market": "소프트뱅크 신용",
+    "window": "12/5 06:30 JST 관측 · 12/7 보도",
+    "observation": "5년 CDS 약 585bp",
+    "interpretation": "개별 기업의 신용 보호 비용. 7일 종가나 부도 확인이 아니다.",
+    "sourceIds": [
+      "dec07-softbank-cds"
+    ]
+  },
+  {
+    "market": "한국 증시",
+    "window": "12월 7일 15:30 정규장",
+    "observation": "코스피 -0.34% · 코스닥 -0.58%",
+    "interpretation": "외국인 매도에도 코스피 상승 종목이 우세.",
+    "sourceIds": [
+      "dec07-kr-close"
+    ]
+  }
+]);
+  event.coverage = "한국 4일 충격부터 7일 아시아 후속과 신용 보도까지";
+  event.phase = "고객·투자사의 신용과 계약 이행 추적";
+  event.updatedAt = event.casebook.editedAt = "2026-12-07";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-27-korea-policy-flow-rally");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-07",
+  "reason": "12월 7일 아시아 정규장 및 후속 신용 확인",
+  "previous": {
+    "coverage": "한국 4일 정규장 반전까지",
+    "phase": "매수 저변 회복 후 첫 급락"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec07-kr-close",
+    "title": "한국 7일 종가·장중 범위·환율",
+    "publisher": "신한 최종 PDF·연합뉴스",
+    "publishedAt": "2026-12-07",
+    "observedAt": "한국 7일 정규장 및 15:30",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261207119351008",
+    "verification": "종가·고저·환율 본문과 신한 최종표 대조",
+    "note": "거래주체 수치는 신한 표의 관측 빈티지."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 7일 후속 — 코스피 3대 주체 매도와 비반도체 매수",
+  "paragraphs": [
+    "외국인·기관·개인은 제공 신한 기준 코스피 현물에서 각각 5,863억·3,040억·14억원 순매도했다. 연합뉴스 집계의 기타법인은 약 8,917억원 순매수였다. 코스피 상승 626개·하락 243개로 종목 폭은 4일보다 개선됐고 코스피는 0.34% 하락했다. 자금의 매수 주체와 실제 증안펀드 집행 여부는 별도로 판단한다."
+  ],
+  "sourceIds": [
+    "dec07-kr-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-07",
+  "session": "한국·대만 7일 정규장 및 7일 보도의 관측 시각",
+  "title": "12월 7일 후속 — 코스피 3대 주체 매도와 비반도체 매수",
+  "paragraphs": [
+    "외국인·기관·개인은 제공 신한 기준 코스피 현물에서 각각 5,863억·3,040억·14억원 순매도했다. 연합뉴스 집계의 기타법인은 약 8,917억원 순매수였다. 코스피 상승 626개·하락 243개로 종목 폭은 4일보다 개선됐고 코스피는 0.34% 하락했다. 자금의 매수 주체와 실제 증안펀드 집행 여부는 별도로 판단한다."
+  ],
+  "sourceIds": [
+    "dec07-kr-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-07",
+  "title": "12월 7일 후속 — 코스피 3대 주체 매도와 비반도체 매수",
+  "paragraphs": [
+    "외국인·기관·개인은 제공 신한 기준 코스피 현물에서 각각 5,863억·3,040억·14억원 순매도했다. 연합뉴스 집계의 기타법인은 약 8,917억원 순매수였다. 코스피 상승 626개·하락 243개로 종목 폭은 4일보다 개선됐고 코스피는 0.34% 하락했다. 자금의 매수 주체와 실제 증안펀드 집행 여부는 별도로 판단한다."
+  ],
+  "sourceIds": [
+    "dec07-kr-close"
+  ]
+});
+  event.reactions.push(...[]);
+  event.coverage = "한국 7일 정규장과 시장 폭까지";
+  event.phase = "정책 매수 확인과 현물 수급 추적";
+  event.updatedAt = event.casebook.editedAt = "2026-12-07";
+})();
+
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-07";

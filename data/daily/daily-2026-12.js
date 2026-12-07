@@ -331,3 +331,207 @@ window.MARKET_LEDGER.daily["2026-12"].push({
 };
 
 window.MARKET_LEDGER.daily["2026-12"].find(x=>x.date==="2026-12-03").report[1].paragraphs.push("신한의2일 CPI 해석은 식료품·에너지 제외 근원2.9% 반등에도 기저효과가 컸다고 본다. 외식 제외 개인서비스의2년 평균은3.6→3.5%로 둔화해 전년비 상승을 수요 전반의 가속으로 단정하지 않는다. 공급 비용과 내년 초 재정·성과급의 수요 영향은 별도 확인 조건이다. 제공 잠재성장률2.4% 추정 역시2026~28년 전망과 IT산업 비중 변화에 의존하며 이미 실현된 생산성·경제 모든 부문의 성장률과 다르다.");
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-04",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "title": "오픈AI 매출 보도에 뒤집힌 반등, 코스피 5.01% 하락",
+  "tags": [
+    "OpenAI",
+    "매도 사이드카",
+    "외국인 매도",
+    "BAAJA 서명",
+    "엔비디아 청문회",
+    "미국 고용",
+    "Quant"
+  ],
+  "lead": [
+    "코스피가 오전 5,682.55까지 오른 뒤 5,241.55(-5.01%)로 마감했다. 코스닥도 711.39(-5.92%)로 밀렸다. OpenAI 매출이 내부 목표에 미달했다는 보도가 최종 고객의 투자 여력에 대한 우려를 키웠고, 코스피의 6거래일 연속 상승이 끝났다.",
+    "미국 인허가법 서명과 메타 계약 기반 대출의 수요는 사업 실행에 우호적이었다. 금요일에는 고객 매출과 현금 회수에 대한 의문이 주가를 더 크게 움직였다. 한국 마감 뒤 공개된 미국 고용과 엔비디아 공시는 다음 거래일의 정보로 남긴다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감과 매도 사이드카",
+      "paragraphs": [
+        "코스피는 11시 무렵 장중 고점 5,682.55를 찍고 11시 44분께 하락 전환했다. 코스닥은 14:13, 코스피는 14:43 매도 사이드카가 발동됐다. 프로그램 매도호가 효력이 일시 정지됐으며 정규장은 계속 진행됐다. <a href=\"https://www.hankyung.com/article/2026120401906\" target=\"_blank\" rel=\"noopener noreferrer\">장중 고점·사이드카 시각</a>",
+        "신한 최종 마감표의 코스피·코스닥 상승 종목은 127·288개, 하락 종목은 759·1,404개다. 같은 표에서 외국인은 각각 -9,579억·+1,370억원, 기관은 +4,607억·-4,329억원, 개인은 -4,415억·+3,040억원을 기록했다. 원·달러는 15:30에 1,322.7원으로 전일보다 1.4원 올랐다. <a href=\"https://video.news1.kr/articles/?6376625=\" target=\"_blank\" rel=\"noopener noreferrer\">서울 외환 주간 마감</a>",
+        "삼성전자 -6.1%, SK하이닉스 -6.3%, 효성중공업 -9.9%, 두산에너빌리티 -9.5%, 레인보우로보틱스 -14.1%였다. 반도체와 전력·로봇이 함께 밀렸다. 기관 코스피 매수에는 개별 계좌 정보가 없어 증안펀드 집행 규모를 알 수 없다."
+      ]
+    },
+    {
+      "no": "03",
+      "title": "OpenAI 매출과 AI 투자 회수",
+      "paragraphs": [
+        "WSJ를 인용한 제공 장중 자료는 11월 말 연환산 매출 약 500억달러가 두 달 전과 비슷했고 내부 4분기 목표를 약 20% 밑돌았다고 전했다. 연환산 추정과 실제 분기 매출은 산식이 다르다. 회사의 실적 발표나 투자 약정 취소는 확인되지 않았다. <a href=\"https://bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says\" target=\"_blank\" rel=\"noopener noreferrer\">보도와 시장 반응</a>",
+        "우려의 전달 경로는 모델 고객의 매출 둔화에서 추가 조달, 컴퓨팅 계약 이행, 공급사의 납품과 현금 회수로 이어진다. 단기 급등 뒤 차익 실현과 암호자산 급락도 위험 감수를 줄이는 요인이었다. 장중 반전이 크더라도 매출 보도 하나의 가격 기여도를 떼어 계산할 수는 없다.",
+        "미국 4일 거래 중 Reuters가 인용한 Markit에서 오라클 5년 CDS는 21.27bp 확대된 384.87bp였다. OpenAI 주요 인프라 공급사의 신용 가격에도 우려가 반영됐다. 특정 회사의 CDS와 미국 시장 전체 OAS는 관측일·대상·구조가 다르다. <a href=\"https://www.brecorder.com/news/amp/40452115\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters 신용시장 보도</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "전력 인허가와 프로젝트 금융",
+      "paragraphs": [
+        "백악관은 미국 3일 H.R.2347 서명을 확인했다. 연방 허가 절차와 주간 송전 권한이 바뀌어도 개별 사업의 비용·계통 접속·가동은 후속 단계다. 국내 전력기기주가 서명 확인 당일 하락한 점은 시장이 고객 수익성과 쏠림에도 민감했음을 보여준다. <a href=\"https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/\" target=\"_blank\" rel=\"noopener noreferrer\">백악관 서명 발표</a>",
+        "Bloomberg는 미국 3일 장후 CoreWeave의 메타 연계 43억달러 대출 조달 조건이 수요 흥행으로 개선됐다고 보도했다. 3일 한국 마감에 반영한 모집 단계 이후의 정보다. 계약으로 보호된 프로젝트 조달과 모회사 무담보 신용은 계약·담보·보증 범위가 다르다. <a href=\"https://bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion\" target=\"_blank\" rel=\"noopener noreferrer\">CoreWeave 조달 후속 보도</a>",
+        "국고채 순증 91.3조원은 신한의 2027년 추정이다. 제공 한화 FI Comment의 여유자금 139조원, 국고채 18.5조원, 크레딧 20.9조원도 배분 시나리오다. 실제 수혜는 매입 시기·허용 만기·종목에 좌우된다. 제공 국고 10년 3.98%는 오전 10:20 호가다."
+      ]
+    },
+    {
+      "no": "05",
+      "title": "엔비디아 공개 청문회와 장후 공시",
+      "paragraphs": [
+        "미국 3일 상원 공개 청문회에서 젠슨 황은 칩 우회 반출 관련 조사에 대한 협조와 자체 조사를 설명했다. 거래 경로별로 회사가 사전에 무엇을 인지했는지와 법적 위반 여부는 조사 사안이다. <a href=\"https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang\" target=\"_blank\" rel=\"noopener noreferrer\">상원 공개 질의 기록</a>",
+        "엔비디아는 미국 4일 16:45 ET SEC에 10-Q 제출 지연을 통지했다. 재무보고 내부통제의 중대한 취약점을 확인했고 대만 일부 통제제품 출하를 재검토한다고 밝혔다. 회사는 과거 발행 재무제표에 오류를 초래한 사실은 없었다고 설명했다. 공시는 한국 정규장과 미국 정규장 마감 뒤에 접수됐다. <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">SEC 제출 원문</a> <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">접수 시각</a>"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "경기 설문과 고용의 다른 신호",
+      "paragraphs": [
+        "미국 11월 서비스 ISM은 54.5→55.8, 신규 주문은 55.9→61.9로 상승했다. 고용은 51.4→48.9, 가격은 73.0→68.5였다. 설문은 수요 확장과 채용 위축을 함께 보여준다. 가격지수가 50을 웃돌아 상승 응답이 여전히 우세했다. <a href=\"https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/\" target=\"_blank\" rel=\"noopener noreferrer\">ISM 원문</a>",
+        "한국 22:30 발표에서 미국 비농업 고용은 6천 명 감소했고 9·10월 합계가 7.8만 명 하향 수정됐다. 실업률은 4.0%로 낮아졌지만 경제활동인구는 17.8만 명 줄고 취업자는 2.2만 명 늘었다. 참가율 61.8%, 평균시급 전월비 0.2%·전년비 3.0%다. <a href=\"https://www.bls.gov/news.release/archives/empsit_12042026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 고정 발표본</a>",
+        "미국 금요일 S&P500 -1.47%, 나스닥 -2.37%, Russell 2000 -0.21%였다. 고용 발표 직전 5.07%였던 10년 금리는 보도 관측에서 5.01%로 하락했다. 성장 우려가 금리를 낮추는 동시에 AI 주가가 조정된 미국 세션은 한국 7일의 선행 정보로 취급한다. <a href=\"https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06\" target=\"_blank\" rel=\"noopener noreferrer\">미국 종가</a> <a href=\"https://apnews.com/article/241e864d287230b0b68d809d508db46d\" target=\"_blank\" rel=\"noopener noreferrer\">발표 뒤 금리 관측</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "메모리 가격과 섹터 밸류에이션",
+      "paragraphs": [
+        "제공 IT Daily의 DDR5 16Gb 현물은 58.3(일간 -1.19%, 주간 -4.06%), DDR4 8Gb는 37.244(일간 -0.29%), NAND 64Gb MLC는 44.902로 보합이었다. 메모리 공동 설계와 기판 수요 기사는 성장 방향을 보여주지만 실제 인증·물량·마진은 계약 자료에 달려 있다. 범용 현물과 HBM·서버 SSD 계약 가격을 따로 읽는다.",
+        "신한 Weekly Insight 19쪽의 10개 대분류 PER·PBR Z-Score를 Quant에 추가했다. 금융 PER 약 +1.0σ, IT 약 -1.6σ, 산업재는 PER 약 +0.1σ와 PBR 약 +0.6σ다. 11월 20일 대비 산업재는 각각 약 +0.5σ·+0.4σ 이동했다. 발행일 12월 4일이며 도표의 관측일은 따로 표기되지 않았다.",
+        "한국 장 마감 뒤 Reuters는 솔리다임의 뉴욕 NAND 신규 팹 검토 철회를 현지 당국을 인용해 보도했다. 회사는 생산능력 확대를 위한 여러 지역과 방안을 검토 중이라고 설명했다. 잠재 사업 규모 450억달러를 확정 투자 감소액이나 단기 생산량 감소로 환산하지 않는다. <a href=\"https://www.streetinsider.com/Reuters/SK%2BHynix%2Bdrops%2B%2445%2Bbillion%2BNAND%2Bfactory%2Bplan%2Bin%2Bupstate%2BNew%2BYork-%2Bsources/27437557.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters 솔리다임 보도</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "한국 7일 외국인 현·선물과 종목 폭, 미국 금요일 충격의 추가 반영",
+    "엔비디아 후속 10-Q·통제 보완과 고객 인도 일정",
+    "12월 8일 KTB 컨퍼런스의 순발행·만기별 공급",
+    "12월 10일 한국시간 04:00 FOMC·22:30 미국 CPI",
+    "ERCOT 데이터센터 영향 보고서와 프로젝트별 접속·조달"
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-04"] = {
+  "changes": {
+    "maintained": [
+      "반도체 수출과 고객의 투자 회수는 각각 실적과 계약으로 평가한다.",
+      "증안펀드의 출자금 납입 이후 실제 주식 매수를 확인한다."
+    ],
+    "new": [
+      "OpenAI 보도 뒤 양 시장에서 매도 사이드카가 발동됐다.",
+      "BAAJA 서명과 CoreWeave 대출 조건 개선이 확인됐다.",
+      "한국 마감 뒤 미국 고용과 엔비디아 공시가 추가됐다."
+    ]
+  },
+  "assessment": [
+    "주중 반등으로 높아진 기대와 AI 고객 매출 둔화 우려가 충돌했다. 코스피와 코스닥의 폭 악화는 매도가 대형 반도체를 넘어섰음을 보여준다."
+  ],
+  "implications": [
+    "AI 고객의 약정 이행과 공급사의 현금 회수, 미국 크레딧의 금요일 이후 관측 및 국내 기관 매수 지속 여부를 점검한다."
+  ],
+  "conclusion": "금요일 급락 이후 반등의 지속성은 고객 계약과 조달, 외국인 수급, 다음 FOMC의 경로에 달렸다."
+};
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-07",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "title": "코스피, 반도체 약세 속 낙폭 축소 · 대만은 출하 재검토에 5% 하락",
+  "tags": [
+    "코스피 시장 폭",
+    "엔비디아",
+    "대만",
+    "소프트뱅크 CDS",
+    "FOMC",
+    "초장기 국고채",
+    "미국 23시간 거래"
+  ],
+  "lead": [
+    "코스피 5,223.94(-0.34%), 코스닥 707.27(-0.58%). 코스피는 장중 5,128.12까지 밀린 뒤 낙폭을 줄였다. 삼성전자·SK하이닉스가 하락했지만 코스피 상승 종목 626개가 하락 243개를 웃돌았다. 외국인과 기관은 양 시장에서 현물을 순매도했다.",
+    "엔비디아의 대만 일부 통제제품 출하 재검토가 공개된 뒤 대만 가권지수는 5.07% 밀렸다. 미국 금요일 기술주 조정이 아시아에 이어졌으나, 원화와 국내 보안·철강 및 배당주는 다른 방향으로 움직였다. 이번 주 FOMC와 CPI, 국고채 만기별 발행계획이 남아 있다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감 · 지수와 종목 폭의 차이",
+      "paragraphs": [
+        "코스피는 장중 5,341.44와 5,128.12 사이에서 움직였다. 신한 최종표의 상승·하락 종목은 코스피 626·243개, 코스닥 876·807개다. 삼성전자 -1.8%, SK하이닉스 -1.5%가 지수를 눌렀다. 신한이 제시한 20일선 약 5,113은 당시 기술적 관찰 기준이다. <a href=\"https://www.yna.co.kr/amp/view/AKR20261207119351008\" target=\"_blank\" rel=\"noopener noreferrer\">정규장 고·저점과 종가</a>",
+        "외국인은 코스피 -5,863억원과 코스닥 -861억원, 기관은 -3,040억원과 -1,431억원, 개인은 -14억원과 +2,278억원이었다. 신한 최종표를 일관되게 사용했다. 기타법인은 공개 마감에서 약 8,917억원 순매수로 집계됐다. 기타법인의 매수를 특정 기업의 자사주나 정책펀드 전액으로 배분할 자료는 없다. 원·달러는 15:30에 1,314.4원으로 8.3원 내렸다. <a href=\"https://www.yna.co.kr/amp/view/AKR20261207119351008\" target=\"_blank\" rel=\"noopener noreferrer\">환율·기타법인 집계</a>",
+        "현대제철 +4.8%, 롯데쇼핑 +5.0%, 안랩 +15.8%로 제공 마감에 나타났다. 저PBR·배당과 보안에 수요가 모였고, 철강에는 중국산 일부 도금강판의 반덤핑 조치 예고도 재료였다. 지수 하락과 비반도체 종목의 회복을 함께 읽는다."
+      ]
+    },
+    {
+      "no": "03",
+      "title": "대만 급락과 AI 신용 가격",
+      "paragraphs": [
+        "엔비디아의 미국 4일 장후 NT 10-Q는 대만의 일부 통제제품 출하에 대한 재평가를 공시했다. 한국과 대만의 첫 정규장인 7일 대만 가권은 38,886.28(-5.07%), TSMC는 -5.31%였다. 미국 4일 SOX -6.40%도 선행 요인이었다. 공시가 밝힌 범위는 일부 출하 재평가이며, 공급망 전체의 출하 중단을 확인한 것은 아니다. <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 공시</a> <a href=\"https://focustaiwan.tw/business/202612070013\" target=\"_blank\" rel=\"noopener noreferrer\">대만 종가·현지 시황</a>",
+        "Bloomberg 집계의 소프트뱅크 5년 CDS는 일본·한국 시각 5일 06:30 기준 약 585bp로 2009년 8월 이후 높았다. 7일에 알려진 과거 시점의 호가다. 4일 미국 장중 오라클 CDS 확대와 함께 AI 고객에 대한 익스포저가 큰 기업의 조달 부담을 관찰할 근거다. 신용보험 가격으로 당일 부도 확률이나 광범위한 HY 움직임을 계산하지 않는다. <a href=\"https://newsdig.tbs.co.jp/articles/withbloomberg/3138983?display=1\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg 집계의 관측 시각</a>",
+        "제공 TNB의 BI 네오클라우드 설비투자 전망 하향과 SemiAnalysis의 B300·GB300 11월 임대계약 가격 하락은 각 조사 범위에 해당한다. 증설 계획 조정과 실제 GPU 주문 취소, 계약 단가와 전체 시장 매출을 각각 확인한다. CXMT HBM3E와 YMTC 웨이퍼 투입 추정은 인증·수율·출하가 확인될 때 실제 공급 경로에 반영한다."
+      ]
+    },
+    {
+      "no": "04",
+      "title": "정책 일정 · 금리 결정과 재정 협상",
+      "paragraphs": [
+        "미국 금요일 비농업 고용 -6천 명과 이전 두 달 합계 -7.8만 명 수정이 한국 월요일의 선행 정보였다. 실업률 4.0%와 참가율 61.8%를 함께 보면 실업률 하락만으로 노동 수요 회복을 확인하기 어렵다. Nasdaq -2.37%, S&P500 -1.47%는 미국 4일 종가다. <a href=\"https://www.bls.gov/news.release/archives/empsit_12042026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">11월 고용 원문</a> <a href=\"https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06\" target=\"_blank\" rel=\"noopener noreferrer\">미국 4일 지수 종가</a>",
+        "한국시간 10일 04:00 FOMC 결정, 04:30 기자회견, 22:30 미국 11월 CPI 순이다. Macro Trader가 소개한 Goldman의 25bp 인상·1월 동결·3월 인상은 민간 경로다. 예상 점도표의 2027년 말 4.375%와 골드만 자체 전망 4.125%는 서로 다른 추정이다. Broadcom 실적은 미국 9일 장후 일정이다. <a href=\"https://www.federalreserve.gov/newsevents/2026-December.htm\" target=\"_blank\" rel=\"noopener noreferrer\">연준 일정</a> <a href=\"https://www.bls.gov/schedule/2026/12_sched_list.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 일정</a> <a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom 실적 공지</a>",
+        "미국 임시예산은 법률상 11일까지 적용된다. 의회와 행정부가 본예산 또는 연장안을 발효시키면 예산 공백을 피할 수 있다. 이란 관련 예산의 사용 범위는 협상 쟁점이다. 연장 가능성을 제시한 신한 전망과 예산안의 실제 처리 상태를 구분한다. 부채한도는 정부기관의 예산 만료와 다른 절차다. <a href=\"https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">임시예산법 §106</a> <a href=\"https://apnews.com/article/eeccad52e4d6cdebb884339ee8b438ba\" target=\"_blank\" rel=\"noopener noreferrer\">협상 쟁점</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "국내 채권 · 만기별 공급과 조건부 금리 전망",
+      "paragraphs": [
+        "김진일 금통위원은 6개월 뒤 점도표를 경제 여건 변화에 대한 조건부 전망으로 해석했다. 11월 동결 소수의견에 대해서는 전망 오차에 따른 과잉긴축과 취약 부문 부담을 언급했다. 제공 발언의 금리 변동성 4→3bp는 과거 관측이며 제도 단독 효과의 추정으로 쓰지 않는다. 3.75%는 확정 종착점으로 제시되지 않았다. <a href=\"https://www.yna.co.kr/view/AKR20261207100800002?section=market-plus%2Fall\" target=\"_blank\" rel=\"noopener noreferrer\">김진일 간담회 발언</a>",
+        "한화 FI Weekly의 보험사 초장기 수요 20~26조원과 20년 이상 발행 65.3조원은 2027년 가정이다. 보험사가 31~40%를 흡수할 때 기타 주체의 몫이 약 39~45조원이라는 계산이다. 10개 그룹의 만기 28.9조원에 과거 평균 수준인 33.3조원 발행을 놓으면 순발행 약 4.4조원이다. 발행금리와 은행 대출금리의 차이, 8일 KTB 발표에서 공개될 만기 배분이 영향을 좌우한다. <a href=\"https://news.einfomax.co.kr/news/articleView.html?idxno=4447820\" target=\"_blank\" rel=\"noopener noreferrer\">KTB 컨퍼런스 일정</a>"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "생산 중단 공시와 보안 지출",
+      "paragraphs": [
+        "LG에너지솔루션은 7일 사이버 사고 대응으로 글로벌 생산시설을 일시 중단했다고 공시했다. 제공 신한 마감에서 LG에너지솔루션 -2.7%, 안랩 +15.8%였다. 공시의 32.4%는 국내 법인 기준 중단 분야의 이전 매출을 연결 매출에 견준 비중이다. 실제 손실액은 생산 차질 기간, 재고와 납품 복구에 달렸다. <a href=\"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244\" target=\"_blank\" rel=\"noopener noreferrer\">생산중단 공시</a> <a href=\"https://www.yna.co.kr/view/AKR20261207138700003?section=industry%2Fall\" target=\"_blank\" rel=\"noopener noreferrer\">공시와 재가동 보도</a>",
+        "양자내성암호 전환은 인증서·키 관리와 기존 장비·소프트웨어 교체의 비용을 동반한다. Macro Trader 글의 지출 추정은 기관별 가정이다. 미 정부는 전환을 재촉하면서 즉각적이고 광범위한 위험으로 평가하지 않는다고 밝혔다. LG에너지솔루션 사고와 양자내성암호 전환의 기술적 관련성은 확인되지 않았다. <a href=\"https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">미 정부 공동성명</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "미국 23시간 거래 개시와 장기자본 거래",
+      "paragraphs": [
+        "Nasdaq과 NYSE Arca는 미국 6일 21:00 ET, 한국 7일 11:00부터 주 5일·하루 23시간 체제로 전환했다. 새 야간 세션은 21:00~04:00 ET이고 20:00~21:00에는 휴장한다. 장중 호가 깊이와 거래 규모는 시간대별로 확인해야 한다. 기존 ATS의 거래 집중도나 스프레드 통계로 첫 거래소 야간 세션의 거래비용을 산출할 수 없다. <a href=\"https://www.nasdaq.com/23-5-trading\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq 전환 안내</a> <a href=\"https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_%28Arca_Equities%29_%2811.10.2026%29.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">NYSE Arca 운영 규정</a>",
+        "LP Tracker의 세 건은 발표·집행 단계가 다르다. CPP는 Apollo와 Capital Power 인수 합의에서 약 50억 캐나다달러의 투자와 약 35% 지분을 예정했다. XRG 32%의 아르헨티나 LNG는 11월 30일 최종투자결정 발표로 2030년 첫 가스가 목표다. NBIM의 영국 쇼핑센터 97%·9억 파운드는 12월 4일 발표된 합의이며 8일 종결 예정이다. <a href=\"https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/\" target=\"_blank\" rel=\"noopener noreferrer\">Capital Power</a> <a href=\"https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html\" target=\"_blank\" rel=\"noopener noreferrer\">Eni·YPF·XRG</a> <a href=\"https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/fund-makes-new-retail-investment-in-the-uk/\" target=\"_blank\" rel=\"noopener noreferrer\">NBIM</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "8일 KTB 컨퍼런스의 2027년 만기별 발행과 장기물 수요",
+    "10일 새벽 FOMC와 Broadcom, 저녁 미국 CPI의 관측 순서",
+    "대만 일부 출하 재검토 범위·엔비디아 후속 10-Q·AI 개별 CDS",
+    "외국인 현물과 종목 폭, 반도체 지수 기여 변화",
+    "11일 미국 임시예산 시한과 ERCOT 데이터센터 보고서"
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-07"] = {
+  "changes": {
+    "maintained": [
+      "AI 고객의 투자 회수·계약 집행과 개별 회사의 차환 여력을 함께 본다.",
+      "예산·기금 발표와 실제 채권 발행·주식 매수의 시차를 추적한다."
+    ],
+    "new": [
+      "대만에서 출하 재검토와 미국 반도체 약세가 함께 반영됐고 가권이 5.07% 하락했다.",
+      "한국은 양 시장 외국인·기관 매도 중에도 상승 종목 우위와 원화 강세가 나타났다.",
+      "미국 거래소의 23시간 세션이 개시됐고 국고채 만기 구성·FOMC·CPI 발표가 다가왔다."
+    ]
+  },
+  "assessment": [
+    "대만과 국내 지수의 낙폭 차이, 코스피 시장 폭 개선, 기업별 CDS는 같은 방향의 신호가 아니었다. 반도체 뉴스가 실물 납기와 현금흐름에 전이되는지를 확인한다."
+  ],
+  "implications": [
+    "이번 주 발표는 금리와 기술주를 각각 움직일 수 있다. 증시 반응과 함께 통제제품 적용 범위, 신용 호가, 실제 장기물 공급을 확인한다."
+  ],
+  "conclusion": "한국 지수의 낙폭은 줄었고 외국인 현물 매도와 AI 신용·납품 위험은 남았다. 다음 판단은 금리 경로와 실제 사업 집행 자료에 달렸다."
+};

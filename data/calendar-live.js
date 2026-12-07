@@ -1,12 +1,12 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-12-03T14:19:24.873775+00:00",
-  "today": "2026-12-03",
+  "checkedAt": "2026-12-07T14:11:25.446780+00:00",
+  "today": "2026-12-07",
   "status": "partial",
   "sources": {
     "bea": {
       "status": "success",
-      "sha256": "cbebc02fc884f265b1ae3820134b5b0ac2202ace72974129b27665c2660f15cd",
+      "sha256": "4cb4da6910a1801cc418f4efe8a53f4a847b550f19b8ad0aeebd748d9ab69f5a",
       "events": 12
     },
     "bls": {
@@ -15,12 +15,12 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "f3ce46c26181369d60f9683155294ba95fa01f14faf94cd34b181c9bb5287fb4",
+      "sha256": "45508b5de5c5d7464b1eff8e6929bfc091d6a6a6981716b356b79164289ee15a",
       "events": 3
     },
     "te": {
       "status": "failed",
-      "error": "Calendar table missing"
+      "error": "Calendar timezone unverified"
     }
   },
   "events": [
@@ -2957,7 +2957,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-03",
       "scheduledAt": "2026-12-03T15:00:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "54.5",
       "consensus": "확인 필요",
@@ -2991,7 +2991,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-04",
       "scheduledAt": "2026-12-04T13:30:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "4.1%",
       "consensus": "확인 필요",
@@ -3025,7 +3025,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-04",
       "scheduledAt": "2026-12-04T13:30:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "165K",
       "consensus": "확인 필요",
@@ -3059,7 +3059,7 @@ window.MARKET_LEDGER.calendarLive={
       "dateBasis": "KST",
       "sourceLocalDate": "2026-12-04",
       "scheduledAt": "2026-12-04T15:00:00+00:00",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "actual": "확인 필요",
       "previous": "확인 필요",
       "consensus": "확인 필요",
@@ -3558,7 +3558,7 @@ window.MARKET_LEDGER.calendarLive={
   ],
   "warnings": [
     "BLS: 일정 수집 실패 · 기존 일정 유지 (HTTP Error 403: Forbidden)",
-    "Trading Economics: 일정·발표값 수집 실패 · 기존값 유지 (Calendar table missing)"
+    "Trading Economics: 일정·발표값 수집 실패 · 기존값 유지 (Calendar timezone unverified)"
   ],
   "coverage": "Trading Economics 미국 중요도 3 일정·실제치·시장 예상치·이전값 + BEA·BLS/FOMC 공식 일정. Investing.com 등급과 별개이며 공개 페이지 제공 기간만 수집합니다. 기존 리서치 일정은 별도 보존합니다."
 };
