@@ -1,7 +1,7 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-12-07T14:11:25.446780+00:00",
-  "today": "2026-12-07",
+  "checkedAt": "2026-12-08T14:31:59.713766+00:00",
+  "today": "2026-12-08",
   "status": "partial",
   "sources": {
     "bea": {
@@ -15,7 +15,7 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "45508b5de5c5d7464b1eff8e6929bfc091d6a6a6981716b356b79164289ee15a",
+      "sha256": "a3d0be72726a21c36ced8247ffd33a946c03e712250cad0fde0627f50ba4bdd2",
       "events": 3
     },
     "te": {
@@ -3090,7 +3090,7 @@ window.MARKET_LEDGER.calendarLive={
       "category": "경기",
       "importance": 2,
       "country": "미국",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "previous": "확인 필요",
       "consensus": "확인 필요",
       "actual": "확인 필요",

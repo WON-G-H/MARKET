@@ -535,3 +535,101 @@ window.MARKET_LEDGER.dailyAddenda["2026-12-07"] = {
   ],
   "conclusion": "한국 지수의 낙폭은 줄었고 외국인 현물 매도와 AI 신용·납품 위험은 남았다. 다음 판단은 금리 경로와 실제 사업 집행 자료에 달렸다."
 };
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-08",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "title": "코스피 5,300선 회복 · 외국인 매도 속 기관과 비반도체가 반등 견인",
+  "tags": [
+    "코스피 시장 폭",
+    "외국인 현물",
+    "코어위브",
+    "엔비디아",
+    "RBA",
+    "메모리 현물",
+    "FOMC"
+  ],
+  "lead": [
+    "코스피는 장중 5,105.98까지 밀렸다가 5,328.41(+2.00%)로 마감했다. 코스닥은 729.53(+3.15%)였다. 코스피 상승 종목이 724개로 늘었지만 외국인은 1조50억원을 순매도했고 서울 15:30 원·달러는 1,320.2원으로 5.8원 올랐다.",
+    "미국 7일 정규장에서는 엔비디아와 반도체 지수가 하락했다. 코어위브는 30억달러 주식·워런트 조달의 가격을 확정했다. 호주는 4.85%를 유지했다. 국내 주식 반등과 별개로 AI 업체의 실제 현금 유입과 중앙은행의 추가 긴축 경로를 확인한다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "코리아마켓 · 장중 저점에서 종가까지",
+      "paragraphs": [
+        "코스피는 5,113.64(-2.11%)로 출발해 5,105.98을 찍고 5,328.41로 마감했다. 신한 최종표 기준 코스피 상승 724개·하락 158개, 코스닥 상승 1,336개·하락 354개였다. 코스피에서 삼성전자 +0.8%, SK하이닉스 +2.9%와 함께 현대제철 +12.3%, KB금융 +3.6%, 하나금융지주 +2.4%가 올랐다. <a href=\"https://www.ppss.kr/news/articleView.html?idxno=325562\" target=\"_blank\" rel=\"noopener noreferrer\">장중 범위와 정규장 종가</a> <a href=\"https://www.kfenews.co.kr/news/articleViewAmp.html?idxno=669628\" target=\"_blank\" rel=\"noopener noreferrer\">15:30 환율</a>",
+        "같은 표의 현물 수급은 외국인 코스피 -10,050억원·코스닥 -776억원, 기관 +3,072억원·+837억원, 개인 -2,165억원·-135억원이었다. 외국인은 코스피에서 3거래일 연속 순매도했다. 신한은 기타법인과 연기금의 매수도 반등 배경으로 지목했다. 기타법인 매수의 세부 용도와 주체는 집계만으로 확인하기 어렵다.",
+        "LG에너지솔루션 +8.0%, 에코프로 +8.7%, 에코프로비엠 +11.8%였다. LG에너지솔루션은 정정공시에서 오창 1·2공장을 포함해 글로벌 시설 대부분의 재가동을 알렸다. 회사가 전한 8일 08:00 기준 생산 재개 시설은 15곳 중 13곳이다. 납품과 가동률 회복이 실제 실적에 미치는 영향은 후속 자료에서 확인한다. <a href=\"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200\" target=\"_blank\" rel=\"noopener noreferrer\">LG에너지솔루션 정정공시</a> <a href=\"https://www.yna.co.kr/view/AKR20261208030600003?section=economy%2Fall\" target=\"_blank\" rel=\"noopener noreferrer\">재가동 시설 집계</a>"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "미국 7일 마감 · 반도체 약세와 수출통제",
+      "paragraphs": [
+        "다우 50,420.61(-0.67%), S&P500 7,222.54(-1.02%), 나스닥 종합 23,826.04(-1.49%). 미래에셋 오전 스냅샷에서 SOX는 8,991.85(-3.96%), VIX는 23.26(+7.34%)이었다. 미국 10년물은 약 4.99%(-1.6bp), WTI 81.59달러(-2.29%), Brent 89.89달러(-2.30%)로 집계됐다. 주요 주가지수는 미국 7일 종가이며 금리·선물은 해당 스냅샷 시세다. <a href=\"https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b\" target=\"_blank\" rel=\"noopener noreferrer\">AP 미국 7일 마감</a>",
+        "엔비디아는 7일 -5.7%였다. 미 하원 위원회는 현지 7일 팀 테터 법무책임자의 2일 비공개 증언 녹취록을 공개했다. 증언은 거래 제한 대상 관리와 OEM 통지 절차에 관한 의회 점검을 보여준다. 4일 NT 10-Q가 밝힌 대만 일부 통제제품 출하 검토와 의회 증언은 별도 기록이다. 이번 녹취록 공개에서 신규 수출허가 변경이나 제재 결정은 확인되지 않았다. <a href=\"https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 주가</a> <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview\" target=\"_blank\" rel=\"noopener noreferrer\">미 하원 녹취록 공개</a> <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 NT 10-Q</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "AI 신용 · 코어위브 주식성 자금과 차환",
+      "paragraphs": [
+        "코어위브는 미국 7일 보통주 700만 주와 선납형 워런트 4,300만 개를 주당 60달러에 매각하고 행사가 95달러의 분리형 워런트 5,000만 개를 붙이는 30억달러 조달의 가격을 확정했다. 인수단을 통해 Jane Street가 매입할 예정이고 종결 목표는 9일이다. 분리형 워런트의 대금 유입은 향후 행사에 달렸다. <a href=\"https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">CoreWeave 조달 가격·종결 조건</a>",
+        "회사는 4분기 시장가 발행으로 약 6.5억달러를 이미 조달했고 신규 고객 선급금은 15억달러 초과를 예상했다. 별도 43억달러 자산 기반 지연인출 대출은 SOFR+300bp로 가격을 확정했다. 2027년까지 기존 수주잔고의 모회사 자금 소요를 충당할 수 있다는 회사의 추정은 각 거래 이행을 전제로 한다. <a href=\"https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">회사 조달계획과 자금 구분</a>",
+        "신한 경제분석은 하이퍼스케일러 5사의 3분기 FCF 합산을 -318억달러로 집계했다. 별도 분석 대상인 자본구조 취약군의 2027년 원리금은 435억달러로 추정했고 60% 이상이 하반기에 집중된다고 봤다. 단일 발행사의 조달 접근과 업종 내 취약 차주의 상환 여력을 함께 본다. 자금 조달이 편해져도 계약 이행과 투자 회수에는 시차가 있다."
+      ]
+    },
+    {
+      "no": "05",
+      "title": "반도체 · D램 계약 가격과 현물 흐름",
+      "paragraphs": [
+        "전자신문은 주요 고객사 대상 삼성전자 4분기 D램 계약 가격이 전분기 대비 약 20% 올랐다고 보도했다. 8일 신한 IT에 인용된 DRAMeXchange 현물은 DDR5 16Gb 57.1달러(일 -1.27%, 주 -4.83%, 월 -5.10%), DDR4 8Gb 37.195달러(일 보합), NAND 64Gb MLC 45.087달러(일 +0.41%)였다. 분기 고객 계약과 개별 현물 품목의 일·주·월 등락은 측정 범위가 다르다. <a href=\"https://www.etnews.com/20261207000341\" target=\"_blank\" rel=\"noopener noreferrer\">삼성전자 계약 가격 보도</a>",
+        "중국의 3D 낸드 본딩 기술 수출규제 가능성은 검토 보도 단계다. 새 제한이 확정될 경우 특허 계약과 실제 공정 적용 범위를 확인한다. AI용 MLCC와 고사양 기판의 공급 증설은 제조사별 승인과 납기, 실제 공급단가를 기준으로 본다."
+      ]
+    },
+    {
+      "no": "06",
+      "title": "통화정책 · 호주 금리 동결, 미국은 결정 대기",
+      "paragraphs": [
+        "RBA는 8일 기준금리를 만장일치로 4.85%에 동결했다. 성명은 높은 연료비와 국내 공급능력 제약을 지목하고 2027년 말에 물가가 목표 범위 상단인 3%로 복귀할 것으로 봤다. 불록 총재는 이번 회의에서 동결만 논의했다고 밝혔다. 제공 발언에서 추가 인상 필요성은 열어 두고 2월까지 물가 둔화의 지속성을 보겠다고 설명했다. <a href=\"https://www.rba.gov.au/media-releases/2026/mr-26-33.html\" target=\"_blank\" rel=\"noopener noreferrer\">RBA 금리 결정문</a> <a href=\"https://www.watc.wa.gov.au/media/u3ebdtie/rba-update-december-2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">기자회견 요약</a>",
+        "신한 FOMC 프리뷰는 25bp 인상으로 목표범위 4.00~4.25%를 예상했다. 고용 둔화 이후의 정책 메시지와 2027년 점도표가 추가 재평가의 변수다. 한국시간 10일 04:00 결정, 04:30 기자회견, 22:30 미국 11월 CPI 순이며 Broadcom은 미국 9일 장후 실적을 발표한다. <a href=\"https://www.federalreserve.gov/newsevents/2026-December.htm\" target=\"_blank\" rel=\"noopener noreferrer\">연준 일정</a> <a href=\"https://www.bls.gov/schedule/2026/12_sched_list.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 일정</a> <a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom IR 일정</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "한국 대외수지와 국고채 공급",
+      "paragraphs": [
+        "한국은행의 10월 국제수지 잠정치는 경상수지 503.6억달러 흑자다. IT 품목이 상품수출 증가를 주도했다. 이 수치는 월간 대외거래 흐름이며, 8일 원·달러 상승이나 외국인 주식 매도와 직접 대응하는 일일 환전 집계는 아니다. <a href=\"https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11067545&oldMenuNo=201150&programType=newsData&relate=Y\" target=\"_blank\" rel=\"noopener noreferrer\">한국은행 10월 국제수지</a>",
+        "재정경제부 KTB 컨퍼런스는 WGBI 편입 이후 국채시장 발전과 2027년 국내외 시장 여건을 다뤘다. 장기물 수급을 판단할 때는 전체 발행뿐 아니라 만기별 배분과 보험사 수요를 확인한다. <a href=\"https://mofe.go.kr/nw/nes/detailNesDtaView.do?menuNo=4010100&searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080160\" target=\"_blank\" rel=\"noopener noreferrer\">재정경제부 컨퍼런스 자료</a>",
+        "한국장 마감 후 발표된 미국 10월 상품·서비스 무역 적자는 1,203억달러로 9월 수정치 1,045억달러에서 확대됐다. 일일 주가 반등의 배경은 국내 거래 시간에 확인된 수급과 종목 흐름으로 해석한다. <a href=\"https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">미 경제분석국 10월 무역수지</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "코스피 외국인 현물 매도가 줄어드는지, 기관 매수와 비반도체 상승 종목 확산이 이어지는지 확인한다.",
+    "코어위브 주식성 발행의 실제 종결과 엔비디아 후속 SEC 공시를 점검한다.",
+    "한국시간 10일 04:00 FOMC 결정과 04:30 기자회견, Broadcom 미국 9일 장후 실적, 10일 22:30 미국 CPI를 확인한다."
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-08"] = {
+  "changes": {
+    "maintained": [
+      "외국인 현물 매도와 AI 공급망의 조달·공시 위험을 추적한다."
+    ],
+    "new": [
+      "코스피는 장중 2%대 약세에서 +2.00%로 반전했고 코스닥은 +3.15%였다.",
+      "코어위브는 30억달러 조달의 가격을 확정했고 RBA는 4.85%를 유지했다."
+    ]
+  },
+  "assessment": [
+    "상승 종목 확산과 기관 매수로 미국 반도체 약세의 국내 파급이 완화됐다. 외국인 지속 매도와 원화 약세도 함께 관측됐다.",
+    "AI 신용에서는 가격 확정, 거래 종결, 대출 인출, 고객 선급금 수령을 순서대로 확인한다."
+  ],
+  "implications": [
+    "국내 반등의 지속성은 외국인 현물 수급과 업종별 이익 전망을 함께 확인한다. 미국에서는 FOMC·CPI와 Broadcom 실적이 금리와 AI 투자 기대에 각각 영향을 줄 수 있다."
+  ],
+  "conclusion": "국내 반등의 폭은 넓었다. 지속성은 외국인 매도 완화, AI 신용 여건, 반도체 계약과 현물 가격의 후속 흐름에 달렸다."
+};

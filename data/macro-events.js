@@ -8536,3 +8536,226 @@ window.MARKET_LEDGER.macroEvents.selectionLog.push({
 })();
 
 window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-07";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-10-14-coreweave-credit-shock");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-08",
+  "reason": "12월 8일 후속 · 코어위브 주식·워런트 가격 확정",
+  "previous": {
+    "coverage": "한국 4일 대출 조건 보도까지",
+    "phase": "계약 기반 조달 진전"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec08-crwv-pricing",
+    "title": "코어위브 30억달러 주식성 조달과 43억달러 대출 가격 확정",
+    "publisher": "CoreWeave IR",
+    "publishedAt": "2026-12-07",
+    "observedAt": "미국 7일 회사 발표",
+    "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+    "verification": "발행 조건·종결 예정일·대출 조건을 회사 발표에서 확인",
+    "note": "기존 수주잔고 자금 전망은 거래 종결과 선급금 수취에 의존."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 8일 후속 · 코어위브 주식·워런트 가격 확정",
+  "paragraphs": [
+    "미국 7일 회사는 Jane Street가 인수단을 통해 매입할 30억달러 주식성 발행의 가격을 확정했다. 주당 60달러의 보통주 700만 주 및 선납형 워런트 4,300만 개에 행사가 95달러의 분리형 워런트 5,000만 개가 붙는다. 종결은 조건 충족을 전제로 9일 예정이다.",
+    "별도 43억달러 지연인출 대출의 금리는 SOFR+300bp로 정해졌다. 4분기 시장가 발행 약 6.5억달러는 이미 조달했고 15억달러 초과 고객 선급금은 예상액이다. 기존 수주잔고의 2027년 모회사 자금 소요를 충당할 수 있다는 판단은 회사 추정이다. 조달 종결과 고객 대금 수령, 인프라 가동 이후 현금 회수를 추적한다."
+  ],
+  "sourceIds": [
+    "dec08-crwv-pricing"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-08",
+  "session": "미국 7일 발표 · 한국 8일 반영",
+  "title": "12월 8일 후속 · 코어위브 주식·워런트 가격 확정",
+  "paragraphs": [
+    "미국 7일 회사는 Jane Street가 인수단을 통해 매입할 30억달러 주식성 발행의 가격을 확정했다. 주당 60달러의 보통주 700만 주 및 선납형 워런트 4,300만 개에 행사가 95달러의 분리형 워런트 5,000만 개가 붙는다. 종결은 조건 충족을 전제로 9일 예정이다.",
+    "별도 43억달러 지연인출 대출의 금리는 SOFR+300bp로 정해졌다. 4분기 시장가 발행 약 6.5억달러는 이미 조달했고 15억달러 초과 고객 선급금은 예상액이다. 기존 수주잔고의 2027년 모회사 자금 소요를 충당할 수 있다는 판단은 회사 추정이다. 조달 종결과 고객 대금 수령, 인프라 가동 이후 현금 회수를 추적한다."
+  ],
+  "sourceIds": [
+    "dec08-crwv-pricing"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-08",
+  "title": "12월 8일 후속 · 코어위브 주식·워런트 가격 확정",
+  "paragraphs": [
+    "미국 7일 회사는 Jane Street가 인수단을 통해 매입할 30억달러 주식성 발행의 가격을 확정했다. 주당 60달러의 보통주 700만 주 및 선납형 워런트 4,300만 개에 행사가 95달러의 분리형 워런트 5,000만 개가 붙는다. 종결은 조건 충족을 전제로 9일 예정이다.",
+    "별도 43억달러 지연인출 대출의 금리는 SOFR+300bp로 정해졌다. 4분기 시장가 발행 약 6.5억달러는 이미 조달했고 15억달러 초과 고객 선급금은 예상액이다. 기존 수주잔고의 2027년 모회사 자금 소요를 충당할 수 있다는 판단은 회사 추정이다. 조달 종결과 고객 대금 수령, 인프라 가동 이후 현금 회수를 추적한다."
+  ],
+  "sourceIds": [
+    "dec08-crwv-pricing"
+  ]
+});
+  event.reactions.push({
+  "market": "AI 신용·자본시장",
+  "window": "미국 12월 7일 가격 확정",
+  "observation": "30억달러 주식성 발행 · 43억달러 대출 SOFR+300bp",
+  "interpretation": "주식성 조달과 자산 기반 대출을 통해 자본시장 접근이 관찰됐다. 발행 종결과 대출 인출은 후속 확인 사항이다.",
+  "sourceIds": [
+    "dec08-crwv-pricing"
+  ]
+});
+  event.coverage = "12월 7일 회사 발표의 증권 발행 및 대출 가격까지";
+  event.phase = "발행 종결·대출 인출·고객 선급금 수취";
+  event.updatedAt = event.casebook.editedAt = "2026-12-08";
+})();
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-08",
+  "reason": "12월 8일 후속 · 테터 녹취록 공개와 미국 반도체 약세",
+  "previous": {
+    "coverage": "미국 4일 장후 공시와 한국·대만 7일 정규장 반응",
+    "phase": "대만 출하 범위와 후속 10-Q 확인"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec08-nv-teter",
+    "title": "팀 테터 12월 2일 증언 녹취록 공개",
+    "publisher": "미 하원 외교위·미중전략경쟁특위",
+    "publishedAt": "2026-12-07",
+    "observedAt": "미국 7일 공개, 증언은 2일",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+    "verification": "위원회 공개문과 녹취록 링크 확인",
+    "note": "질의·증언은 새로운 규제 집행이나 제재 결정과 별개."
+  },
+  {
+    "id": "dec08-nv-close",
+    "title": "엔비디아 -5.7% 및 반도체주 약세",
+    "publisher": "AP·제공 미래에셋 시황",
+    "publishedAt": "2026-12-08",
+    "observedAt": "미국 7일 정규장",
+    "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50",
+    "verification": "AP의 엔비디아 등락률과 제공 시황의 SOX 확인",
+    "note": "SOX 수익률은 미래에셋 8일 아침 스냅샷 기준."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 8일 후속 · 테터 녹취록 공개와 미국 반도체 약세",
+  "paragraphs": [
+    "미 하원 외교위와 미중전략경쟁특위가 7일 팀 테터 엔비디아 법무책임자의 2일 증언 녹취록을 공개했다. 거래제한 대상 관리와 OEM 통지는 의회의 점검 대상이다. 이번 공개에서 수출허가 변경이나 신설 제재는 확인되지 않았다.",
+    "미국 7일 정규장 엔비디아 -5.7%, SOX -3.96%. 4일 대만 일부 출하 재검토 공시와 전반적인 AI 투자 우려가 함께 반영된 거래일이다. 녹취록 단독으로 주가의 등락을 설명하기 어렵다."
+  ],
+  "sourceIds": [
+    "dec08-nv-teter",
+    "dec08-nv-close"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-08",
+  "session": "미국 7일 장 및 의회 공개 · 한국 8일 반영",
+  "title": "12월 8일 후속 · 테터 녹취록 공개와 미국 반도체 약세",
+  "paragraphs": [
+    "미 하원 외교위와 미중전략경쟁특위가 7일 팀 테터 엔비디아 법무책임자의 2일 증언 녹취록을 공개했다. 거래제한 대상 관리와 OEM 통지는 의회의 점검 대상이다. 이번 공개에서 수출허가 변경이나 신설 제재는 확인되지 않았다.",
+    "미국 7일 정규장 엔비디아 -5.7%, SOX -3.96%. 4일 대만 일부 출하 재검토 공시와 전반적인 AI 투자 우려가 함께 반영된 거래일이다. 녹취록 단독으로 주가의 등락을 설명하기 어렵다."
+  ],
+  "sourceIds": [
+    "dec08-nv-teter",
+    "dec08-nv-close"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-08",
+  "title": "12월 8일 후속 · 테터 녹취록 공개와 미국 반도체 약세",
+  "paragraphs": [
+    "미 하원 외교위와 미중전략경쟁특위가 7일 팀 테터 엔비디아 법무책임자의 2일 증언 녹취록을 공개했다. 거래제한 대상 관리와 OEM 통지는 의회의 점검 대상이다. 이번 공개에서 수출허가 변경이나 신설 제재는 확인되지 않았다.",
+    "미국 7일 정규장 엔비디아 -5.7%, SOX -3.96%. 4일 대만 일부 출하 재검토 공시와 전반적인 AI 투자 우려가 함께 반영된 거래일이다. 녹취록 단독으로 주가의 등락을 설명하기 어렵다."
+  ],
+  "sourceIds": [
+    "dec08-nv-teter",
+    "dec08-nv-close"
+  ]
+});
+  event.reactions.push({
+  "market": "미국 반도체",
+  "window": "12월 7일 미국 정규장",
+  "observation": "엔비디아 -5.7% · SOX -3.96%",
+  "interpretation": "출하 검토 공시 후 미국 반도체 약세가 이어졌다. 녹취록 공개와 시장 등락의 인과는 미확인.",
+  "sourceIds": [
+    "dec08-nv-teter",
+    "dec08-nv-close"
+  ]
+});
+  event.coverage = "12월 7일 미국 정규장 및 하원 증언록 공개까지";
+  event.phase = "후속 SEC 공시·출하 영향·수출통제 집행 확인";
+  event.updatedAt = event.casebook.editedAt = "2026-12-08";
+})();
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-27-korea-policy-flow-rally");
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-08",
+  "reason": "12월 8일 후속 · 장중 반전과 외국인 현물 순매도",
+  "previous": {
+    "coverage": "한국 7일 정규장과 시장 폭까지",
+    "phase": "정책 매수 확인과 현물 수급 추적"
+  }
+});
+  event.sources.push(...[
+  {
+    "id": "dec08-kr-reversal",
+    "title": "한국 8일 정규장 코스피 저점과 종가·주체별 매매",
+    "publisher": "제공 신한 최종 마감·PPSS",
+    "publishedAt": "2026-12-08",
+    "observedAt": "한국 8일 정규장",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=325562",
+    "verification": "제공 마감표와 공개 종가·장중 범위 대조",
+    "note": "현물 수급·종목 폭은 신한 최종표 기준."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 8일 후속 · 장중 반전과 외국인 현물 순매도",
+  "paragraphs": [
+    "코스피는 5,105.98까지 하락한 뒤 5,328.41(+2.00%)로 마감했다. 상승 724개·하락 158개로 종목 폭이 개선됐고, 코스닥은 +3.15%였다. 신한 최종표에서 코스피 외국인은 1조50억원을 순매도했고 기관은 3,072억원을 순매수했다.",
+    "배터리·금융·철강 강세와 반도체 반등이 겹친 거래일이었다. 신한은 기타법인과 연기금이 매도를 흡수했다고 평가했다. 특정 정책기금의 집행은 공식 자료로 확인이 필요하다."
+  ],
+  "sourceIds": [
+    "dec08-kr-reversal"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-08",
+  "session": "한국 8일 정규장",
+  "title": "12월 8일 후속 · 장중 반전과 외국인 현물 순매도",
+  "paragraphs": [
+    "코스피는 5,105.98까지 하락한 뒤 5,328.41(+2.00%)로 마감했다. 상승 724개·하락 158개로 종목 폭이 개선됐고, 코스닥은 +3.15%였다. 신한 최종표에서 코스피 외국인은 1조50억원을 순매도했고 기관은 3,072억원을 순매수했다.",
+    "배터리·금융·철강 강세와 반도체 반등이 겹친 거래일이었다. 신한은 기타법인과 연기금이 매도를 흡수했다고 평가했다. 특정 정책기금의 집행은 공식 자료로 확인이 필요하다."
+  ],
+  "sourceIds": [
+    "dec08-kr-reversal"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-08",
+  "title": "12월 8일 후속 · 장중 반전과 외국인 현물 순매도",
+  "paragraphs": [
+    "코스피는 5,105.98까지 하락한 뒤 5,328.41(+2.00%)로 마감했다. 상승 724개·하락 158개로 종목 폭이 개선됐고, 코스닥은 +3.15%였다. 신한 최종표에서 코스피 외국인은 1조50억원을 순매도했고 기관은 3,072억원을 순매수했다.",
+    "배터리·금융·철강 강세와 반도체 반등이 겹친 거래일이었다. 신한은 기타법인과 연기금이 매도를 흡수했다고 평가했다. 특정 정책기금의 집행은 공식 자료로 확인이 필요하다."
+  ],
+  "sourceIds": [
+    "dec08-kr-reversal"
+  ]
+});
+  event.reactions.push({
+  "market": "한국 주식·수급",
+  "window": "12월 8일 정규장",
+  "observation": "코스피 +2.00% · 코스닥 +3.15% · 코스피 외국인 -1조50억원",
+  "interpretation": "기관 순매수와 상승 종목 확산이 외국인 현물 매도와 공존했다.",
+  "sourceIds": [
+    "dec08-kr-reversal"
+  ]
+});
+  event.coverage = "한국 8일 정규장과 시장 폭까지";
+  event.phase = "외국인 현물 수급과 정책 집행 확인";
+  event.updatedAt = event.casebook.editedAt = "2026-12-08";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-08";
