@@ -633,3 +633,100 @@ window.MARKET_LEDGER.dailyAddenda["2026-12-08"] = {
   ],
   "conclusion": "국내 반등의 폭은 넓었다. 지속성은 외국인 매도 완화, AI 신용 여건, 반도체 계약과 현물 가격의 후속 흐름에 달렸다."
 };
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-09",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "title": "반도체가 코스피를 눌렀고 국고채 장기물은 강세",
+  "tags": [
+    "코스피",
+    "반도체",
+    "메모리 가격",
+    "국고채 장기물",
+    "FOMC",
+    "Modexus"
+  ],
+  "lead": [
+    "코스피 5,260.88(-1.27%), 코스닥 724.63(-0.67%)로 전일 반등을 일부 반납했다. 코스피 외국인은 9,223억원을 순매도해 4거래일째 매도였다. 삼성전자·SK하이닉스가 하락한 가운데 코스피 상승 475개가 하락 390개를 웃돌았다.",
+    "재정경제부가 2027년 국고채 장기물 목표 비중을 35%에서 30%로 낮췄고, 9일 한국은행이 국고채 1.5조원을 단순매입했다. 10년·3년 금리차는 13.6bp까지 좁혀졌다. 미국 FOMC의 결정과 점도표는 한국시간 10일 새벽 일정이다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 정규장 · 대형 반도체 약세와 종목 폭",
+      "paragraphs": [
+        "코스피는 1.63% 하락 출발한 뒤 한때 낙폭을 줄였고 5,260.88로 마감했다. 코스닥은 724.63이었다. 원·달러 주간 종가는 1,319.9원(-0.3원). 신한 최종표의 상승·하락 종목은 코스피 475·390개, 코스닥 773·872개였다. <a href=\"https://mobile.newsis.com/view/NISX20261209_0003902229\" target=\"_blank\" rel=\"noopener noreferrer\">한국 마감·15:30 환율</a>",
+        "신한 최종표에서 외국인은 코스피 9,223억원·코스닥 1,243억원 순매도했다. 기관은 코스피 3,713억원 순매도, 코스닥 766억원 순매수였다. 개인은 각각 3,444억원·644억원 순매수했다. 신한이 집계한 코스피 기타법인 순매수는 약 1조원이다. 집계 시점에 따라 일부 공개 마감의 순매매액과 차이가 있다.",
+        "삼성전자 -2.46%, SK하이닉스 -3.23%, 삼성전기 -2.17%였다. 삼성바이오로직스 +4.84%, 현대차 +1.48%, 현대오토에버 +2.7%로 업종이 갈렸다. 반도체 대형주의 지수 영향이 컸고 코스닥의 상승 종목 폭은 더 약했다."
+      ]
+    },
+    {
+      "no": "03",
+      "title": "미국 8일 마감과 엔비디아 수출통제",
+      "paragraphs": [
+        "미국 8일 정규장에서 다우 50,738.80(+0.63%), S&P500 7,257.08(+0.48%), 나스닥 24,026.10(+0.84%)였다. 미래에셋 아침 시황 기준 SOX -0.65%, 미 10년물 약 5.02%(+2.8bp), WTI 82.29달러(+0.74%)였다. 대형 소프트웨어 반등과 반도체 약세가 공존했다. <a href=\"https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e\" target=\"_blank\" rel=\"noopener noreferrer\">AP 미국 8일 종가</a>",
+        "미 법무부는 8일 Megaspeed 관련 수출통제 사건의 추가 기소장을 공개했다. 추가 피고인은 Shuwei Shao이며 기소 혐의는 법원의 판단을 남겨두고 있다. 엔비디아 및 젠슨 황과 관련한 의회·공시 사안은 별도 절차다. 한국장 마감 기준 4일 공시에 이어 제출될 엔비디아 10-Q와 실제 출하 조건을 확인할 필요가 있었다. <a href=\"https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\" target=\"_blank\" rel=\"noopener noreferrer\">미 법무부 발표</a> <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 NT 10-Q</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "메모리 · 범용 계약가와 HBM의 온도 차",
+      "paragraphs": [
+        "DRAMeXchange의 11월 메모리카드·USB용 NAND 128Gb MLC 평균 계약가는 28.2달러로 전월비 8.0% 하락했다. 9일 신한 IT의 별도 현물 품목인 NAND 64Gb MLC는 45.087달러로 일간 보합이었다. DDR5 16Gb 현물은 56.5달러(하루 -1.05%, 1주 -4.93%, 1개월 -6.09%), DDR4 8Gb는 37.195달러로 일간 보합이었다. <a href=\"https://news.sbs.co.kr/english/article.do?news_id=N1008884834\" target=\"_blank\" rel=\"noopener noreferrer\">범용 NAND 계약가 보도</a>",
+        "Bloomberg가 인용한 TrendForce의 2027년 1분기 전체 NAND 계약가 보합~5% 하락과 Bernstein의 메모리 가격 정점 전망은 민간 추정이다. KB증권이 본 낮은 하이퍼스케일러 재고와 HBM 주문 강도는 고성능 제품의 근거리 수요를 뒷받침하는 별도 관찰이다. 9일 신한 실적 자료에서 271개 국내 기업의 2027년 순이익 전망은 전월비 +0.5%였고, 361개 표본의 4분기 전망은 -1.5%였다. 표본과 예측 기간이 다른 만큼 제품별 출하·가격·이익 수정 폭을 확인한다. <a href=\"https://finance.yahoo.com/technology/ai/articles/cracks-emerge-memory-supercycle-threats-223000366.html\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg 보도</a> <a href=\"https://www.trendforce.com/research/download/RP261209WP\" target=\"_blank\" rel=\"noopener noreferrer\">TrendForce NAND 자료</a>",
+        "삼성전자는 미국 데이터센터 냉각업체 Modexus Solutions 인수 계약을 발표했다. 100% 지분 인수 가치 약 145억달러, 거래종결 목표 2027년 3분기다. FläktGroup에 이은 냉각사업 확대이며 인수 효과는 규제·주주 승인과 실제 통합에 달려 있다. <a href=\"https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth\" target=\"_blank\" rel=\"noopener noreferrer\">삼성전자 발표</a> <a href=\"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009\" target=\"_blank\" rel=\"noopener noreferrer\">취득결정 공시</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "재정·채권 · 내년 장기물 발행 비중 축소",
+      "paragraphs": [
+        "재정경제부가 8일 한국장 마감 후 공개한 2027년 국고채 총발행 계획은 219.8조원이다. 상반기 비중은 55~60%, 만기별 목표는 단기 35%, 중기 35%, 장기 30%다. 장기물(20·30·50년) 목표는 올해 계획 35%에서 낮아졌고, 보도된 올해 실제 발행 비중 30.7%와는 0.7%p 차이다. 세부 계획은 이달 말 공개 예정이다. <a href=\"https://www.yna.co.kr/view/AKR20261208125551002\" target=\"_blank\" rel=\"noopener noreferrer\">국고채 발행 계획</a> <a href=\"https://www.yna.co.kr/view/AKR20261209040900008\" target=\"_blank\" rel=\"noopener noreferrer\">장기물 비교 기준</a>",
+        "9일 한은은 보유 채권 만기도래에 대응한 재매입으로 국고채 1.5조원을 단순매입했다. 금투협 집계 인용 마감은 3년 3.640%(-4.2bp), 10년 3.776%(-6.7bp), 20년 3.915%(-8.0bp), 30년 3.891%(-7.9bp)다. 10년·3년 금리차 13.6bp는 약 2년 만에 가장 좁았다. 내년 공급 부담 완화와 당일 재매입, 지표물 교체 및 대규모 만기가 함께 작용한 거래일이다. <a href=\"https://www.bok.or.kr/portal/bbs/P0001773/view.do?menuNo=200295&nttId=11067608\" target=\"_blank\" rel=\"noopener noreferrer\">한은 매입 결과</a> <a href=\"https://www.etoday.co.kr/news/view/2658987\" target=\"_blank\" rel=\"noopener noreferrer\">채권 정규장 마감</a>",
+        "제공된 12월 1~8일 회사채 집계에서 다우기술은 1,000억원 모집에 2,000억원 확정, 발행금리 4.734%였다. SK 3년물 2,100억원과 한국금융지주 두 트랜치 각 2,500억원은 집계 시점의 미확정 발행 규모다. 일부 우량물 증액은 개별 수요예측 관측이다."
+      ]
+    },
+    {
+      "no": "06",
+      "title": "중앙은행 · 점도표 전망과 국내 긴축",
+      "paragraphs": [
+        "한화 프리뷰는 25bp 인상과 2027년 말 점도표 중간값 4.375% 가능성을 제시했다. 해당 값은 목표범위 상단 4.50%에 해당한다. 50bp 인상 소수의견 가능성, 한화의 1분기 추가 인상 후 동결 경로는 모두 회의 전 전망이다. 공식 일정은 한국시간 10일 04:00 성명·SEP, 04:30 기자회견이다. Broadcom은 미국 9일 장후, 11월 미국 CPI는 한국시간 10일 22:30 예정이다. <a href=\"https://www.federalreserve.gov/newsevents/2026-December.htm\" target=\"_blank\" rel=\"noopener noreferrer\">연준 일정</a> <a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom 일정</a> <a href=\"https://www.bls.gov/schedule/2026/12_sched_list.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 일정</a>",
+        "신현송 총재는 FT 대담에서 물가가 2%로 수렴한다는 확신이 들 때까지 긴축을 유지하겠다고 설명했다. 반도체 이익과 내수 사이에는 시차가 있고 원화 강세는 가계 구매력에 도움이 된다는 견해다. 두 대기업 이익이 국민소득의 5분의 1 이상이라는 수치는 총재 발언의 비교다. 2028년 이후 이익 가시성과 장기금리 상승의 원인에는 불확실성이 남는다고 했다. <a href=\"https://www.jabon.co.kr/news/articleView.html?idxno=9869\" target=\"_blank\" rel=\"noopener noreferrer\">신현송 FT 대담 보도</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "아시아·유럽 물가 · 수요와 공급 비용",
+      "paragraphs": [
+        "중국 국가통계국의 11월 CPI는 전년비 +0.6%, 근원 +0.8%였다. PPI는 전년비 +5.3%, 전월비 -0.3%였다. 식품 가격 하락이 CPI를 눌렀고 원유·비철금속 하락은 생산자물가에 영향을 줬다. 일부 첨단 제조가격은 전월보다 올랐다. <a href=\"https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html\" target=\"_blank\" rel=\"noopener noreferrer\">중국 국가통계국 발표</a>",
+        "제공 발언에서 우에다 총재는 물가를 2%에 안정시키기 위해 완화 정도를 조정할 필요를 설명했다. 25bp 인상이 당좌예금 이자비용을 연 1조엔 늘릴 수 있다는 추산은 금리 설정의 목표와 별개다. 라가르드는 에너지 충격이 길어졌고 현재 절제된 대응이 적절했다고 평가했다. <a href=\"https://uk.finance.yahoo.com/news/lagarde-says-measured-response-rates-092631577.html\" target=\"_blank\" rel=\"noopener noreferrer\">라가르드 발언 보도</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "한국시간 10일 04:00 FOMC 성명과 SEP, 04:30 기자회견에서 인상 속도와 2027년 금리 분포를 확인한다.",
+    "Broadcom 가이던스와 엔비디아 후속 10-Q에서 실제 주문·출하 범위를 확인한다.",
+    "국내 선물·옵션 동시만기 수급, 국고채 지표물 교체 후 장단기 금리차, 10일 22:30 미국 CPI를 확인한다."
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-09"] = {
+  "changes": {
+    "maintained": [
+      "대형 AI 공급망의 납품·자금조달과 국내 외국인 현물 수급을 추적한다."
+    ],
+    "new": [
+      "코스피는 전일 반등을 일부 반납했고 외국인은 4거래일 연속 순매도했다.",
+      "내년 국고채 만기 배분이 공개됐고, 한은 단순매입과 함께 10년·3년 금리차가 좁혀졌다."
+    ]
+  },
+  "assessment": [
+    "대형 반도체의 낙폭에 비해 코스피 종목 폭은 견조했다. 외국인·기관이 코스피에서 함께 매도했고 코스닥 기관은 순매수했다.",
+    "국고채 장기물은 내년 공급과 연말 수급에 반응했다. 정책금리 경로 판단에는 FOMC와 물가 발표가 추가로 필요하다."
+  ],
+  "implications": [
+    "반도체에서는 범용 현물 약세가 서버 계약가·HBM 주문·이익 추정치에 전달되는지를 본다. 장기물은 실제 월별 발행 및 만기 교체 이후 금리차로 반응의 지속성을 평가한다."
+  ],
+  "conclusion": "반도체와 국고채 장기물은 다른 방향으로 움직였다. 제품별 가격 정점과 정책금리 전망, 실제 국채 공급 규모를 각각 확인한다."
+};
