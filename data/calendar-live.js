@@ -1,12 +1,12 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-12-09T15:22:16.742631+00:00",
-  "today": "2026-12-10",
+  "checkedAt": "2026-12-12T02:34:55.972016+00:00",
+  "today": "2026-12-12",
   "status": "partial",
   "sources": {
     "bea": {
       "status": "success",
-      "sha256": "4cb4da6910a1801cc418f4efe8a53f4a847b550f19b8ad0aeebd748d9ab69f5a",
+      "sha256": "532fef4dbe7fd1cf1d63b3597ed51f6e4f68186c34e62a9ace88e94849e32950",
       "events": 12
     },
     "bls": {
@@ -15,7 +15,7 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "28c951dbf92f0b8bc05f86daee614645ed7ef8d138f965de9de1e0dcefb15b35",
+      "sha256": "a7f6e2e3c7019dd9aa12f8603b625d4f5699b84f1a59f4018ef8a8804bc38412",
       "events": 3
     },
     "te": {
@@ -3468,7 +3468,7 @@ window.MARKET_LEDGER.calendarLive={
       "date": "2027-03-17",
       "kst": "시간 미확인 · 미국 현지 종료일",
       "sourceLocalDate": "2027-03-17",
-      "title": "FOMC 회의 종료",
+      "title": "FOMC 회의 종료 · SEP",
       "category": "중앙은행",
       "importance": 2,
       "country": "미국",

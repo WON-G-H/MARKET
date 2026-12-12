@@ -119,14 +119,22 @@ function summarize(rows){
   losers:valid.filter(r=>r.changePct<0).sort((a,b)=>a.changePct-b.changePct).slice(0,5)};
 }
 function koreaSummary(index){
- if(!index)return '<h2>국내 주요지수 구성종목 요약</h2>'+['KPI200','KQI150'].map(k=>koreaSummary(k)).join('');
- const source=window.MARKET_LEDGER?.heatmap?.indices?.[index],label=index==='KPI200'?'KOSPI 200':'KOSDAQ 150';
- const markets={[index]:source};
- const rows=[index].flatMap(m=>(markets[m]?.rows||[]).map(r=>({...r,market:m})));
- if(!rows.length)return `<section class="card"><h2>${label}</h2><p>공식 구성종목 수집 대기 · 시장데이터 업데이트 후 표시됩니다.</p></section>`;
- const s=summarize(rows),n=s.valid.length,ratio=n?s.up/n*100:0;
- const list=(items,theme=false)=>items.length?items.map(r=>`<li><div><b>${esc(r.name)}</b><small>${esc(theme?r.count+'종목':(r.market==='KPI200'?'KOSPI 200':r.market==='KQI150'?'KOSDAQ 150':r.market)+' · '+themeOf(r))}</small></div><strong style="color:${color(theme?r.value:r.changePct)}">${pct(theme?r.value:r.changePct)}</strong></li>`).join(''):'<li>해당 항목 없음</li>';
- return `<section class="kr-breadth"><h2>${label}</h2><p class="snapshot-note">네이버 지수 구성목록 ${rows.length}종목${source?.countNote?' · '+esc(source.countNote):''} · 전일 대비 등락률 · 전체 시장 통계가 아닙니다. 단순평균은 공식 지수 수익률과 다릅니다.</p><div class="kr-summary-grid"><article class="card"><h3>상승·하락 분포</h3><h2>${!n?'확인 필요':s.up>s.down?'상승 우위':s.up<s.down?'하락 우위':'상승·하락 균형'}</h2><div class="kr-breadth-bar" role="img" aria-label="상승 ${s.up}, 하락 ${s.down}, 보합 ${s.flat}"><i style="width:${ratio}%;background:#c33d46"></i><i style="width:${n?s.down/n*100:0}%;background:#2869af"></i><i style="width:${n?s.flat/n*100:0}%;background:#657084"></i></div><p>상승 ${s.up} · 하락 ${s.down} · 보합 ${s.flat}<br>확인 ${n}/${rows.length} · 미확인 ${s.missing}<br>상승 비율 ${ratio.toFixed(1)}% · 상승−하락 ${s.up-s.down}<br>동일가중 평균 ${s.average===null?'—':pct(s.average)}</p></article><article class="card"><h3>테마 강약</h3><small>표시 종목 단순평균 · 시총 비중 미반영</small><div class="kr-rank-columns"><div><h4>강세 TOP 5</h4><ul>${list(s.themes.filter(r=>r.value>0).slice(0,5),true)}</ul></div><div><h4>약세 TOP 5</h4><ul>${list(s.themes.filter(r=>r.value<0).slice().reverse().slice(0,5),true)}</ul></div></div></article><article class="card"><h3>종목 순위</h3><div class="kr-rank-columns"><div><h4>상승 TOP 5</h4><ul>${list(s.winners)}</ul></div><div><h4>하락 TOP 5</h4><ul>${list(s.losers)}</ul></div></div></article></div><div class="dashboard-data-status">${[index].map(m=>`<span>${label}: ${markets[m]?.checkedAt?esc(new Date(markets[m].checkedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false}))+' KST 수집':'수집 없음'}${markets[m]?.status==='failed'?' · 수집 실패, 이전값 포함':''} · 개별 시세시각 미제공${markets[m]?.quoteTimeRange?' · 관측 '+esc(markets[m].quoteTimeRange.join(' ~ ')):''}</span>`).join('')}</div></section>`;
+ if(!index)return `<section class="kr-breadth-summary" aria-labelledby="kr-breadth-title"><h2 id="kr-breadth-title">지수 구성종목</h2><div class="kr-breadth-grid">${['KPI200','KQI150'].map(k=>koreaSummary(k)).join('')}</div></section>`;
+ const source=window.MARKET_LEDGER?.heatmap?.indices?.[index],label=marketLabels[index];
+ const rows=source?.rows||[];
+ const s=summarize(rows),n=s.valid.length;
+ const ranks=(title,items,value)=>items.length?`<div><h4>${title}</h4><ul>${items.map(r=>`<li><span>${esc(r.name)}</span><strong class="kr-change ${value(r)>=0?'up':'down'}">${pct(value(r))}</strong></li>`).join('')}</ul></div>`:'';
+ const ranking=[
+  ranks('강세 테마',s.themes.filter(r=>r.value>0).slice(0,5),r=>r.value),
+  ranks('약세 테마',s.themes.filter(r=>r.value<0).slice().reverse().slice(0,5),r=>r.value),
+  ranks('상승 종목',s.winners.filter(r=>r.changePct>0),r=>r.changePct),
+  ranks('하락 종목',s.losers.filter(r=>r.changePct<0),r=>r.changePct)
+ ].join('');
+ const summary=`상승 ${s.up} · 하락 ${s.down} · 보합 ${s.flat}`;
+ const sourceHint=['네이버 지수 구성목록',source?.countNote,source?.status==='failed'?'직전 수집값':''].filter(Boolean).join(' · ');
+ return `<section class="kr-panel kr-breadth"><header><h3>${esc(label)}</h3><span title="${esc(sourceHint)}">${n?esc((s.missing?`${n}/${rows.length}`:n)+'종목'):'시세 미수집'}</span></header>
+ ${n?`<div class="kr-breadth-stats"><div class="kr-breadth-bar" aria-hidden="true">${[['up',s.up],['down',s.down],['flat',s.flat]].map(([tone,count])=>`<i class="${tone}" style="width:${count/n*100}%"></i>`).join('')}</div><p>${summary}</p><span title="구성종목 전일 대비 등락률의 동일가중 평균">종목 평균 <strong>${pct(s.average)}</strong></span></div>`:''}
+ ${ranking?`<details class="kr-ranks"><summary>테마·종목 순위</summary><div>${ranking}</div></details>`:''}</section>`;
 }
 window.MarketHeatmap={render,bind,layout,color,themeOf,summarize,koreaSummary,mosaic,displayWeights,mapColor,mapGroups};
 })();

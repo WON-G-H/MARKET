@@ -53,29 +53,27 @@
       delta: difference(getValue(s.current, s.metric, sector.id), getValue(s.previous, s.metric, sector.id)) })).filter(s => valid(s.delta));
     const biggest = changes.slice().sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta))[0];
     return `<section class="qt-section" aria-labelledby="qt-overview-title">
-      <div class="qt-section-head"><div><p class="qt-eyebrow">SECTOR OVERVIEW</p><h2 id="qt-overview-title">현재 위치와 직전 대비 변화</h2></div><span class="qt-unit">단위 σ · 약값</span></div>
-      <div class="qt-summary"><div><span>평균보다 낮은 배수</span><strong>${below}<small> / ${latestValues.length}개</small></strong></div><div><span>평균보다 높은 배수</span><strong>${above}<small> / ${latestValues.length}개</small></strong></div><div><span>직전 대비 가장 큰 이동</span><strong class="qt-biggest">${biggest && biggest.delta !== 0 ? esc(biggest.label) + ' <small>' + signed(biggest.delta) + 'σ</small>' : s.previous ? '변화 없음' : '비교 자료 없음'}</strong></div></div>
-      <div class="qt-dot-legend"><span><i class="qt-legend-dot previous"></i>${s.previous ? short(s.previous.publishedAt) + ' 비교' : '비교 자료 없음'}</span><span><i class="qt-legend-dot current"></i>${short(s.current.publishedAt)} 선택</span><span>음수: 낮은 배수 · 양수: 높은 배수</span></div>
+      <div class="qt-section-head"><h2 id="qt-overview-title">${s.metric.toUpperCase()} 위치·변화</h2><span class="qt-unit">약값 · σ</span></div>
+      <div class="qt-summary"><div><span>평균 아래</span><strong>${below}<small> / ${latestValues.length}</small></strong></div><div><span>평균 위</span><strong>${above}<small> / ${latestValues.length}</small></strong></div>${s.previous?`<div><span>최대 이동</span><strong class="qt-biggest">${biggest && biggest.delta !== 0 ? esc(biggest.label) + ' <small>' + signed(biggest.delta) + 'σ</small>' : '변화 없음'}</strong></div>`:''}</div>
+      <div class="qt-dot-legend">${s.previous?`<span><i class="qt-legend-dot previous"></i>${short(s.previous.publishedAt)} 비교</span>`:''}<span><i class="qt-legend-dot current"></i>${short(s.current.publishedAt)} 선택</span></div>
       <div class="qt-row qt-axis" aria-hidden="true"><span>섹터</span><div class="qt-scale">${axis.map(v => `<span style="left:${(8 + (v + bound) / (bound * 2) * 384) / 4}%">${v > 0 ? '+' : ''}${v}</span>`).join('')}</div><span>선택일</span><span>변화</span></div>
       <div class="qt-sector-list">${ledger().sectors.map(sector => {
         const value = getValue(s.current, s.metric, sector.id), previous = getValue(s.previous, s.metric, sector.id), delta = difference(value, previous);
         return `<button type="button" class="qt-row qt-sector-row ${s.sector === sector.id ? 'selected' : ''}" data-qt-sector="${sector.id}" aria-pressed="${s.sector === sector.id}" aria-label="${esc(sector.label)} 선택. ${s.metric.toUpperCase()} 약 ${signed(value)} 시그마. 변화 ${signed(delta)} 시그마">
           <span class="qt-sector-name">${esc(sector.label)}</span>${dumbbell(value, previous, scale)}<span class="qt-value ${tone(value)}">${signed(value)}</span><span class="qt-delta">${signed(delta)}</span></button>`;
       }).join('')}</div>
-      <p class="qt-note">섹터를 선택하면 아래 추이가 바뀝니다. 변화는 선택 자료에서 비교 자료를 뺀 값이며, 수익률이 아닙니다.</p>
     </section>`;
   }
 
   function heatmap(s) {
-    return `<section class="qt-section" aria-labelledby="qt-heatmap-title"><div class="qt-section-head"><div><p class="qt-eyebrow">HISTORY</p><h2 id="qt-heatmap-title">날짜별 섹터 흐름</h2></div><span class="qt-unit">${s.metric.toUpperCase()} Z-Score</span></div>
+    return `<section class="qt-section" aria-labelledby="qt-heatmap-title"><div class="qt-section-head"><h2 id="qt-heatmap-title">섹터 히트맵</h2><span class="qt-unit">${s.metric.toUpperCase()} Z-Score</span></div>
       <div class="qt-heatmap-scroll" tabindex="0" role="region" aria-label="섹터별 과거 값. 가로 스크롤 가능">
       <table class="qt-heatmap"><caption class="qt-sr-only">보고서 발행일별 섹터 ${s.metric.toUpperCase()} Z-Score. 모든 값은 차트 판독 근사치.</caption><thead><tr><th scope="col">섹터</th>${s.rows.map(row => `<th scope="col" class="${row.id === s.current.id ? 'qt-current-column' : ''}">${row.publishedAt.slice(0, 4)}<br><strong>${short(row.publishedAt)}</strong></th>`).join('')}</tr></thead><tbody>
       ${ledger().sectors.map(sector => `<tr class="${sector.id === s.sector ? 'qt-selected-history' : ''}"><th scope="row">${esc(sector.label)}</th>${s.rows.map(row => {
         const value = getValue(row, s.metric, sector.id), intensity = Math.min(1, Math.abs(value || 0) / 2);
         return `<td><button type="button" data-qt-cell="${sector.id}" data-qt-date="${row.publishedAt}" class="qt-heat-cell ${tone(value)}" style="--qt-intensity:${.08 + intensity * .34}" aria-label="${row.publishedAt} ${esc(sector.label)}, 약 ${signed(value)} 시그마">${signed(value)}</button></td>`;
       }).join('')}</tr>`).join('')}</tbody></table></div>
-      <div class="qt-color-legend"><span class="below">−2σ 낮은 배수</span><i aria-hidden="true"></i><span class="above">높은 배수 +2σ</span></div>
-      <p class="qt-note">보고서가 있는 날짜만 표시합니다. 누락된 날짜를 0으로 채우거나 일별 값으로 보간하지 않습니다.</p></section>`;
+      <div class="qt-color-legend"><span class="below">−2σ 낮은 배수</span><i aria-hidden="true"></i><span class="above">높은 배수 +2σ</span></div></section>`;
   }
 
   function trend(s) {
@@ -99,31 +97,31 @@
       });
       return paths + ps.filter(p => valid(p.value)).map(p => `<circle cx="${p.x}" cy="${y(p.value)}" r="${p.row.id === s.current.id ? 5.5 : 4}" class="qt-trend-dot ${metric}"><title>${p.row.publishedAt} ${metric.toUpperCase()} 약 ${signed(p.value)}σ</title></circle>`).join('');
     }).join('');
-    return `<section class="qt-section" id="qt-trend" aria-labelledby="qt-trend-title"><div class="qt-section-head"><div><p class="qt-eyebrow">SELECTED SECTOR</p><h2 id="qt-trend-title">${esc(selected.label)}의 변화</h2></div><label class="qt-sector-select">섹터<select id="qt-sector">${ledger().sectors.map(sector => `<option value="${sector.id}" ${s.sector === sector.id ? 'selected' : ''}>${esc(sector.label)}</option>`).join('')}</select></label></div>
-      <div class="qt-trend-legend"><span class="per">PER</span><span class="pbr">PBR</span><span>차트 판독값</span></div>
+    return `<section class="qt-section" id="qt-trend" aria-labelledby="qt-trend-title"><div class="qt-section-head"><h2 id="qt-trend-title">${esc(selected.label)} 추이</h2><label class="qt-sector-select"><span class="qt-sr-only">섹터</span><select id="qt-sector">${ledger().sectors.map(sector => `<option value="${sector.id}" ${s.sector === sector.id ? 'selected' : ''}>${esc(sector.label)}</option>`).join('')}</select></label></div>
+      <div class="qt-trend-legend"><span class="per">PER</span><span class="pbr">PBR</span></div>
       <svg class="qt-trend-chart" viewBox="0 0 720 300" role="img" aria-labelledby="qt-trend-svg-title qt-trend-svg-description"><title id="qt-trend-svg-title">${esc(selected.label)} PER·PBR Z-Score 추이</title><desc id="qt-trend-svg-description">보고서 발행일별 근사치입니다. 아래 수치 표에서 모든 값을 확인할 수 있습니다.</desc>
       <rect x="58" y="${y(1)}" width="604" height="${y(-1) - y(1)}" class="qt-band"/>
       ${grid.map(value => `<line x1="58" y1="${y(value)}" x2="662" y2="${y(value)}" class="${value === 0 ? 'qt-zero' : 'qt-grid'}"/><text x="42" y="${y(value) + 5}" text-anchor="end" class="qt-chart-label">${value > 0 ? '+' : ''}${value}</text>`).join('')}
       ${lines}${s.rows.filter((row, index) => labelIndexes.has(index)).map(row => `<text x="${x(Date.parse(row.publishedAt + 'T00:00:00Z'))}" y="280" text-anchor="middle" class="qt-chart-label">${short(row.publishedAt)}</text>`).join('')}</svg>
       <div class="qt-trend-table-wrap"><table class="qt-trend-table"><caption class="qt-sr-only">${esc(selected.label)} 근사치 이력</caption><thead><tr><th>발행일</th><th>PER</th><th>PBR</th></tr></thead><tbody>${s.rows.map(row => `<tr class="${row.id === s.current.id ? 'active' : ''}"><th scope="row">${row.publishedAt}</th><td>${signed(getValue(row, 'per', selected.id))}</td><td>${signed(getValue(row, 'pbr', selected.id))}</td></tr>`).join('')}</tbody></table></div>
-      <p class="qt-note">날짜 간 간격은 실제 발행일 차이입니다. 선은 자료 사이의 연결이며, 그 사이 시장 움직임을 측정한 값이 아닙니다.</p></section>`;
+      </section>`;
   }
 
   function sources(s) {
-    return `<section class="qt-section qt-sources" aria-labelledby="qt-source-title"><div class="qt-section-head"><div><p class="qt-eyebrow">SOURCE & METHOD</p><h2 id="qt-source-title">자료와 읽는 방법</h2></div><button type="button" class="qt-button" id="qt-export">전체 이력 CSV</button></div>
-      <p>${esc(ledger().methodology.note)}</p><p class="qt-note">${esc(ledger().methodology.dateBasis)} ${esc(ledger().methodology.reference)} ${esc(ledger().methodology.comparison)}</p>
-      <details><summary>출처별 원도표 보기 · ${s.rows.length}건</summary><div class="qt-source-list">${s.rows.slice().reverse().map(row => `<article><h3>${row.publishedAt} · 신한투자증권</h3><p>${esc(row.title)} · ${row.page}쪽<br>${esc(row.sourceFile)}</p><details><summary>이 날짜의 원도표 펼치기</summary><a href="${esc(row.sourceImage)}" target="_blank" rel="noopener"><img src="${esc(row.sourceImage)}" alt="${row.publishedAt} 신한투자증권 ${row.page}쪽 원도표. 하단 섹터별 PER·PBR Z-Score" loading="lazy"></a></details></article>`).join('')}</div></details>
-      <p class="qt-update-note">새로 올려주시는 보고서는 날짜별로 누적합니다. 출처·섹터 분류·산출 기준이 다른 지표는 같은 시계열에 합치지 않습니다.</p></section>`;
+    return `<section class="qt-section qt-sources"><details class="qt-details"><summary>출처·산출 기준</summary><div class="qt-details-body">
+      <p>${esc(ledger().methodology.note)}</p><p>${esc(ledger().methodology.dateBasis)} ${esc(ledger().methodology.reference)} ${esc(ledger().methodology.comparison)}</p>
+      <p>변화 = 선택일 − 비교일. 추이선은 발행일 사이의 값을 연결합니다.</p>
+      <div class="qt-source-list">${s.rows.slice().reverse().map(row => `<details><summary><time>${row.publishedAt}</time> · ${esc(row.title)} · ${row.page}쪽</summary><p>${esc(row.sourceFile)}</p><a href="${esc(row.sourceImage)}" target="_blank" rel="noopener"><img src="${esc(row.sourceImage)}" alt="${row.publishedAt} 신한투자증권 ${row.page}쪽 원도표. 하단 섹터별 PER·PBR Z-Score" loading="lazy"></a></details>`).join('')}</div></div></details></section>`;
   }
 
   function render(query = '') {
     const s = state(query);
     if (!s.current) return '<section class="qt-page"><h1>Quant</h1><p>아직 기록된 자료가 없습니다.</p></section>';
     const prior = s.rows.filter(row => row.publishedAt < s.current.publishedAt);
-    return `<div class="qt-page" data-quant-root>${window.MarketQuantSeriesTabs?.('valuation') || ''}<header class="qt-header"><p class="qt-eyebrow">QUANT · SECTOR VALUATION</p><h1>섹터 밸류에이션의 변화</h1><p>같은 기준에서 어디에 있고, 어느 쪽으로 움직였는지 확인합니다.</p><div class="qt-meta"><span>최신 자료 ${s.rows.at(-1).publishedAt}</span><span>${ledger().sectors.length}개 섹터 · ${s.rows.length}개 발행일</span><span>차트 판독 · 약 0.1σ 단위</span></div></header>
+    return `<div class="qt-page" data-quant-root>${window.MarketQuantSeriesTabs?.('valuation') || ''}<header class="qt-header"><h1>섹터 밸류에이션</h1><span class="qt-unit">신한 Chartbook · 발행일 기준</span></header>
       <div class="qt-toolbar"><div class="qt-metric" role="group" aria-label="비교 지표"><button type="button" data-qt-metric="per" aria-pressed="${s.metric === 'per'}">PER</button><button type="button" data-qt-metric="pbr" aria-pressed="${s.metric === 'pbr'}">PBR</button></div>
-      <label>선택 자료<select id="qt-date">${s.rows.slice().reverse().map(row => `<option value="${row.publishedAt}" ${row.id === s.current.id ? 'selected' : ''}>${row.publishedAt}</option>`).join('')}</select></label>
-      <label>비교 자료<select id="qt-compare" ${!prior.length ? 'disabled' : ''}>${prior.length ? prior.slice().reverse().map(row => `<option value="${row.publishedAt}" ${row.id === s.previous?.id ? 'selected' : ''}>${row.publishedAt}</option>`).join('') : '<option>이전 자료 없음</option>'}</select></label><span class="qt-date-basis">보고서 발행일 기준</span></div>
+      <label>선택일<select id="qt-date">${s.rows.slice().reverse().map(row => `<option value="${row.publishedAt}" ${row.id === s.current.id ? 'selected' : ''}>${row.publishedAt}</option>`).join('')}</select></label>
+      <label>비교일<select id="qt-compare" ${!prior.length ? 'disabled' : ''}>${prior.length ? prior.slice().reverse().map(row => `<option value="${row.publishedAt}" ${row.id === s.previous?.id ? 'selected' : ''}>${row.publishedAt}</option>`).join('') : '<option>—</option>'}</select></label><button type="button" class="qt-button" id="qt-export">이력 CSV</button></div>
       ${overview(s)}<div class="qt-detail-grid">${heatmap(s)}${trend(s)}</div>${sources(s)}</div>`;
   }
 

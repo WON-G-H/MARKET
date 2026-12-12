@@ -730,3 +730,215 @@ window.MARKET_LEDGER.dailyAddenda["2026-12-09"] = {
   ],
   "conclusion": "반도체와 국고채 장기물은 다른 방향으로 움직였다. 제품별 가격 정점과 정책금리 전망, 실제 국채 공급 규모를 각각 확인한다."
 };
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-10",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "title": "반도체 반등에 코스피 +1.71% · 외국인은 5거래일째 매도",
+  "tags": [
+    "FOMC",
+    "동시만기",
+    "반도체",
+    "엔비디아",
+    "Broadcom",
+    "AI 조달",
+    "보안"
+  ],
+  "lead": [
+    "코스피 5,351.09(+1.71%), 코스닥 733.78(+1.26%). 마이크론 +11.1%와 Broadcom의 매출 전망이 반도체·기판 매수를 불렀다. 코스피는 장 초반 5,400선을 넘었지만 외국인이 4,634억원을 순매도하며 상승폭을 줄였다.",
+    "연준은 만장일치로 25bp를 올렸다. 2027년 말 점도표 중앙값은 4.1%에서 4.6%로 높아졌지만, 미국 10년물 금리는 미래에셋 집계에서 6.2bp 하락했다. 같은 밤의 CPI는 한국장 마감 뒤 공개됐다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감 · 5,400선 반납과 자사주 수급",
+      "paragraphs": [
+        "<strong>코스피 상승 431개·하락 426개, 코스닥 상승 963개·하락 667개.</strong> 코스피가 1.71% 올랐어도 상승 종목은 하락보다 5개 많았다. 코스피 외국인 -4,634억원·기관 +2,137억원·개인 -6,949억원, 코스닥은 각각 +431억원·+510억원·-776억원이었다. 동시만기일 오전 순매수였던 외국인은 오후 매도로 돌아섰다. 서울 15:30 원·달러는 1,321.2원(+1.3원)이었다. <a href=\"https://www.yna.co.kr/view/AKR20261210149451008?section=issue%2Findex\" target=\"_blank\" rel=\"noopener noreferrer\">연합뉴스 마감</a> · <a href=\"https://securities.miraeasset.com/bbs/download/2148968.pdf?attachmentId=2148968\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 장중 시황</a>",
+        "<strong>반도체·기판이 지수를 끌었고 은행은 밀렸다.</strong> 삼성전자 +2.5%, SK하이닉스 +3.2%, 삼성전기 +3.0%, LG이노텍 +8.1%, 효성중공업 +3.8%였다. 휴머노이드 부품주 삼현은 +24.7% 올랐다. KB금융 -0.6%, 우리금융 -2.4%로 전 업종이 함께 반등한 장은 아니었다. 종목 수익률은 신한투자증권 마감 집계다.",
+        "<strong>SK하이닉스의 20조원 자사주 프로그램이 막바지에 들어갔다.</strong> 8일 기준 목표 주식 수의 80.1%를 매입했다는 보도가 나왔다. 신한은 15일 전후 조기 종료를 예상했다. 회사의 3분기 배당 총액은 14조원으로, 신한이 제시한 29일 지급 일정과 자사주 매입의 장내 수요는 효과가 다르다. 매입이 끝나면 일중 수급에서 회사 주문이 빠지고, 배당금이 주식시장에 재유입될 규모는 정해져 있지 않다. <a href=\"https://biz.heraldcorp.com/article/10964286\" target=\"_blank\" rel=\"noopener noreferrer\">자사주 집행</a> · <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">SK하이닉스 실적·환원</a>",
+        "<strong>국고 3년 3.628%(-1.2bp), 10년 3.730%(-4.6bp).</strong> 10년·3년 금리차는 9일 13.6bp에서 10일 10.2bp로 좁아졌다. 8일 내년 장기물 발행 목표 비중 30%가 공개됐고, 9일 한은은 국고채 1.5조원을 단순매입했다. 전일에 이어 10년물의 강세가 단기물보다 컸지만, 당일 2년과 5년은 각각 1.9bp 올랐다. <a href=\"https://www.yna.co.kr/view/AKR20261210165651008?section=economy%2Ffinance\" target=\"_blank\" rel=\"noopener noreferrer\">10일 국고채 종가</a> · <a href=\"https://www.yna.co.kr/view/AKR20261208125551002\" target=\"_blank\" rel=\"noopener noreferrer\">2027년 발행 방향</a> · <a href=\"https://www.bok.or.kr/portal/bbs/P0001773/view.do?menuNo=200295&nttId=11067608\" target=\"_blank\" rel=\"noopener noreferrer\">한은 단순매입 결과</a>"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "FOMC · 2회 추가 인상 경로, 당일 장기금리는 하락",
+      "paragraphs": [
+        "<strong>12대 0으로 4.00~4.25%, 초과지준부리 4.15%.</strong> 2027년 말 점도표 중앙값은 4.1%→4.6%, 장기 중립금리는 3.2%→3.4%였다. 신한의 점도표 집계에서 전망을 제출한 18명 중 9명이 2회, 8명이 3회 추가 인상 구간에 점을 찍었다. 2026년 성장률은 2.3%→2.9%, 2027년 성장과 근원 PCE는 각각 2.4%→2.5%, 2.5%→2.7%로 상향됐다. 인상 폭 자체가 예상과 맞아도 다음 회의의 완화 여지는 작아졌다. <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">FOMC 성명</a> · <a href=\"https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">연준 SEP</a>",
+        "<strong>워시는 1월 연속 인상의 문을 열어 두고 물가를 우선했다.</strong> 회견에서 1월에도 이번과 같은 기준을 적용하겠다고 밝혔다. 주가만으로 금융여건을 재단하기 어렵다며 채권·환율·원자재를 함께 언급했고, 긴축 압력이 신용도가 낮은 데이터센터 건설 같은 일부 부문에 집중됐다고 설명했다. YIELD & SPREAD에 첨부된 한화 채권 리뷰는 1월 연속 인상을 예상하면서 추가 인상 횟수는 점도표보다 적을 가능성에 무게를 뒀다. <a href=\"https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">워시 기자회견</a>",
+        "<strong>미국 9일 S&P500 +0.01%, 나스닥종합 +0.16%, SOX +3.29%.</strong> 미래에셋 스냅샷에서 2년물 4.7964%(-3.1bp), 10년물 4.9593%(-6.2bp), 달러인덱스 104.599(-0.14%)였다. 마이크론은 CHIPS법 보조금에 따른 자사주 매입 제한 해제로 11.1% 올랐다. 기술주 반등과 장기금리 하락이 한국 개장에 유리했고, 높아진 2027년 정책 경로는 이후 물가 발표를 기다리는 재료로 남았다. <a href=\"https://www.kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today\" target=\"_blank\" rel=\"noopener noreferrer\">미국 9일 장 마감</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "AI 실적 · 주문 호조에도 내부통제와 자금조달 비용이 남았다",
+      "paragraphs": [
+        "<strong>Broadcom AI 반도체 매출 223억달러, 전년비 +245%.</strong> FY26 4분기 전체 매출은 354억달러(+97%)였다. FY27 1분기 매출 전망 387억달러는 미래에셋이 인용한 시장 예상 371억달러를 16억달러 웃돌았고, AI 반도체 매출 전망은 260억달러였다. 신한 시황에서 발표 직후 시간외 주가는 1.5% 상승했다. 이 수치는 칩 발주의 강도를 보여주지만 데이터센터의 준공 자금까지 보장하지는 않는다. <a href=\"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom 실적 공시</a>",
+        "<strong>엔비디아 10-Q는 재무보고 내부통제의 중대한 취약점을 적시했다.</strong> 회사는 과거·이번 분기 재무제표에 해당 취약점으로 인한 오기재가 없었다고 밝혔다. 조사와 대만의 수출통제 관련 잠재 제재는 계속됐다. 8-K에서 젠슨 황은 FY28 말까지 공제 후 연 기본급 1달러, 현금 성과급 미참여에 합의했다. 회계 수정 유무, 통제 개선, 규제 제재는 각각 결과가 나오는 시점이 다르다. <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 10-Q</a> · <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm\" target=\"_blank\" rel=\"noopener noreferrer\">보수·지배구조 8-K</a>",
+        "<strong>Adobe는 AI 제품 매출이 세 배 넘게 늘었지만 반복매출 성장률 둔화를 예상했다.</strong> FY26 매출 266.4억달러(+12%)·영업현금흐름 104.5억달러, AI 기반 제품 직접 매출은 4.5억달러를 넘었다. FY27 종료 ARR 성장률 전망은 약 3%로 FY26의 9.5%보다 낮다. AI 제품이 성장해도 회사 전체에 미치는 효과는 제품 매출 비중과 기존 고객의 재계약에 달렸다. <a href=\"https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe SEC 실적</a>",
+        "<strong>Applied Digital 담보채 14.9억달러의 표면금리는 8.5%였다.</strong> 자회사 ComputeCo 4의 2031년 만기 담보채 발행가는 액면의 95.607%였고, 회사는 11일 종결을 목표로 했다. 한쪽에선 할인 발행으로 공사 자금을 확보하고, 다른 쪽에선 Nscale이 앤트로픽용 Monarch 공사를 일시 중단했다. Nscale 발표는 한국 10일 개장 전에 나왔고, 큰 폭의 주가 재평가는 뒤이은 미국 정규장에서 나타났다. <a href=\"https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-055870/0001493152-26-055870.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Applied Digital 공시</a> · <a href=\"https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/\" target=\"_blank\" rel=\"noopener noreferrer\">Nscale 발표 인용</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "한국 IT · AI 냉각 투자, 파운드리 격차, 메모리 가격",
+      "paragraphs": [
+        "<strong>삼성전자, 데이터센터 냉각 업체 Modexus에 145억달러.</strong> 삼성전자는 Modexus 지분 100% 인수 계약을 발표했다. 냉각 설비를 AI 인프라의 매출원으로 넓힌 결정이며 인수대금과 통합 비용이 따른다. 신한 IT가 소개한 SK하이닉스 말레이시아 후공정 거점과 중국 4·5nm 자동차용 칩 라이선스 지연은 보도 단계였다. <a href=\"https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth\" target=\"_blank\" rel=\"noopener noreferrer\">삼성전자 인수 발표</a>",
+        "<strong>TSMC 11월 매출 5,619억 대만달러, 전년비 +63.5%·전월비 -4.3%.</strong> TrendForce 집계에서 3분기 상위 10개 파운드리 매출은 전분기 대비 13.9% 늘었고, 매출 점유율은 TSMC 74.0%·삼성 5.4%·SMIC 5.1%였다. 삼성 파운드리의 매출은 HBM4용 로직 베이스 다이 출하에 힘입어 5.2% 증가했지만 상대 점유율은 줄었다. <a href=\"https://pr.tsmc.com/english/news/3361\" target=\"_blank\" rel=\"noopener noreferrer\">TSMC 11월 공식 매출</a> · <a href=\"https://www.trendforce.com/presscenter/news/20261210-13349.html\" target=\"_blank\" rel=\"noopener noreferrer\">TrendForce 3Q 파운드리</a>",
+        "<strong>DDR5 16Gb 현물 56.167달러, 한 달 -6.75%.</strong> 신한 IT가 인용한 DRAMeXchange에서 DDR4 37.171달러(-0.06% 일간), NAND 64Gb MLC 45.087달러(보합)였다. SK하이닉스는 14개 고객과 2027~2028년 생산능력의 50%를 넘는 장기계약을 맺었다. 신한 전략은 대형 5사의 2027년 설비투자 컨센서스가 6월 이후 34% 늘어난 1조1,340억달러로 집계됐지만, 차입·전력·준공의 지연은 고객 주문과 매출 인식 사이에 시차를 만든다고 분석했다. <a href=\"https://news.skhynix.com/en/q3-2026-business-results/\" target=\"_blank\" rel=\"noopener noreferrer\">SK하이닉스 장기계약</a>"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "미국 실물·재정과 원유 · 주택 부진, 증류유 재고 반등",
+      "paragraphs": [
+        "<strong>미국 11월 기존주택 판매 349만 채, 2010년 7월 이후 최저.</strong> 계절조정 연율로 전월비 -6.2%, 전년비 -14.7%였고, 기대치 365만 채를 밑돌았다. 정책금리 인상 직후 미국 주식이 보합을 지켰어도 금리에 민감한 주택 거래는 이미 뚜렷하게 둔화됐다. <a href=\"https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales\" target=\"_blank\" rel=\"noopener noreferrer\">NAR 기존주택 판매</a>",
+        "<strong>미 원유 +236만·휘발유 +442만·중간유분 +589만 배럴.</strong> 12월 4일 종료 주간 미국 원유 재고는 5주째 늘었다. 중간유분의 5년 평균 대비 부족 폭도 약 8%에서 5%로 줄었다. 공급 위험이 남아 있어도 당장 유가를 끌어올릴 정제품 부족 압력은 일부 약해졌다. <a href=\"https://www.eia.gov/petroleum/supply/weekly/\" target=\"_blank\" rel=\"noopener noreferrer\">EIA 주간 재고</a>",
+        "<strong>미 하원 344대 74로 임시예산안 가결, 상원 협상은 진행 중이었다.</strong> 하원안은 연방정부 대부분의 자금을 2027년 3월 19일까지 연장하는 내용이다. 한국 10일 마감 시점에는 상원 통과 전이라 11일 자정 만료 위험과 다음 미국 지표의 공표 일정에 불확실성이 남았다. 브라질 중앙은행은 같은 주 Selic을 13.75%에 묶었다. 신한 해외채권은 2027년 물가 기대 5.23%→5.38%와 재정 불확실성을 조기 인하 제약으로 봤다. <a href=\"https://apnews.com/article/5d2a74b96dc631f635f292c504b1c45b\" target=\"_blank\" rel=\"noopener noreferrer\">미 하원 표결</a> · <a href=\"https://www.bcb.gov.br/en/monetarypolicy/copomstatements\" target=\"_blank\" rel=\"noopener noreferrer\">브라질 중앙은행 결정</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "아시아·보안과 장 마감 뒤 미국 물가",
+      "paragraphs": [
+        "<strong>중국 본토는 소비주가 받쳤고, 과창50은 장중 +6%대에서 +0.44%로 밀렸다.</strong> 미래에셋 마감 집계의 상하이종합 +0.49%, 선전성분 +1.20%, 거래대금 1.67조위안이었다. 중국 11월 CPI +0.6%, PPI +5.3%로 전월보다 둔화했지만 산업 원재료 구매가격은 +8.4%였다. 기술주 장중 추격 매수의 수익률과 제조업체가 실제로 내는 투입가격에는 서로 다른 변수가 작용했다. <a href=\"https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html\" target=\"_blank\" rel=\"noopener noreferrer\">중국 국가통계국</a>",
+        "<strong>보안 ETF 4종에 연중 약 50억달러가 유입됐다.</strong> 신한 글로벌 ETF가 인용한 공개 집계에서 1~11월 랜섬웨어 피해 공표 건수는 9,807건(+34.3%), 한국은 89곳으로 전년 같은 기간 43곳을 웃돌았다. 이 수치는 공개된 피해 사례 집계다. OpenAI·Anthropic의 공동 발표와 NIST 입장은 현행 양자내성 표준에 영향이 없다는 내용이었다. 교체 수요와 테마 급등의 근거는 표준 전환 일정과 실제 발주에 있다. <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" target=\"_blank\" rel=\"noopener noreferrer\">공동 발표</a> · <a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\" target=\"_blank\" rel=\"noopener noreferrer\">NIST 설명</a>",
+        "<strong>22:30 이후 미국 11월 CPI -0.1%, 근원 +0.2% MoM.</strong> 헤드라인 전년비는 +3.7%, 근원 +2.9%였다. 휘발유 -8.6%가 총지수를 눌렀고 주거비는 +0.4%였다. 같은 시각 신규 실업수당은 18.1만→19.3만 건으로 늘었다. 두 발표가 국내 현물시장에 처음 반영된 거래일은 11일이다. <a href=\"https://www.bls.gov/news.release/archives/cpi_12102026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 물가</a> · <a href=\"https://www.dol.gov/ui/data.pdf?release=20261210\" target=\"_blank\" rel=\"noopener noreferrer\">미 노동부 실업수당</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "코스피가 5,400선을 회복하려면 외국인 순매도와 상승·하락 종목 수의 격차가 함께 개선돼야 한다.",
+    "밤사이 CPI의 에너지 둔화가 미국 기술주를 받치더라도 프로젝트 조달과 연준 경로가 미국 주가의 반응을 바꿀 수 있다.",
+    "SK하이닉스 자사주 조기 종료가 현실화하면, 외국인·기관 매수가 회사의 장내 매수를 얼마나 대신하느냐가 단기 수급을 가른다."
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-10"]={
+  "changes": {
+    "maintained": [
+      "외국인의 코스피 순매도가 5거래일째 이어졌다."
+    ],
+    "new": [
+      "마이크론 자사주 제한 해제와 Broadcom AI 반도체 매출 +245%가 국내 반도체·기판 반등을 이끌었다.",
+      "2027년 말 점도표 4.6%와 장기 중립금리 3.4%는 직전 전망보다 높아졌다."
+    ]
+  },
+  "assessment": [
+    "코스피가 1.71% 상승했지만 상승·하락 종목 수가 431 대 426에 그쳤다. 반등은 반도체와 기판에 집중됐고, 외국인 현물은 오후에 다시 순매도로 돌아섰다."
+  ],
+  "implications": [
+    "SK하이닉스 자사주 매입이 끝나면 수급의 한 축이 줄어든다. AI 인프라에서는 칩 발주가 강해도 표면금리 8.5%의 담보채도 할인 발행한 사업과 자체 현금을 쓰는 사업의 비용 차이가 커진다."
+  ],
+  "conclusion": "반도체 실적과 자사주 재료가 코스피를 5,350선 위로 올렸다. 외국인 매도와 높아진 연준 경로가 남아 반등이 시장 전반으로 확산될 근거는 약했다."
+};
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-11",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "title": "코스피 -5.36% · AI 공사·전력·조달 충격에 매도 사이드카",
+  "tags": [
+    "Nscale",
+    "ERCOT",
+    "엔비디아",
+    "CPI",
+    "NAND",
+    "수출",
+    "사이드카",
+    "크레딧",
+    "IEA"
+  ],
+  "lead": [
+    "코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%). 개장 7분 만에 코스피 매도 사이드카가 발동했다. 코스피 외국인 순매도는 2조6,918억원, 상승 종목은 118개였다.",
+    "미국 10일 SOX -4.69%, VIX 26.23. Nscale이 공사를 멈췄고 Blue Owl은 아태 데이터센터 매각 협상을 보류했다는 보도가 나왔다. 한국 1~10일 수출 +83.4%에도 삼성전자와 SK하이닉스는 각각 5.89%, 8.12% 밀렸다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감 · 외국인 2.69조원 매도와 20일선 이탈",
+      "paragraphs": [
+        "<strong>시가 5,139.76(-3.95%), 종가 5,064.32.</strong> 시가보다 75.44포인트 더 밀렸고 오전 09:07 무렵 매도 사이드카가 발동했다. 상승·하락 종목은 코스피 118·765개, 코스닥 326·1,351개였다. 신한 마감 분석에서 코스피는 이번 주 세 번째 20일선 시험 끝에 이탈했다. 서울 15:30 원·달러는 1,327.7원(+6.5원)이었다. <a href=\"https://www.yna.co.kr/view/AKR20261211037800008?section=issue%2Feconomy\" target=\"_blank\" rel=\"noopener noreferrer\">사이드카</a> · <a href=\"https://www.mt.co.kr/stock/2026/12/11/2026121115435141074\" target=\"_blank\" rel=\"noopener noreferrer\">한국 종가</a> · <a href=\"https://www.motir.go.kr/attach/downloadIntr/d91fc9ee7b126735acdf1aa59d7e2025/9a9db098b587ee18b321c826f3707a49\" target=\"_blank\" rel=\"noopener noreferrer\">서울 외환 주간 종가</a>",
+        "<strong>외국인 매도가 전일보다 2조2,284억원 늘었다.</strong> 신한 마감표의 코스피 외국인 -26,918억원·기관 -5,392억원·개인 +23,549억원, 코스닥은 각각 -2,419억원·-1,304억원·+3,897억원이었다. 외국인은 코스피에서 6거래일 연속 순매도했다. 기관도 목요일 +2,137억원에서 금요일 매도로 돌아서 개인 매수가 양쪽 매물을 모두 받치기 어려웠다.",
+        "<strong>금융·전자까지 매도가 번졌고, 반등은 개별재료에 그쳤다.</strong> 삼성전자 -5.89%, SK하이닉스 -8.12%. 별도 업종 집계에서 반도체 -6.95%, 금융 -5.69%, 전기전자 -4.91%였다. 신한에 따르면 코스피 시총 상위 100개 중 상승 종목은 HD현대마린솔루션(+1.3%)과 코웨이(+1.1%) 두 개였다. 코스닥 신규 상장 엔키화이트햇은 공모가 대비 +239.4%였다. 개장 직후 미래에셋 마켓뷰에서 오른 조선·로봇은 장중 재료로 기록했다. <a href=\"https://todaystk.kr/market/2026-12-11\" target=\"_blank\" rel=\"noopener noreferrer\">업종·신규 상장 마감</a> · <a href=\"https://securities.miraeasset.com/bbs/download/2149003.pdf?attachmentId=2149003\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 장중 시황</a>",
+        "<strong>국고 3년 3.555%(-7.3bp), 10년 3.642%(-8.8bp).</strong> 30년물도 3.801%로 9.0bp 내렸다. 원화 약세와 주식 급락이 겹친 날 국고채 가격은 올랐고, 10년·3년 금리차는 10.2bp에서 8.7bp로 줄었다. <a href=\"https://www.yna.co.kr/view/AKR20261211142400008\" target=\"_blank\" rel=\"noopener noreferrer\">11일 국고채 종가</a>"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "미국 10일 · 국채는 올랐고 주식과 신용은 밀렸다",
+      "paragraphs": [
+        "<strong>다우 -3.13%, S&P500 -2.91%, 나스닥종합 -3.03%, 러셀2000 -2.99%.</strong> SOX -4.69%, VIX +26.53%로 26.23. 미래에셋 집계의 미국 정보기술 -3.82%, 소재 -3.93%, 산업재 -3.63%, 금융 -2.71%였다. 필수소비재도 -1.57%여서 방어주의 낙폭이 작았을 뿐 주식 내 피난처가 좁았다. <a href=\"https://apnews.com/article/2a6a615c765132b891b83eb692974919\" target=\"_blank\" rel=\"noopener noreferrer\">AP 미국 종가</a>",
+        "<strong>달러인덱스 105.679(+0.98%), 미 10년물 4.91%로 약 4bp 하락.</strong> 미래에셋 마감 스냅샷의 2년물은 약 4.75%였다. 미 재무부 30년물 재개 입찰 220억달러는 5.300%에 낙찰됐다. 직전 입찰 5.441%보다 낮았지만 발행 직전 유통 수익률 5.289%보다는 1.1bp 높았다. 위험회피에 따른 국채 매수와 입찰의 상대적 부진이 같은 날 나타났다. <a href=\"https://www.hodlhud.com/treasury-tracker/auctions/30y-2026-12-10\" target=\"_blank\" rel=\"noopener noreferrer\">30년물 입찰 결과</a>",
+        "<strong>미국 HY OAS 355→376bp, IG 94→97bp.</strong> 12월 4일과 10일 ICE 지수 비교다. 네오클라우드 조달 우려가 커진 거래일에 국채 수익률이 하락해도 기업이 부담하는 신용 스프레드는 넓어졌다. 모건스탠리 North Haven의 4분기 환매 요청은 11.4%→9.1%로 줄었지만 분기 환매 한도 5%를 웃돌았다. 남은 환매가 펀드의 유동성 부담으로 이어진다. <a href=\"https://fred.stlouisfed.org/data/BAMLH0A0HYM2\" target=\"_blank\" rel=\"noopener noreferrer\">ICE 미국 HY</a> · <a href=\"https://fred.stlouisfed.org/data/BAMLC0A0CM\" target=\"_blank\" rel=\"noopener noreferrer\">ICE 미국 IG</a> · <a href=\"https://www.investing.com/news/stock-market-news/morgan-stanleys-private-credit-fund-sees-drop-in-redemption-requests-5080657\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters 환매 보도</a>",
+        "<strong>비트코인 4.76만달러, 현물 ETF에는 사흘간 8.1억달러 순유입.</strong> 신한 디지털자산의 7~9일 ETF 집계에서 6주 연속 순유출 흐름이 끊겼지만, CPI 발표 뒤 비트코인은 밀렸다. 미 노동부는 401(k)에 대체자산을 편입할 때 수탁자가 적용할 절차와 보호 기준을 확정했다. 실제 자금 유입은 각 퇴직연금의 상품 선정과 편입 비중에 달렸다. <a href=\"https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25049.htm\" target=\"_blank\" rel=\"noopener noreferrer\">미 노동부 최종 규정</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "AI의 세 병목 · 자금, 전력, 공급업체의 부담",
+      "paragraphs": [
+        "<strong>Nscale이 멈춘 건 앤트로픽용 Monarch의 공사다.</strong> 웨스트버지니아 현장의 공사는 자금조달 종결 전 일시 중단됐다. 첫 건물 투자 규모는 100억~105억달러, 앤트로픽 계약은 6년간 최대 약 446억달러의 대가가 기대되는 구조다. SAVE에는 부지 매각 검토 보도가 실렸고 Nscale은 매각을 추진하지 않는다고 반박했다. 같은 장에서 네비우스 -9.87%, 캐터필러 -7.77%, 코어위브 -6.41%로 매도가 번졌다. <a href=\"https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/\" target=\"_blank\" rel=\"noopener noreferrer\">Nscale 공사 중단</a> · <a href=\"https://www.wvnews.com/news/wvnews/nscale-denies-plans-to-sell-west-virginia-ai-campus-amid-financing-concerns/article_d11cee91-e7d9-4ea4-b4aa-7d2a27279d4d.html\" target=\"_blank\" rel=\"noopener noreferrer\">매각 보도에 대한 회사 답변</a> · <a href=\"https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today\" target=\"_blank\" rel=\"noopener noreferrer\">미국 종목 반응</a>",
+        "<strong>Blue Owl의 200억~250억달러 아태 데이터센터 거래는 협상 보류 단계였다.</strong> 매각을 통한 자금 회수가 늦어지면 보유자산을 담보로 다음 사업을 조달하는 데 부담이 커진다. SAVE가 인용한 SMBC의 아태 인프라 대출 관련 최소 10억달러 신용위험 이전 논의도 같은 문제를 보여준다. 포트폴리오 내 데이터센터 비중을 10% 미만으로 낮추는 방안은 보도에 나온 검토안으로 거래가 성사된 금액과 구분된다. <a href=\"https://www.kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today\" target=\"_blank\" rel=\"noopener noreferrer\">Blue Owl 보도와 시장 반응</a>",
+        "<strong>ERCOT 표 1 기준 344건·180.1GW 적격, 18건·11.2GW 부적격.</strong> 텍사스 전력망 운영기관은 362건의 조건부 편입 결과를 발표했다. 부지 확보, 장납기 장비 주문, 계통 증설을 뒷받침할 보증 등에서 부족한 사례가 나왔다. 적격은 계통 검토 자격이며 실제 통전 일정까지 정해졌다는 뜻은 아니다. 텍사스 규제기관 논의는 17일, Batch Zero 검토 재개는 1월 예정이다. 애리조나에선 SpaceX의 6GW 계획이 용도 허가를 받았다. 지역별 사업 일정은 다르게 움직였다. <a href=\"https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ERCOT 감사보고서 표 1</a> · <a href=\"https://www.ercot.com/news/release/12102026-ercot-publishes-data\" target=\"_blank\" rel=\"noopener noreferrer\">PUCT 회의 일정</a> · <a href=\"https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-to-advance-50b-spacex-data-center-project/\" target=\"_blank\" rel=\"noopener noreferrer\">애리조나 용도 허가</a>",
+        "<strong>엔비디아는 일부 Vera Rubin 시스템을 직접 보유하는 공급 방식을 제시했다.</strong> 젠슨 황의 하원 제출 발언문은 지역 클라우드 업체에 완성 시스템을 제공하고 엔비디아가 수명 기간 동안 소유권을 갖는 구상이다. 유통 통제를 강화하는 대신 소유자에게 자산·회수 부담이 남는다. 10-Q의 기존 네오클라우드 서비스 약정 320억달러는 준공과 서비스 준비에 연동된다. 미국 10일 엔비디아 -5.46%, Broadcom +1.99%로 칩 수요와 통제 비용에 대한 가격 반응이 갈렸다. <a href=\"https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">젠슨 황 하원 발언문</a> · <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm\" target=\"_blank\" rel=\"noopener noreferrer\">엔비디아 계약 공시</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "미국 CPI · 연료 하락, 식품·주거는 상승",
+      "paragraphs": [
+        "<strong>헤드라인 -0.1%, 근원 +0.2% MoM. 전년비는 +3.7%, +2.9%.</strong> 휘발유 -8.6%·에너지 -4.6%가 월간 총지수를 눌렀다. 식품 +0.5%, 전기 +0.7%, 주거 +0.4%, 자동차보험 +0.8%가 남았다. 에너지 상품 묶음은 전월비 -8.1%로 휘발유 단일 품목보다 하락폭이 작았다. <a href=\"https://www.bls.gov/news.release/archives/cpi_12102026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 11월 CPI</a>",
+        "<strong>숙박 +4.3%가 주거비를 끌어올렸지만 임차료는 +0.2%였다.</strong> 자가귀속 임대료 +0.3%와 임차료는 직전 흐름을 유지했다. 신한은 비계절조정 숙박료 +0.6%를 근거로 계절조정의 영향이 컸다고 분석했다. 삼성리서치는 서비스 물가 +0.3%가 팬데믹 전 평균 +0.2%보다 높고, 보험·외식·돌봄의 가격이 남아 있다고 해석했다. YIELD & SPREAD는 근원 상품이 약해도 중고차를 빼면 전년비 +1.62%로 반등했다는 계산을 제시했다. <a href=\"https://www.bls.gov/news.release/archives/cpi_12102026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 품목별 표</a>",
+        "<strong>삼성리서치는 11월 근원 PCE +0.2% 안팎과 3월 인상을 예상했다.</strong> 이는 CPI를 바탕으로 한 추정이다. 12월 근원 CPI가 0.2% 안팎이면 1월에 연속 인상하기보다 3월에 올리고, 근원 PCE 전년비가 2.5% 아래로 낮아지는 경로에서 11월 인하가 가능하다고 봤다. 신한 Market Radar에 실린 금요일 장중 FedWatch의 1월 인상 확률은 76.9%였다. 시장이 먼저 반영한 시점과 기관의 정책 경로가 갈렸다.",
+        "<strong>은행 규제 완화는 4대 3으로 결정됐고, 신용 스프레드는 확대됐다.</strong> 연준 최종 규정과 최근 스트레스테스트 개편을 합산한 연준 직원 추산에서 대형 은행의 보통주자본 요구량은 약 4.1% 줄어든다. 쿡과 바는 단기 도매자금의 비중을 낮게 반영하면 스트레스에 견딜 자본이 감소한다고 반대했다. 자본 요건이 낮아져도 프로젝트의 대출 조건은 준공과 고객 지급 능력에 달렸다. <a href=\"https://www.federalreserve.gov/aboutthefed/boardmeetings/boardvotes.htm\" target=\"_blank\" rel=\"noopener noreferrer\">연준 표결</a> · <a href=\"https://www.federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-risk-based-capital-gsib-surcharge-20261210.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">연준 자본 요건 추정</a> · <a href=\"https://www.federalreserve.gov/aboutthefed/boardmeetings/files/cook-statement-20261210.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">쿡 반대 의견</a>",
+        "<strong>미국 전체 단위노동비용은 -2.0%, 제조업은 +4.1%.</strong> 신한 Econ이 다룬 8일 생산성 개정치에서 3분기 미국 비농업 기업 생산성은 전기 대비 연율 4.9% 올랐다. 제조업의 단위노동비용이 반대로 오른 만큼, 전체 생산성 개선이 제조업 마진의 회복으로 곧장 이어지기 어렵다. <a href=\"https://www.bls.gov/news.release/archives/prod2_12082026.htm\" target=\"_blank\" rel=\"noopener noreferrer\">BLS 3분기 생산성 개정치</a>"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "한국 실물과 반도체 · 수출 급증, NAND 계약가격은 하락",
+      "paragraphs": [
+        "<strong>12월 1~10일 수출 377억달러(+83.4%), 반도체 +243.8%.</strong> 조업일수는 전년과 같았고 반도체 수출은 약 181억달러였다. 한국 3분기 실질 GDP는 전기 대비 1.1% 늘었지만 민간소비는 0.2% 줄었다고 신한 Econ은 정리했다. 수출과 내수의 차이가 남았고, 금요일 주가는 이미 집계된 판매보다 해외 고객의 차환·설비 일정에 더 민감했다. <a href=\"https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186263&nttSnUrl=5a9a536e238b87bf015e68cd2a0317ef\" target=\"_blank\" rel=\"noopener noreferrer\">관세청 잠정 수출</a> · <a href=\"https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067596\" target=\"_blank\" rel=\"noopener noreferrer\">한국은행 3분기 국민소득</a>",
+        "<strong>범용 NAND 128Gb 계약가 28.20달러, 전월비 -8.0%.</strong> TNBfolio가 인용한 카드·USB용 계약가격은 11월에 하락했다. 신한 IT의 12월 11일 NAND 64Gb MLC 현물은 45.087달러로 보합, DDR5 16Gb 현물은 55.833달러(일 -0.59%, 월 -7.30%)였다. 제품 규격과 계약 방식이 달라 한 시세로 합칠 수 없다. YMTC의 우한 4개 팹 증설 보도는 회사 공시 전 계획이고 신규 공급은 장비·양산 일정에 달려 있다. <a href=\"https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/\" target=\"_blank\" rel=\"noopener noreferrer\">DRAMeXchange 계약가 인용</a> · <a href=\"https://www.mk.co.kr/en/business/12232081\" target=\"_blank\" rel=\"noopener noreferrer\">YMTC 증설 보도</a>",
+        "<strong>나스닥100 선행 EPS가 늘어도 PER은 내려갔다.</strong> 미래에셋의 같은 날 분석에서 6월 이후 12개월 선행 EPS는 +21.6%, PER은 약 -30%였다. 인용된 노무라 전망에서 AI 서버 출하 증가율은 2027년 +54%에서 2028년 +3%로 둔화한다. 신한 전략의 대형 5사 CAPEX 상향과 함께 보면, 명목 예산 증가가 장기간의 서버 출하량 증가나 부품사 가격결정력을 그대로 보장하지는 않는다. <a href=\"https://securities.miraeasset.com/bbs/maildownload/20261211152729737_156\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 AI 투자 전망 변화</a>"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "아시아와 원유 · 중국 내수 정책, 한국은행 발언, 미국 후속 반등",
+      "paragraphs": [
+        "<strong>닛케이 약 -3.8%, 대만 가권 약 -5.3%, 상하이 -0.65%·선전 -1.03%.</strong> 신한·미래에셋 마감 자료에서 반도체와 광모듈이 약했다. 중국 중앙경제공작회의는 내수 확대와 고용을 우선하고 15차 5개년 계획의 109개 중점 프로젝트, 정책금융, 증시 안정 장치를 제시했다. 소비주와 홍콩 일부 플랫폼은 상대적으로 버텼지만 본토 지수는 하락했다. <a href=\"https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html\" target=\"_blank\" rel=\"noopener noreferrer\">중앙경제공작회의 원문</a>",
+        "<strong>신현송 총재는 한국이 미국과 같은 속도로 올릴 필요는 없다고 말했다.</strong> 11일 장 마감 뒤 공개된 대담에서 한은의 선제 대응으로 정책 재량이 생겼다고 평가했다. 반도체 이익이 세금·성과급·배당·투자로 전달되면 2027년 민간소비 증가율이 2%대 중반에 이를 수 있다는 견해였다. 당일 원·달러 상승과 외국인 매도를 설명할 때 이 발언을 장중 재료로 소급할 수는 없다. <a href=\"https://www.yna.co.kr/view/AKR20261211142800002?section=economy%2Ffinance\" target=\"_blank\" rel=\"noopener noreferrer\">한은 총재 대담</a>",
+        "<strong>IEA는 11월 공급이 전월보다 하루 230만 배럴 줄었다고 추정했다.</strong> 2027년 공급 전망은 하루 130만 배럴 하향했고, 2026년 세계 수요도 전년보다 하루 270만 배럴 줄어들 것으로 봤다. 11월 육상 재고는 5,700만 배럴 늘었지만 위기 이전보다 4억1,900만 배럴 적었다. 원유가 내려도 재고 복구와 정제품 공급은 물가 부담으로 남을 수 있다. <a href=\"https://www.iea.org/reports/oil-market-report-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">IEA 12월 석유시장 보고서</a>",
+        "<strong>한국장 이후 미국 금요일 나스닥 +1.09%, Broadcom +8.7%.</strong> S&P500은 +0.28%, 다우는 -0.31%였다. 미국 상원이 임시예산안을 가결해 대통령에게 보낸 소식도 한국장 뒤에 확인됐다. 미국 반등과 예산 협상 진전은 14일 한국 거래의 선행 정보다. 다음 실적은 Oracle 미국 14일 장후, Micron 17일 장후다. <a href=\"https://apnews.com/article/33be69a04075b597a0b49321d8698ea1\" target=\"_blank\" rel=\"noopener noreferrer\">미국 11일 종가</a> · <a href=\"https://apnews.com/article/c7c4583ff8491399ed73805531756146\" target=\"_blank\" rel=\"noopener noreferrer\">미국 금요일 종목 반응</a> · <a href=\"https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74\" target=\"_blank\" rel=\"noopener noreferrer\">상원 임시예산 가결</a> · <a href=\"https://s23.q4cdn.com/440135859/files/content_files/Earnings-Date-Announcement-Q2FY27-final.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle IR</a> · <a href=\"https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Micron IR</a>"
+      ]
+    }
+  ],
+  "watch": [
+    "14일 코스피의 반등 폭이 커져도 외국인 현물 매도와 하락 종목 우세가 지속되면 시장 전체의 반전으로 보기 어렵다.",
+    "Monarch의 금융 종결·공사 재개나 Oracle 실적의 자본지출과 현금흐름 개선이 나오면, AI 조달 우려가 공급사 주문 취소로 번질 가능성이 낮아진다.",
+    "Micron이 HBM·서버용 메모리 수요를 유지해도 범용 NAND 계약가격이 더 내리면 제품 구성과 판매가격에 따라 업체별 이익이 갈린다.",
+    "12월 근원 CPI가 전월비 0.2% 안팎이면 1월 연속 인상에 반대하는 논거가 강해지고, 주거비와 식품이 재가속하면 그 여지가 줄어든다."
+  ]
+});
+window.MARKET_LEDGER.dailyAddenda["2026-12-11"]={
+  "changes": {
+    "maintained": [
+      "수출 호조와 약한 주식 수급이 공존했다. 정책금리의 추가 인상 가능성도 남았다."
+    ],
+    "new": [
+      "코스피 외국인 순매도가 하루 사이 4,634억원에서 2조6,918억원으로 늘었다.",
+      "Nscale 공사 일시 중단, ERCOT 18건 부적격, Blue Owl 거래 보류 보도가 서로 다른 사업 단계의 제약을 드러냈다.",
+      "에너지가 미국 CPI를 낮춘 반면, 식품과 주거비가 상승해 1월 인상 시점을 두고 시장과 기관 전망이 갈렸다."
+    ]
+  },
+  "assessment": [
+    "코스피 저가권 종가와 118개에 불과한 상승 종목, 미국 HY 스프레드 376bp가 위험 회피의 범위를 보여줬다. 시장은 칩 주문의 크기와 고객이 설비를 완공해 대금을 낼 능력에 다른 가격을 매겼다."
+  ],
+  "implications": [
+    "미국 금요일 반등이 한국 선물과 현물의 종목 폭까지 개선하고 HY 확대분이 줄어들면 위험 회피가 완화될 가능성이 커진다. 공사 지연이 주문 이연과 계약가격 하락으로 이어지면 반도체 이익 전망의 하향 폭이 커질 수 있다."
+  ],
+  "conclusion": "코스피는 반도체 수출의 호조보다 외국인 2.69조원 매도와 AI 사업의 자금·통전 지연에 더 크게 반응했다. 다음 거래일의 반등은 외국인 수급과 신용 스프레드가 동시에 따라오는 경우에 힘을 얻는다."
+};

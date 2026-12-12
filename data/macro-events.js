@@ -9016,3 +9016,486 @@ window.MARKET_LEDGER.macroEvents.events.push({
   item.updatedAt=item.casebook.editedAt="2026-12-09";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-09";
+
+window.MARKET_LEDGER.macroEvents.events.push({
+  "id": "2026-12-09-nscale-funding-pause-selloff",
+  "eventDate": "2026-12-09",
+  "eventTime": "미국 9일 17:45 보도 · 한국 10일 07:45",
+  "koreaAttributionDate": "2026-12-10",
+  "recordedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "coverage": "12월 11일 한국 정규장과 미국 금요일 후속까지.",
+  "category": "신용·자금조달",
+  "phase": "프로젝트 금융과 공사 재개 추적",
+  "title": "Nscale 건설 일시 중단과 미국·한국 AI주 동반 매도",
+  "subtitle": "계약 수요와 착공 자금 사이의 간극이 주식·신용 가격에 드러났다.",
+  "tags": [
+    "Nscale",
+    "Anthropic",
+    "네오클라우드",
+    "데이터센터",
+    "사이드카"
+  ],
+  "summary": [
+    "Anthropic에 연산을 공급하려던 Nscale 프로젝트가 조달 과정에서 공사를 일시 중단했다.",
+    "미국 SOX -4.69%, 한국 코스피 -5.36%, 코스피 매도 사이드카."
+  ],
+  "background": [
+    "Monarch 캠퍼스는 Anthropic에 연산 설비를 제공하기 위한 프로젝트다. 장기 서비스 계약은 준공 후 매출 기반을 제공하고, 시공·장비 대금은 가동 전에 필요하다. 조달 종결이 늦어지면 장기 주문이 있어도 공사와 매출 인식이 함께 늦어진다."
+  ],
+  "trigger": [
+    "미국 9일 저녁부터 알려진 건설 일시 중단이 10일 미국 정규장에 반영됐다. CPI 총지수 하락과 국채 강세가 동시에 관측됐지만 나스닥 -3.03%, SOX -4.69%, 캐터필러 -7.77%, 네비우스 -9.87%였다. Blue Owl 매각 협상 보류 보도와 긴축 경계도 투자심리를 눌렀다.",
+    "HY OAS는 4일 355bp에서 10일 376bp로 확대됐다. 개별 프로젝트의 중단이 지수 신용 스프레드 전체를 움직인 기여도는 추정할 수 없으나 자금조달과 위험 가격이 함께 악화됐다."
+  ],
+  "transmission": [
+    "한국 11일 코스피는 09:07 무렵 매도 사이드카가 발동했고 -5.36%로 마쳤다. 코스닥 -3.53%, 코스피 외국인 순매도 2조6,918억원, 상승 118종목·하락 765종목이었다. 엔비디아 공시, 직전 FOMC와 반도체 가격 전망도 동시에 영향을 줬다.",
+    "미국 11일 나스닥은 +1.09% 반등했다. 이 반등은 한국 11일 마감 이후 관측이다. 조달 종결, 공사 재개일, 관련 공급업체의 주문 및 현금 회수에 관한 후속 자료가 국지 조정인지 판단하는 기준이다."
+  ],
+  "alternatives": [],
+  "aftermath": [],
+  "sources": [
+    {
+      "id": "dec11-nscale-pause",
+      "title": "Monarch 캠퍼스 공사 일시 중단",
+      "publisher": "WSAZ·회사 설명 인용",
+      "publishedAt": "2026-12-09",
+      "observedAt": "미국 9일 17:45 EST 보도 · 한국 10일 07:45",
+      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+      "verification": "사업자 설명과 공개 시각 확인",
+      "note": "한국 10일 개장 전 확인 가능. 미국 10일 급락은 한국 11일 반영."
+    },
+    {
+      "id": "dec11-us-selloff",
+      "title": "미국 10일 주식·반도체 조정",
+      "publisher": "AP·미래에셋 제공 시황",
+      "publishedAt": "2026-12-10",
+      "observedAt": "미국 10일 정규장",
+      "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+      "verification": "미국 주요지수와 제공 SOX·VIX 교차 확인",
+      "note": "나스닥 -3.03%, SOX -4.69%."
+    },
+    {
+      "id": "dec11-korea-selloff",
+      "title": "한국 11일 사이드카·주식 마감",
+      "publisher": "머니투데이·신한 최종표",
+      "publishedAt": "2026-12-11",
+      "observedAt": "한국 11일 정규장",
+      "url": "https://www.mt.co.kr/stock/2026/12/11/2026121115435141074",
+      "verification": "지수 마감·사이드카·수급 대조",
+      "note": "투자자별 순매매는 제공 신한 최종표."
+    },
+    {
+      "id": "dec11-hy-oas",
+      "title": "ICE BofA 미국 HY OAS",
+      "publisher": "FRED·ICE",
+      "publishedAt": "2026-12-11",
+      "observedAt": "미국 4일과 10일 종가",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2",
+      "verification": "동일 계열 최신 관측 확인",
+      "note": "355bp에서 376bp."
+    },
+    {
+      "id": "dec12-us-friday",
+      "title": "미국 11일 장 후속 반응",
+      "publisher": "AP",
+      "publishedAt": "2026-12-11",
+      "observedAt": "미국 11일 정규장",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "verification": "미국 금요일 종가 확인",
+      "note": "한국 금요일 마감 뒤 관측."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2026-12-09",
+      "session": "미국 저녁 보도 · 한국 10일 개장 전",
+      "title": "장기 고객 계약과 가까운 건설비의 시차",
+      "paragraphs": [
+        "Monarch 캠퍼스는 Anthropic에 연산 설비를 제공하기 위한 프로젝트다. 장기 서비스 계약은 준공 후 매출 기반을 제공하고, 시공·장비 대금은 가동 전에 필요하다. 조달 종결이 늦어지면 장기 주문이 있어도 공사와 매출 인식이 함께 늦어진다."
+      ],
+      "sourceIds": [
+        "dec11-nscale-pause"
+      ]
+    },
+    {
+      "at": "2026-12-10",
+      "session": "미국 정규장",
+      "title": "건설 일시 중단에서 주식·신용으로",
+      "paragraphs": [
+        "미국 9일 저녁부터 알려진 건설 일시 중단이 10일 미국 정규장에 반영됐다. CPI 총지수 하락과 국채 강세가 동시에 관측됐지만 나스닥 -3.03%, SOX -4.69%, 캐터필러 -7.77%, 네비우스 -9.87%였다. Blue Owl 매각 협상 보류 보도와 긴축 경계도 투자심리를 눌렀다.",
+        "HY OAS는 4일 355bp에서 10일 376bp로 확대됐다. 개별 프로젝트의 중단이 지수 신용 스프레드 전체를 움직인 기여도는 추정할 수 없으나 자금조달과 위험 가격이 함께 악화됐다."
+      ],
+      "sourceIds": [
+        "dec11-nscale-pause",
+        "dec11-us-selloff",
+        "dec11-hy-oas"
+      ]
+    },
+    {
+      "at": "2026-12-11",
+      "session": "한국 정규장·미국 금요일 후속",
+      "title": "아시아 전이와 다음 거래일의 조건",
+      "paragraphs": [
+        "한국 11일 코스피는 09:07 무렵 매도 사이드카가 발동했고 -5.36%로 마쳤다. 코스닥 -3.53%, 코스피 외국인 순매도 2조6,918억원, 상승 118종목·하락 765종목이었다. 엔비디아 공시, 직전 FOMC와 반도체 가격 전망도 동시에 영향을 줬다.",
+        "미국 11일 나스닥은 +1.09% 반등했다. 이 반등은 한국 11일 마감 이후 관측이다. 조달 종결, 공사 재개일, 관련 공급업체의 주문 및 현금 회수에 관한 후속 자료가 국지 조정인지 판단하는 기준이다."
+      ],
+      "sourceIds": [
+        "dec11-korea-selloff",
+        "dec11-us-selloff",
+        "dec11-nscale-pause",
+        "dec12-us-friday"
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "market": "미국 AI·신용",
+      "window": "미국 10일",
+      "observation": "SOX -4.69% · HY OAS 376bp",
+      "interpretation": "프로젝트 조달·정책 경계가 겹친 거래일.",
+      "sourceIds": [
+        "dec11-us-selloff",
+        "dec11-hy-oas"
+      ]
+    },
+    {
+      "market": "한국 증시",
+      "window": "한국 11일",
+      "observation": "코스피 -5.36% · 외국인 -26,918억원",
+      "interpretation": "미국 10일 급락 이후 사이드카와 양 시장 종목 폭 악화.",
+      "sourceIds": [
+        "dec11-korea-selloff"
+      ]
+    }
+  ],
+  "updates": [],
+  "openQuestions": [
+    "금융 종결과 공사 재개",
+    "CAPEX 변경의 공급사 주문 반영"
+  ],
+  "relatedIds": [
+    "2026-10-14-coreweave-credit-shock",
+    "2026-12-04-openai-revenue-miss-ai-selloff"
+  ],
+  "casebook": {
+    "title": "Nscale 건설 일시 중단과 미국·한국 AI주 동반 매도",
+    "cause": "Anthropic에 연산을 공급하려던 Nscale 프로젝트가 조달 과정에서 공사를 일시 중단했다.",
+    "impact": "미국 SOX -4.69%, 한국 코스피 -5.36%, 코스피 매도 사이드카.",
+    "thesis": "계약 수요와 착공 자금 사이의 간극이 주식·신용 가격에 드러났다.",
+    "sections": [
+      {
+        "title": "장기 고객 계약과 가까운 건설비의 시차",
+        "paragraphs": [
+          "Monarch 캠퍼스는 Anthropic에 연산 설비를 제공하기 위한 프로젝트다. 장기 서비스 계약은 준공 후 매출 기반을 제공하고, 시공·장비 대금은 가동 전에 필요하다. 조달 종결이 늦어지면 장기 주문이 있어도 공사와 매출 인식이 함께 늦어진다."
+        ],
+        "sourceIds": [
+          "dec11-nscale-pause"
+        ]
+      },
+      {
+        "title": "건설 일시 중단에서 주식·신용으로",
+        "paragraphs": [
+          "미국 9일 저녁부터 알려진 건설 일시 중단이 10일 미국 정규장에 반영됐다. CPI 총지수 하락과 국채 강세가 동시에 관측됐지만 나스닥 -3.03%, SOX -4.69%, 캐터필러 -7.77%, 네비우스 -9.87%였다. Blue Owl 매각 협상 보류 보도와 긴축 경계도 투자심리를 눌렀다.",
+          "HY OAS는 4일 355bp에서 10일 376bp로 확대됐다. 개별 프로젝트의 중단이 지수 신용 스프레드 전체를 움직인 기여도는 추정할 수 없으나 자금조달과 위험 가격이 함께 악화됐다."
+        ],
+        "sourceIds": [
+          "dec11-nscale-pause",
+          "dec11-us-selloff",
+          "dec11-hy-oas"
+        ]
+      },
+      {
+        "title": "아시아 전이와 다음 거래일의 조건",
+        "paragraphs": [
+          "한국 11일 코스피는 09:07 무렵 매도 사이드카가 발동했고 -5.36%로 마쳤다. 코스닥 -3.53%, 코스피 외국인 순매도 2조6,918억원, 상승 118종목·하락 765종목이었다. 엔비디아 공시, 직전 FOMC와 반도체 가격 전망도 동시에 영향을 줬다.",
+          "미국 11일 나스닥은 +1.09% 반등했다. 이 반등은 한국 11일 마감 이후 관측이다. 조달 종결, 공사 재개일, 관련 공급업체의 주문 및 현금 회수에 관한 후속 자료가 국지 조정인지 판단하는 기준이다."
+        ],
+        "sourceIds": [
+          "dec11-korea-selloff",
+          "dec11-us-selloff",
+          "dec11-nscale-pause",
+          "dec12-us-friday"
+        ]
+      }
+    ],
+    "editedAt": "2026-12-12",
+    "editorialNote": "발표 시각과 거래일별 반응을 구분했다."
+  }
+},{
+  "id": "2026-12-09-december-fed-dot-plot",
+  "eventDate": "2026-12-09",
+  "eventTime": "미국 9일 14:00 EST · 한국 10일 04:00 KST",
+  "koreaAttributionDate": "2026-12-10",
+  "recordedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "coverage": "12월 11일 한국 정규장과 미국 금요일 후속까지.",
+  "category": "물가·통화정책",
+  "phase": "점도표 상향 · 다음 인상의 조건 확인",
+  "title": "12월 FOMC 25bp 인상과 2027년 점도표 상향",
+  "subtitle": "정책금리 경로 상향과 위험 프리미엄 확대의 시점을 구분한다.",
+  "tags": [
+    "FOMC",
+    "SEP",
+    "CPI",
+    "정책금리",
+    "할인율"
+  ],
+  "summary": [
+    "12대 0으로 4.00~4.25%를 결정하고 2027년 중앙값을 4.6%로 상향했다.",
+    "한국 첫날 코스피 +1.71%, 후속 CPI와 AI 조달 우려가 겹친 미국 세션에서 나스닥 -3.03%."
+  ],
+  "background": [
+    "12월 결정은 12대 0으로 25bp 인상해 4.00~4.25%였다. 2027년 말 적정 금리 중앙값 4.6%는 9월 4.1%보다 높고 당시 한화 프리뷰의 4.375%도 웃돌았다. 성장 2.5%, 근원 PCE 2.7%를 함께 제시해 물가와 성장 평가가 같이 상향됐다."
+  ],
+  "trigger": [
+    "미국 9일 정규장은 주요 지수가 보합권에 가까웠고 한국 10일 코스피는 반도체 호재와 함께 +1.71%였다. 다음날 미국 CPI는 전월비 -0.1%, 근원 +0.2%로 완화됐으나 전년비 총지수 3.7%와 주거비 상승이 남았다.",
+    "미국 10일 주식과 신용이 악화됐지만 10년 금리는 내렸다. 가격 반응의 순서상 9일 결정, 10일 아침 CPI, AI 프로젝트 조달 보도를 구분한다. 추가 인상 시기와 위험자산의 현금흐름이 별도 변수다."
+  ],
+  "transmission": [
+    "미국 9일 정규장은 주요 지수가 보합권에 가까웠고 한국 10일 코스피는 반도체 호재와 함께 +1.71%였다. 다음날 미국 CPI는 전월비 -0.1%, 근원 +0.2%로 완화됐으나 전년비 총지수 3.7%와 주거비 상승이 남았다.",
+    "미국 10일 주식과 신용이 악화됐지만 10년 금리는 내렸다. 가격 반응의 순서상 9일 결정, 10일 아침 CPI, AI 프로젝트 조달 보도를 구분한다. 추가 인상 시기와 위험자산의 현금흐름이 별도 변수다."
+  ],
+  "alternatives": [],
+  "aftermath": [],
+  "sources": [
+    {
+      "id": "dec10-fed-statement",
+      "title": "25bp 만장일치 인상",
+      "publisher": "Federal Reserve",
+      "publishedAt": "2026-12-09",
+      "observedAt": "14:00 EST · 10일 04:00 KST",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "verification": "공식 결정과 표결 확인",
+      "note": "4.00~4.25%."
+    },
+    {
+      "id": "dec10-fed-sep",
+      "title": "2027년 점도표·근원 PCE·성장률 상향",
+      "publisher": "Federal Reserve",
+      "publishedAt": "2026-12-09",
+      "observedAt": "12월 SEP와 9월 SEP 비교",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+      "verification": "표 1 중앙값의 소수 첫째 자리 적용",
+      "note": "정책금리 4.1→4.6%, 근원 PCE 2.5→2.7%, 실질GDP 2.4→2.5%."
+    },
+    {
+      "id": "dec10-korea-close",
+      "title": "한국 10일 반도체 주도 반등",
+      "publisher": "연합뉴스·신한 최종표",
+      "publishedAt": "2026-12-10",
+      "observedAt": "한국 10일 정규장",
+      "url": "https://www.yna.co.kr/view/AKR20261210149451008?section=issue%2Findex",
+      "verification": "마감 수익률 확인",
+      "note": "코스피 +1.71%. CPI 공표 전."
+    },
+    {
+      "id": "dec11-bls-cpi",
+      "title": "미국 11월 CPI와 세부 지수",
+      "publisher": "BLS",
+      "publishedAt": "2026-12-10",
+      "observedAt": "미국 10일 08:30 EST · 한국 22:30",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "verification": "공식 헤드라인·근원과 주거·에너지 확인",
+      "note": "전년비 총 3.7%, 근원 2.9%."
+    },
+    {
+      "id": "dec11-us-selloff",
+      "title": "미국 10일 주식·반도체 조정",
+      "publisher": "AP·미래에셋 제공 시황",
+      "publishedAt": "2026-12-10",
+      "observedAt": "미국 10일 정규장",
+      "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+      "verification": "미국 주요지수와 제공 SOX·VIX 교차 확인",
+      "note": "나스닥 -3.03%, SOX -4.69%."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2026-12-09",
+      "session": "미국 발표",
+      "title": "예상된 25bp 인상과 높아진 2027년 경로",
+      "paragraphs": [
+        "12월 결정은 12대 0으로 25bp 인상해 4.00~4.25%였다. 2027년 말 적정 금리 중앙값 4.6%는 9월 4.1%보다 높고 당시 한화 프리뷰의 4.375%도 웃돌았다. 성장 2.5%, 근원 PCE 2.7%를 함께 제시해 물가와 성장 평가가 같이 상향됐다."
+      ],
+      "sourceIds": [
+        "dec10-fed-statement",
+        "dec10-fed-sep"
+      ]
+    },
+    {
+      "at": "2026-12-10",
+      "session": "한국 정규장·미국 CPI",
+      "title": "첫 세션 소화 뒤 CPI와 조달 위험이 겹쳤다",
+      "paragraphs": [
+        "미국 9일 정규장은 주요 지수가 보합권에 가까웠고 한국 10일 코스피는 반도체 호재와 함께 +1.71%였다. 다음날 미국 CPI는 전월비 -0.1%, 근원 +0.2%로 완화됐으나 전년비 총지수 3.7%와 주거비 상승이 남았다.",
+        "미국 10일 주식과 신용이 악화됐지만 10년 금리는 내렸다. 가격 반응의 순서상 9일 결정, 10일 아침 CPI, AI 프로젝트 조달 보도를 구분한다. 추가 인상 시기와 위험자산의 현금흐름이 별도 변수다."
+      ],
+      "sourceIds": [
+        "dec10-fed-statement",
+        "dec10-korea-close",
+        "dec11-bls-cpi",
+        "dec11-us-selloff"
+      ]
+    }
+  ],
+  "reactions": [
+    {
+      "market": "한국 주식",
+      "window": "한국 10일",
+      "observation": "코스피 +1.71%",
+      "interpretation": "첫 정규장의 반응. 미국 CPI 전이며 반도체 호재가 동반됐다.",
+      "sourceIds": [
+        "dec10-korea-close"
+      ]
+    },
+    {
+      "market": "미국 주식",
+      "window": "미국 10일",
+      "observation": "나스닥 -3.03%",
+      "interpretation": "CPI와 프로젝트 자금조달 우려가 추가로 반영됐다.",
+      "sourceIds": [
+        "dec11-bls-cpi",
+        "dec11-us-selloff"
+      ]
+    }
+  ],
+  "updates": [],
+  "openQuestions": [
+    "다음 근원 물가와 임금",
+    "2027년 인상 간격과 2년물 반응"
+  ],
+  "relatedIds": [
+    "2026-11-10-us-october-cpi",
+    "2026-12-09-nscale-funding-pause-selloff"
+  ],
+  "casebook": {
+    "title": "12월 FOMC 25bp 인상과 2027년 점도표 상향",
+    "cause": "12대 0으로 4.00~4.25%를 결정하고 2027년 중앙값을 4.6%로 상향했다.",
+    "impact": "한국 첫날 코스피 +1.71%, 후속 CPI와 AI 조달 우려가 겹친 미국 세션에서 나스닥 -3.03%.",
+    "thesis": "정책금리 경로 상향과 위험 프리미엄 확대의 시점을 구분한다.",
+    "sections": [
+      {
+        "title": "예상된 25bp 인상과 높아진 2027년 경로",
+        "paragraphs": [
+          "12월 결정은 12대 0으로 25bp 인상해 4.00~4.25%였다. 2027년 말 적정 금리 중앙값 4.6%는 9월 4.1%보다 높고 당시 한화 프리뷰의 4.375%도 웃돌았다. 성장 2.5%, 근원 PCE 2.7%를 함께 제시해 물가와 성장 평가가 같이 상향됐다."
+        ],
+        "sourceIds": [
+          "dec10-fed-statement",
+          "dec10-fed-sep"
+        ]
+      },
+      {
+        "title": "첫 세션 소화 뒤 CPI와 조달 위험이 겹쳤다",
+        "paragraphs": [
+          "미국 9일 정규장은 주요 지수가 보합권에 가까웠고 한국 10일 코스피는 반도체 호재와 함께 +1.71%였다. 다음날 미국 CPI는 전월비 -0.1%, 근원 +0.2%로 완화됐으나 전년비 총지수 3.7%와 주거비 상승이 남았다.",
+          "미국 10일 주식과 신용이 악화됐지만 10년 금리는 내렸다. 가격 반응의 순서상 9일 결정, 10일 아침 CPI, AI 프로젝트 조달 보도를 구분한다. 추가 인상 시기와 위험자산의 현금흐름이 별도 변수다."
+        ],
+        "sourceIds": [
+          "dec10-fed-statement",
+          "dec10-korea-close",
+          "dec11-bls-cpi",
+          "dec11-us-selloff"
+        ]
+      }
+    ],
+    "editedAt": "2026-12-12",
+    "editorialNote": "발표 시각과 거래일별 반응을 구분했다."
+  }
+});
+(() => {
+  const event=window.MARKET_LEDGER.macroEvents.events.find(x=>x.id==="2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec10-nv-final10q",
+    "title": "엔비디아 최종 10-Q",
+    "publisher": "SEC·NVIDIA",
+    "publishedAt": "2026-12-09",
+    "observedAt": "미국 9일 장후",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "verification": "내부통제·수출 관련 공시 원문 확인",
+    "note": "재무제표와 내부통제 유효성 판단을 분리."
+  },
+  {
+    "id": "dec11-us-selloff",
+    "title": "미국 10일 주식·반도체 조정",
+    "publisher": "AP·미래에셋 제공 시황",
+    "publishedAt": "2026-12-10",
+    "observedAt": "미국 10일 정규장",
+    "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919",
+    "verification": "미국 주요지수와 제공 SOX·VIX 교차 확인",
+    "note": "나스닥 -3.03%, SOX -4.69%."
+  },
+  {
+    "id": "dec11-korea-selloff",
+    "title": "한국 11일 사이드카·주식 마감",
+    "publisher": "머니투데이·신한 최종표",
+    "publishedAt": "2026-12-11",
+    "observedAt": "한국 11일 정규장",
+    "url": "https://www.mt.co.kr/stock/2026/12/11/2026121115435141074",
+    "verification": "지수 마감·사이드카·수급 대조",
+    "note": "투자자별 순매매는 제공 신한 최종표."
+  }
+]);
+  event.casebook.sections.push({
+  "title": "12월 10~11일 후속 · 10-Q 공개와 AI 자금조달 반응",
+  "paragraphs": [
+    "미국 9일 장후 엔비디아는 최종 10-Q를 제출했다. 경영진 신고·보고 과정의 중대한 내부통제 취약점을 명시했고, 과거와 이번 분기 재무제표에 오기재는 없었다고 밝혔다. 일부 과거 통제 유효성 판단은 철회됐고, 독립 조사와 대만 일부 통제품에 관한 잠재 과징금 위험이 남았다.",
+    "10월 25일 기준 네오클라우드 서비스 약정 320억달러에는 인프라 완공과 서비스 준비 등 조건이 있다. 한국 10일 반도체는 반등했으나 미국 10일 엔비디아 -5.46%와 한국 11일 메모리 급락으로 돌아섰다. 공시와 고객 프로젝트 자금조달은 서로 다른 경로다."
+  ],
+  "sourceIds": [
+    "dec10-nv-final10q",
+    "dec11-us-selloff",
+    "dec11-korea-selloff"
+  ]
+});
+  event.timeline.push({
+  "at": "2026-12-10",
+  "session": "미국 9일 장후 · 한국 10일부터",
+  "title": "12월 10~11일 후속 · 10-Q 공개와 AI 자금조달 반응",
+  "paragraphs": [
+    "미국 9일 장후 엔비디아는 최종 10-Q를 제출했다. 경영진 신고·보고 과정의 중대한 내부통제 취약점을 명시했고, 과거와 이번 분기 재무제표에 오기재는 없었다고 밝혔다. 일부 과거 통제 유효성 판단은 철회됐고, 독립 조사와 대만 일부 통제품에 관한 잠재 과징금 위험이 남았다.",
+    "10월 25일 기준 네오클라우드 서비스 약정 320억달러에는 인프라 완공과 서비스 준비 등 조건이 있다. 한국 10일 반도체는 반등했으나 미국 10일 엔비디아 -5.46%와 한국 11일 메모리 급락으로 돌아섰다. 공시와 고객 프로젝트 자금조달은 서로 다른 경로다."
+  ],
+  "sourceIds": [
+    "dec10-nv-final10q",
+    "dec11-us-selloff",
+    "dec11-korea-selloff"
+  ]
+});
+  event.updates.push({
+  "date": "2026-12-11",
+  "title": "12월 10~11일 후속 · 10-Q 공개와 AI 자금조달 반응",
+  "paragraphs": [
+    "미국 9일 장후 엔비디아는 최종 10-Q를 제출했다. 경영진 신고·보고 과정의 중대한 내부통제 취약점을 명시했고, 과거와 이번 분기 재무제표에 오기재는 없었다고 밝혔다. 일부 과거 통제 유효성 판단은 철회됐고, 독립 조사와 대만 일부 통제품에 관한 잠재 과징금 위험이 남았다.",
+    "10월 25일 기준 네오클라우드 서비스 약정 320억달러에는 인프라 완공과 서비스 준비 등 조건이 있다. 한국 10일 반도체는 반등했으나 미국 10일 엔비디아 -5.46%와 한국 11일 메모리 급락으로 돌아섰다. 공시와 고객 프로젝트 자금조달은 서로 다른 경로다."
+  ],
+  "sourceIds": [
+    "dec10-nv-final10q",
+    "dec11-us-selloff",
+    "dec11-korea-selloff"
+  ]
+});
+  event.reactions.push({
+  "market": "미국과 한국 반도체",
+  "window": "미국 10일·한국 11일",
+  "observation": "엔비디아 -5.46% · SK하이닉스 -8.12%",
+  "interpretation": "공시 이후 반전. 미국 물가·프로젝트 조달 우려가 동반됐다.",
+  "sourceIds": [
+    "dec11-us-selloff",
+    "dec11-korea-selloff"
+  ]
+});
+  event.casebook.editorialHistory ??= [];
+  event.casebook.editorialHistory.push({
+  "recordedAt": "2026-12-12",
+  "reason": "12월 10~11일 후속 · 10-Q 공개와 AI 자금조달 반응",
+  "previous": {
+    "coverage": "미국 8일 기소장 공개와 한국 9일 반도체 반응까지",
+    "phase": "추가 기소 범위와 후속 10-Q·출하 영향 확인"
+  }
+});
+  event.coverage='최종 10-Q와 미국 10일·한국 11일 반응까지';
+  event.phase='내부통제 개선·규제 대응·서비스 약정 이행 추적';
+  event.updatedAt=event.casebook.editedAt="2026-12-12";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-12";

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-12",
   "seriesId": "shinhan-korea-sector-valuation-chartbook",
   "title": "섹터 밸류에이션 Z-Score",
   "sectors": [
@@ -184,6 +184,50 @@
       "sourceImage": "data/quant/sources/2026-12-04-p19.png",
       "sourceUrl": "",
       "reviewedAt": "2026-12-06",
+      "seriesId": "shinhan-korea-sector-valuation-chartbook"
+    },
+    {
+      "id": "shinhan-sector-z-2026-12-11",
+      "publishedAt": "2026-12-11",
+      "observedAt": null,
+      "title": "신한 Weekly Insight · Chartbook 국내 주식시장",
+      "publisher": "신한투자증권 / 에프앤가이드",
+      "page": 19,
+      "sha256": "1c1c218b94ded99187407d97684b401b5e90748c26c705bc37373b29cd5b619f",
+      "method": "vector-chart-reading",
+      "precision": 1,
+      "dateBasis": "보고서 발행일 · 차트의 별도 관측일 미표기",
+      "lookback": null,
+      "values": {
+        "per": {
+          "energy": -0.7,
+          "materials": 0.6,
+          "industrials": 0.1,
+          "consumer-discretionary": -0.6,
+          "consumer-staples": -0.7,
+          "healthcare": -1.5,
+          "financials": 1.2,
+          "it": -1.6,
+          "communication": -1.0,
+          "utilities": 0.0
+        },
+        "pbr": {
+          "energy": -0.7,
+          "materials": -1.0,
+          "industrials": 0.5,
+          "consumer-discretionary": -1.0,
+          "consumer-staples": 0.2,
+          "healthcare": -1.2,
+          "financials": 0.9,
+          "it": -0.7,
+          "communication": -1.1,
+          "utilities": 0.1
+        }
+      },
+      "sourceFile": "bbs_1796974245110.pdf",
+      "sourceImage": "data/quant/sources/2026-12-11-p19.png",
+      "sourceUrl": "",
+      "reviewedAt": "2026-12-12",
       "seriesId": "shinhan-korea-sector-valuation-chartbook"
     }
   ]

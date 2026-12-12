@@ -13,7 +13,7 @@ const data={
  macroTrader:ledger.macroTrader?.items||[],
  korea:ledger.korea?.current,
  ideas:ledger.ideas?.items||[],
- calendar:{today:ledger.calendarLive?.today||ledger.core?.dashboardDate||new Date().toISOString().slice(0,10),events:ledger.calendarLive?.events||flatten(ledger.calendar)},
+ scheduledEvents:ledger.calendarLive?.events||flatten(ledger.calendar),
  decisions:ledger.portfolio?.decisions||[]
 };
 const researchAsOf=document.getElementById('researchAsOf');
@@ -26,26 +26,87 @@ const content=document.getElementById('content'),nav=[...document.querySelectorA
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tags=a=>`<div class="tags">${a.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>`;
 const head=(label,title,desc,chip='')=>`<div class="page-head"><div><div class="eyebrow">${esc(label)}</div><h1>${esc(title)}</h1><p>${esc(desc)}</p></div>${chip?`<span class="date-chip">${esc(chip)}</span>`:''}</div>`;
-function dashboardDataStatus(){
- const s=ledger.core?.marketDataStatus;
- if(!s)return '';
- const stamp=new Date(s.checkedAt);
- const checked=Number.isNaN(stamp.getTime())?'확인 필요':stamp.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false})+' KST';
- const dates=Object.entries(s.observationDates||{}).filter(([id])=>id.startsWith('us_treasury_')).map(([id,date])=>`${id==='us_treasury_2y'?'2년':'10년'} ${date}`).join(' · ');
- const old=Object.values(s.observationDates||{}).some(day=>Date.now()-Date.parse(day+'T00:00:00Z')>5*86400000);
- const state=s.status==='failed'?'수집 실패 · 기존 표시값 유지':s.warnings?.length?'일부 값 갱신 보류':'수집 완료';
- return `<div class="dashboard-data-status"><span>${s.scope==='core-metrics'?'핵심지표 자동 갱신 · 각 카드의 관측일 기준':'미국 금리 관측일 · '+esc(dates||'자동 수집값 없음')}</span><span>${esc(state)} · 수집 확인 ${esc(checked)}</span>${old?'<span>일부 관측일 경과 · 최신 발표 여부 확인 필요</span>':''}${(s.warnings||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+const briefingMetrics=[
+ ['kospi','KOSPI',''],['kosdaq','KOSDAQ',''],['fx','USD/KRW','원 · 매매기준율'],['us_treasury_10y','미국 10년물','국채 CMT'],
+ ['wti','WTI','달러/배럴'],['vix','VIX',''],['disparity','20일 이격도','KOSPI'],['foreign','KOSPI 외국인 현물','억원']
+];
+const kstClock=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',dateStyle:'short',timeStyle:'short'});
+const metricNumber=value=>value==null||String(value).trim()===''?NaN:Number(String(value).replace(/[,%\s]/g,''));
+
+function briefingInfo(id,label,content,dot=''){
+ return `<div class="brief-info"><button type="button" class="brief-info-trigger${dot?' brief-status-trigger '+dot:''}" aria-label="${esc(label)}" aria-controls="${id}" aria-expanded="false" data-brief-info="${id}">${dot?'<span aria-hidden="true"></span>':'ⓘ'}</button><div class="brief-tooltip" id="${id}" hidden>${content}</div></div>`;
 }
-function dashboardHead(){
- const latest=data.weekly.slice().sort((a,b)=>b.week.localeCompare(a.week))[0];
- const heading=head('MARKET MONITOR','Dashboard','현재 시장 상태와 판단에 필요한 핵심 변화만 빠르게 확인합니다.');
- const chip=latest
-  ? `<button class="date-chip dashboard-weekly-link" data-week="${esc(latest.week)}" title="${esc(latest.title||latest.headline||'최신 주간보고서')}">최신 Weekly · ${esc(latest.week)} · ${esc(latest.period||latest.periodEnd||latest.updatedAt||'')} ↗</button>`
-  : '<span class="date-chip">Weekly 보고서 미등록</span>';
- return heading.slice(0,-6)+chip+'</div>';
+function briefingDataStatus(){
+ const status=ledger.core?.marketDataStatus;
+ const warnings=status?.warnings||[];
+ const stamp=new Date(status?.checkedAt||'');
+ const marketIssues=status?.status!=='success'||warnings.length>0;
+ const calendarIssues=ledger.calendarLive?.status!=='success';
+ const captions=[status?.status==='failed'?'시세 수집 실패 · 직전 값 유지':marketIssues?'일부 시세 미갱신':'시세 수집 완료'];
+ if(Number.isFinite(stamp.getTime()))captions.push(kstClock.format(stamp)+' KST');
+ captions.push(...warnings);
+ if(calendarIssues)captions.push('일정 수집 일부 누락');
+ return briefingInfo('brief-data-status','데이터 수집 상태',captions.map(x=>`<p>${esc(x)}</p>`).join(''),marketIssues||calendarIssues?'attention':'ready');
 }
-function dashboard(){const d=data.dashboard;return dashboardHead()+dashboardDataStatus()+`<section class="primary-strip"><div class="strip-title"><b>핵심 시장지표</b><span>확인되지 않은 값은 임의로 채우지 않습니다.</span></div><div class="primary-metrics">${d.primaryMetrics.map(m=>`<div class="primary-metric"><div class="metric-label">${m.label}</div><div class="metric-value ${m.current?'':'missing'}">${m.current||'확인 필요'}</div><div class="metric-unit">${m.unit}</div><div class="metric-previous">${m.previous?`${esc(m.previousLabel||'전일')} ${esc(m.previous)}${m.previousAsOf?' · '+esc(m.previousAsOf):''}`:(m.note||'전일 값 확인 필요')}</div><div class="metric-change ${m.direction}">${m.change||'—'} ${m.changePct?`<small>(${m.changePct})</small>`:''}</div><div class="metric-asof">${m.asOf}</div>${m.collectionNote?`<div class="metric-collection ${esc(m.collectionState)}">${esc(m.collectionNote)}</div>`:""}<a class="metric-source" href="${m.sourceUrl}" target="_blank" rel="noreferrer">${m.source} ↗</a></div>`).join('')}</div></section><div class="dashboard-report"><section class="report-summary"><div class="report-kicker">시장 판단 · ${esc(d.judgmentAsOf||ledger.core.dashboardDate)}</div><p>${d.thesis}</p><div class="regime-line"><span>종합 유동성 판단</span><strong>${d.regime}</strong><small>신뢰도 ${d.confidence}</small></div></section>${d.marketBlocks.map(x=>`<section class="brief-section"><h2>${x.title}</h2><p>${x.body}</p></section>`).join('')}</div><div class="section-label"><h2>최근 Daily Research</h2><button class="text-link" data-jump="daily">전체 아카이브 →</button></div>${dailyArchive(data.daily.slice().reverse(),true)}`}
-function dailyArchive(items,compact=false){const groups={};items.forEach(x=>(groups[x.month]??=[]).push(x));return `<div class="archive">${Object.entries(groups).map(([month,logs])=>`<section class="archive-month"><div class="archive-month-title">${month}</div><div>${logs.map(x=>`<button class="archive-row" data-log="${x.date}"><time>${x.date.slice(5).replace('-','.')}</time><span><b>${x.title}</b>${compact?'':`<small>${x.lead[0]}</small>`}</span><i>보고서 보기 →</i></button>`).join('')}</div></section>`).join('')}</div>`}
+function briefingMetricState(id,m){
+ if(!m?.current)return ['미수집','neutral','표시할 관측값 없음'];
+ if(m.collectionState==='failed'||m.collectionState==='stale')return ['갱신 보류','risk','마지막으로 수집된 관측값'];
+ const value=metricNumber(m.numericCurrent??m.current), pct=metricNumber(m.changePct);
+ if(id==='vix'&&Number.isFinite(value))return value<=15?['안정','calm','VIX 15 이하']:
+  value>=20?['변동성 경계','risk','VIX 20 이상']:['보통','neutral','VIX 15 초과·20 미만'];
+ if(id==='disparity'&&Number.isFinite(value))return value>=104?['단기 과열','risk','KOSPI 20일 이격도 104 이상']:
+  value<=96?['단기 침체','risk','KOSPI 20일 이격도 96 이하']:['평균권','neutral','KOSPI 20일 이격도 96 초과·104 미만'];
+ if(id==='foreign'&&Number.isFinite(value))return value>0?['순매수','up','외국인 순매수 금액이 양수']:
+  value<0?['순매도','down','외국인 순매수 금액이 음수']:['수급 중립','neutral','외국인 순매수 0원'];
+ const move=id==='us_treasury_10y'?metricNumber(String(m.change||'').replace(/\s*bp$/i,'')):pct;
+ if(!Number.isFinite(move))return ['비교값 없음','neutral','직전 관측 대비 변동률 미제공'];
+ if(id==='fx'&&move>=0.75)return ['원화 약세','risk','USD/KRW +0.75% 이상'];
+ if(id==='fx'&&move<=-0.75)return ['원화 강세','calm','USD/KRW -0.75% 이하'];
+ const threshold=id==='us_treasury_10y'?5:id==='wti'?3:id==='fx'?0.75:2;
+ const scale=id==='us_treasury_10y'?'bp':'%';
+ if(id!=='fx'&&move>=threshold)return [id==='us_treasury_10y'?'금리 상승':'급등','up',`직전 관측 대비 +${threshold}${scale} 이상`];
+ if(id!=='fx'&&move<=-threshold)return [id==='us_treasury_10y'?'금리 하락':'급락','down',`직전 관측 대비 -${threshold}${scale} 이하`];
+ return ['보통','neutral',`직전 관측 대비 등락 폭 ${threshold}${scale} 미만`];
+}
+function briefingMetric([id,label,unit],metric){
+ const m=metric||{};
+ const [status,tone,rule]=briefingMetricState(id,m);
+ const paired=id==='disparity'&&m.current?.match(/^KOSPI\s+([\d.,]+)\s*\/\s*KOSDAQ\s+([\d.,]+)$/);
+ const value=paired?paired[1]:m.current;
+ const change=paired?`KOSDAQ ${paired[2]}`:m.changePct||m.change;
+ const details=[m.unit,m.asOf,m.previous&&`${m.previousLabel||'이전 관측'} ${m.previous}${m.previousAsOf?' · '+m.previousAsOf:''}`,paired&&m.change,m.collectionNote,rule].filter(Boolean);
+ const source=m.sourceUrl?`<a href="${esc(m.sourceUrl)}" target="_blank" rel="noreferrer">${esc(m.source||'원자료')} ↗</a>`:esc(m.source||'출처 미등록');
+ return `<article class="brief-metric" data-brief-metric="${id}"><div class="brief-metric-head"><h3>${label}</h3>${briefingInfo('brief-source-'+id,label+' 출처와 배지 기준',`<p>${source}</p>${details.map(x=>`<p>${esc(x)}</p>`).join('')}`)}</div><div class="brief-number"><strong>${esc(value||'—')}</strong>${unit&&value?`<small>${unit}</small>`:''}</div><div class="brief-metric-state"><span class="brief-badge ${tone}">${status}</span>${change?`<span class="brief-move ${paired?'':esc(m.direction)}">${esc(change)}</span>`:''}</div>${m.observationDate?`<time datetime="${esc(m.observationDate)}">${esc(m.observationDate)}</time>`:''}</article>`;
+}
+function briefingSchedule(now){
+ const [today,time]=kstClock.format(now).split(' ');
+ const sunday=new Date(today+'T00:00:00Z');
+ sunday.setUTCDate(sunday.getUTCDate()+(7-sunday.getUTCDay())%7);
+ const weekEnd=sunday.toISOString().slice(0,10);
+ const events=data.scheduledEvents.map(event=>({event,time:event.kst?.match(/\b\d{2}:\d{2}\b/)?.[0]||''}));
+ const next=events.filter(({event,time:scheduled})=>event.date>=today&&event.date<=weekEnd&&event.importance>=2&&
+  !/발표 완료|예정시각 경과/.test(event.status||'')&&!(event.date===today&&scheduled&&scheduled<time))
+  .sort((a,b)=>b.event.importance-a.event.importance||a.event.date.localeCompare(b.event.date)||a.time.localeCompare(b.time)).slice(0,3)
+  .sort((a,b)=>a.event.date.localeCompare(b.event.date)||a.time.localeCompare(b.time));
+ return next.length?next.map(({event:e,time})=>`<button type="button" class="brief-action-row" data-event="${esc(e.id)}"><time datetime="${esc(e.date)}">${esc(e.date.slice(5).replace('-','/'))}${time?' · '+time:''}</time><strong>${esc(e.title)}</strong><span class="brief-arrow" aria-hidden="true">↗</span></button>`).join(''):'<p class="brief-empty">이번 주에 남은 주요 일정이 등록되지 않았습니다.</p>';
+}
+function dashboard(){
+ const latest=data.weekly.reduce((current,w)=>!current||w.week>current.week?w:current,null);
+ const sum=latest?.executiveSummary||{};
+ const daily=data.daily.at(-1);
+ const metrics=new Map((data.dashboard?.primaryMetrics||[]).map(m=>[m.id,m]));
+ const cases=data.macroEvents.slice().sort((a,b)=>b.eventDate.localeCompare(a.eventDate)||(b.recordedAt||'').localeCompare(a.recordedAt||'')).slice(0,2);
+ const caseLinks=cases.map(e=>`<a class="brief-action-row" href="#macro-events/${encodeURIComponent(e.id)}"><time datetime="${esc(e.eventDate)}">${esc(e.eventDate.slice(5).replace('-','/'))}</time><strong>${esc(e.title)}</strong>${e.summary?.length?`<p>${esc(e.summary[1]||e.summary[0])}</p>`:''}<span class="brief-arrow" aria-hidden="true">↗</span></a>`).join('');
+ return `<div class="market-briefing"><section class="brief-hero" aria-labelledby="brief-title"><div class="brief-hero-top"><h1 id="brief-title">오늘의 시장 스탠스</h1>${briefingDataStatus()}</div>
+ ${latest?`<div class="brief-regime"><a href="#weekly/${esc(latest.week)}" class="brief-regime-badge">${esc(sum.regime||latest.headline||latest.title||latest.week)} <span aria-hidden="true">↗</span></a><time datetime="${esc(latest.periodEnd)}">Weekly ${esc(latest.week)}</time></div>`:''}
+ ${daily?`<div class="brief-daily"><time datetime="${esc(daily.date)}">Daily Log · ${esc(daily.date)}</time><h2><a href="#daily/${esc(daily.date)}">${esc(daily.title)} <span aria-hidden="true">↗</span></a></h2>${daily.lead?.[0]?`<p>${esc(daily.lead[0])}</p>`:''}</div>`:''}
+ ${sum.stance?`<div class="brief-stance"><b>운용 스탠스</b><p>${esc(sum.stance)}</p></div>`:''}</section>
+ <section class="brief-metrics" aria-labelledby="brief-metrics-title"><h2 id="brief-metrics-title">핵심 시장지표</h2><div class="brief-metric-grid">${briefingMetrics.map(spec=>briefingMetric(spec,metrics.get(spec[0]))).join('')}</div></section>
+ <div class="brief-actions"><section class="brief-action"><header><h2>이번 주 남은 일정</h2></header>${briefingSchedule(new Date())}</section>
+ <section class="brief-action"><header><h2>최신 시장 사건</h2><a href="#macro-events">Casebook ↗</a></header>${caseLinks||'<p class="brief-empty">등록된 사건이 없습니다.</p>'}</section></div>
+ ${calendarDialog()}</div>`;
+}
+function dailyArchive(items){const groups={};items.forEach(x=>(groups[x.month]??=[]).push(x));return `<div class="archive">${Object.entries(groups).map(([month,logs])=>`<section class="archive-month"><div class="archive-month-title">${month}</div><div>${logs.map(x=>`<button class="archive-row" data-log="${x.date}"><time>${x.date.slice(5).replace('-','.')}</time><span><b>${x.title}</b><small>${x.lead[0]}</small></span><i>보고서 보기 →</i></button>`).join('')}</div></section>`).join('')}</div>`}
 function daily(){return head('DAILY RESEARCH ARCHIVE','Daily Research','날짜별 사건을 데이터 → 원인 → 전달경로 → 시장반응 → 투자판단의 순서로 기록합니다.',`${data.daily.length} REPORTS`)+dailyArchive(data.daily.slice().reverse())}
 
 function macroTraderRows(items){
@@ -169,7 +230,7 @@ html+=section('15','다음 주 이벤트 및 체크포인트',weeklyEvents(w));
 html+=section('16','최종 운용 판단',weeklyFields(w.conclusion,{environment:'현재 시장 환경',bullCase:'Bull Case',bearCase:'Bear Case',mainRisk:'가장 중요한 리스크',keyVariable:'가장 중요한 확인 변수',stance:'Portfolio stance',principle:'다음 주 운용 원칙'}));
 html+=`<footer class="paper-head"><h2>데이터 기준과 출처</h2><p>${esc(w.verificationNote)}</p>${(w.sourceDates||[]).map(d=>`<button class="text-link" data-log="${d}">${d} Daily →</button>`).join(' · ')}<ul>${(w.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.title||s.name)}</a></li>`).join('')}</ul></footer>${weeklyNav(w)}</article>`;return html}
 
-function weeklySummary(){const w=data.weekly.slice().sort((a,b)=>b.week.localeCompare(a.week))[0];return w?`<section class="report-summary"><div class="report-kicker">주간 판단 · ${esc(w.week)} · ${esc(w.updatedAt)}</div><h2>${esc(w.headline)}</h2><p>${esc((w.coreNarrativeLong||w.coreNarrative)[0])}</p><button class="text-link" data-week="${esc(w.week)}">주간보고서 읽기 →</button></section>`:''}
+function marketTabs(active){return `<nav class="market-tabs" aria-label="시장 화면"><a href="#korea"${active==='korea'?' aria-current="page"':''}>Korea Market</a><a href="#heatmap"${active==='heatmap'?' aria-current="page"':''}>Heatmap</a></nav>`}
 function liveMarketTable(title,ids){
  const live=ledger.marketLive;if(!live)return '';
  const rows=ids.map(id=>live.cards[id]).filter(Boolean);if(!rows.length)return '';
@@ -193,7 +254,58 @@ function macroCasebook(filters={}){
  return window.MacroEvents.render(filters,macroCasebookNav('#macro-events'));
 }
 function macroIndicators(){return head('매크로 지표','Macro Casebook','금리·환율·유동성 등 시장 지표와 당시 리서치 판단을 확인합니다.')+macroCasebookNav('#macro-events/indicators')+liveMarketStamp()+`<div class="grid">${liveMarketTable('금리·환율·변동성 · 자동 갱신',['us_treasury_2y','us_treasury_10y','fx','jpykrw_reference','eurkrw_reference','cnykrw_reference','vix','vkospi','wti'])}${liveMarketTable('유동성 · 자동 갱신',['walcl','wtregen','rrpontsyd','m2sl','credit','deposit'])}${liveMarketTable('경제지표 · 자동 갱신',['cpiaucsl','unrate','kr_inflation_annual','kr_gdp_growth_annual'])}</div><div class="section-label"><h2>리서치 판단과 당시 수치 · ${esc(ledger.macro?.asOf||'')}</h2></div><p class="snapshot-note">아래 수치와 해석은 작성 당시 기록입니다. 자동 수집 범위 밖의 수출·GDP·정책 이벤트 등은 새 리서치가 필요합니다.</p><div class="grid">${data.macro.map(g=>`<section class="card table-card"><h3 class="table-title">${g.group}</h3><table><thead><tr><th>지표</th><th>작성 당시</th><th>당시 비교</th><th>해석</th></tr></thead><tbody>${g.rows.map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`).join('')}</div>`}
-function korea(){const k=data.korea;const live=ledger.marketLive?.cards||{};return head('KOREA FLOW MAP','Korea Market','국내시장의 자금 이동과 수급 전달경로를 중심으로 봅니다.',k.asOf)+liveMarketStamp()+window.MarketHeatmap.koreaSummary()+`<div class="grid korea-grid">${k.indices.map(x=>{const m=live[x.label.toLowerCase()];return `<div class="card index-card"><div class="eyebrow">${esc(x.label)}</div><strong>${esc(m?.current||x.value)}</strong><span>${m?esc((m.change||'')+' '+(m.changePct||'')+' · '+m.observationDate):esc(x.sub)}</span>${m?`<span class="metric-collection ${esc(m.collectionState)}">${esc(m.collectionNote)}</span>`:''}</div>`}).join('')}</div><div class="grid">${liveMarketTable('국내 지수·변동성·유동성 · 자동 갱신',['kospi200','vkospi','disparity','credit','deposit','fx'])}${liveMarketTable('투자자별 순매수 · 자동 갱신',['foreign','kospi_institution_net','kospi_individual_net','kosdaq_foreign_net','kosdaq_institution_net','kosdaq_individual_net'])}</div><section class="narrative-block"><h2>국내시장 해석 · ${esc(k.asOf)}</h2><p class="snapshot-note">이하 해석·수급·섹터 수치는 작성 당시 기록입니다.</p><p>${k.narrative}</p></section><div class="grid dashboard-main"><section class="card"><h3>당시 수급 해석 · ${esc(k.asOf)}</h3>${k.flows.map(x=>`<div class="flow-row"><b>${x.actor}</b><span>${x.focus}</span><span>${x.reading}</span></div>`).join('')}</section><section class="card"><h3>당시 섹터 판단 · ${esc(k.asOf)}</h3>${k.sectors.map(x=>`<div class="sector-row"><b>${x.name}</b><span>${x.state}</span><span>${x.detail}</span></div>`).join('')}</section></div>`}
+function koreaQuote(m,text){
+ const moved=[m.change,m.changePct].filter(Boolean).join(' ');
+ const state=['failed','stale'].includes(m.collectionState)?'갱신 지연':'';
+ const meta=[m.label,m.observationDate,m.unit,m.source,moved&&`이전 대비 ${moved}`,m.previousAsOf&&`이전 관측 ${m.previousAsOf}`,state].filter(Boolean).join(' · ');
+ const content=esc(text)+(state?'<span class="kr-lag" aria-hidden="true"> •</span>':'');
+ if(!m.sourceUrl)return `<span title="${esc(meta)}">${content}</span>`;
+ return `<a href="${esc(m.sourceUrl)}" title="${esc(meta)}" aria-label="${esc(text+' · '+meta)}" target="_blank" rel="noreferrer">${content}</a>`;
+}
+function koreaDirection(value){
+ const number=metricNumber(value);
+ return number<0?'down':number>0?'up':'';
+}
+function koreaMarketMetrics(live){
+ const specs=[['kospi200','KOSPI 200','p'],['vkospi','VKOSPI','p'],['disparity','20일 이격도',''],['credit','신용융자잔고','조원'],['deposit','투자자예탁금','조원'],['fx','USD/KRW','원']];
+ const rows=specs.filter(([id])=>live[id]).map(([id,label,unit])=>{
+  const m=live[id],paired=id==='disparity'?m.current?.replace(/KOSPI\s+|KOSDAQ\s+/g,''):'';
+  const moved=id==='disparity'?m.change?.replace(/KOSPI\s+|KOSDAQ\s+/g,''):m.changePct||m.change;
+  const detail=[m.label,m.current,m.unit].filter(Boolean).join(' · ');
+  return `<tr><th scope="row">${label}</th><td title="${esc(detail)}"><strong>${esc(paired||m.current||'—')}</strong>${unit&&m.current?` <small>${unit}</small>`:''}</td><td title="${esc(m.change||'')}" class="kr-change ${koreaDirection(moved)}">${esc(moved||'—')}</td><td>${koreaQuote(m,m.observationDate?.slice(5)||'—')}</td></tr>`;
+ });
+ return rows.length?`<section class="kr-panel"><header><h2>지수·변동성·유동성</h2></header><table class="kr-table kr-metric-table"><thead><tr><th scope="col">지표</th><th scope="col">최근값</th><th scope="col">변화</th><th scope="col">관측일</th></tr></thead><tbody>${rows.join('')}</tbody></table></section>`:'';
+}
+function koreaNetFlows(live){
+ const actors=[['외국인','foreign','kosdaq_foreign_net'],['기관','kospi_institution_net','kosdaq_institution_net'],['개인','kospi_individual_net','kosdaq_individual_net']];
+ const entries=actors.flatMap(([,kospi,kosdaq])=>[live[kospi],live[kosdaq]]).filter(Boolean);
+ if(!entries.length)return '';
+ const asOf=entries[0].observationDate;
+ const commonDate=asOf&&entries.every(m=>m.observationDate===asOf);
+ const cell=id=>{
+  const m=live[id];
+  return m?.current?`<td class="kr-change ${koreaDirection(m.current)}">${koreaQuote(m,m.current)}${!commonDate&&m.observationDate?` <small>${esc(m.observationDate.slice(5))}</small>`:''}</td>`:'<td>—</td>';
+ };
+ return `<section class="kr-net"><header><h2>투자자별 순매수</h2><span>억원${commonDate?' · '+esc(asOf):''}</span></header><table class="kr-table kr-net-table"><thead><tr><th scope="col">주체</th><th scope="col">KOSPI</th><th scope="col">KOSDAQ</th></tr></thead><tbody>${actors.map(([label,kospi,kosdaq])=>`<tr><th scope="row">${label}</th>${cell(kospi)}${cell(kosdaq)}</tr>`).join('')}</tbody></table></section>`;
+}
+function korea(){
+ const k=data.korea,live=ledger.marketLive?.cards||{};
+ if(!k)return '<h1>Korea Market</h1>';
+ const indices=k.indices.map(x=>{
+  const m=live[x.label.toLowerCase()];
+  return `<div class="kr-index"><h2>${esc(x.label)}</h2><div><strong>${esc(m?.current||x.value)}</strong>${m?.changePct?`<span class="kr-change ${koreaDirection(m.changePct)}">${esc(m.changePct)}</span>`:''}</div>${m?.observationDate?`<span class="kr-index-date">${koreaQuote(m,m.observationDate)}</span>`:!m?`<span class="kr-index-date">${esc(x.sub)}</span>`:''}</div>`;
+ }).join('');
+ const date=`<time datetime="${esc(k.asOf)}">${esc(k.asOf)}</time>`;
+ const brief=(title,rows,asOf='')=>rows.length?`<section class="kr-brief"><header><h3>${title}</h3>${asOf}</header><dl>${rows.map(([label,focus,detail])=>`<div><dt>${esc(label)}</dt><dd>${focus?`<strong>${esc(focus)}</strong>${detail?' · ':''}`:''}${esc(detail)}</dd></div>`).join('')}</dl></section>`:'';
+ const flows=brief('당시 수급 해석',k.flows.map(x=>[x.actor,x.focus,x.reading]),date);
+ const sectors=brief('섹터 판단',k.sectors.map(x=>[x.name,x.state,x.detail]));
+ const net=koreaNetFlows(live);
+ const narrative=k.narrative?.split(/(?:<br\s*\/?>\s*){2,}/i).map(p=>`<p>${p}</p>`).join('');
+ return `<div class="korea-page"><h1>Korea Market</h1><div class="kr-index-grid">${indices}</div>
+ <div class="kr-data-grid">${koreaMarketMetrics(live)}${net||flows?`<div class="kr-panel kr-flow-panel">${net}${flows}</div>`:''}</div>
+ <div class="kr-panel kr-close"><header><h2>국내시장 마감 해석</h2>${date}</header><div class="kr-close-grid">${narrative?`<div class="kr-close-copy">${narrative}</div>`:''}${sectors}</div></div>
+ ${window.MarketHeatmap.koreaSummary()}</div>`;
+}
 
 function ideaStatus(x){if(x.status==='종료'){const styles={'확인':['green','●'],'조건부 확인':['yellow','◐'],'오류 / 기각':['red','×']};const [tone,icon]=styles[x.outcome]||['yellow','●'];return `<span class="status-chip ${tone}">${icon} 종료 · ${esc(x.outcome||'결과 미등록')}</span>`}return `<span class="status-chip yellow">● 검증 중</span>`}
 function ideaAdoption(x){return `<span class="adoption-chip">본문 반영 여부 · ${esc(x.adoption||'관찰 유지')}</span>`}
@@ -223,14 +335,11 @@ function researchLog(x){return `<div class="research-log timeline">${(x.research
 function finalView(x){const f=x.finalView;if(!f)return '<div class="final-view-missing">종료 결과의 학습 기록이 아직 등록되지 않았습니다.</div>';return `<div class="final-view"><h3>${esc(f.conclusion||'')}</h3>${ideaStatus(x)}${paragraphs(f.summary||[])}<dl>${[['최초 가설',f.originalHypothesis],['종료 결과',f.outcome],['최종 AI Confidence',Number.isFinite(Number(f.finalConfidenceScore))?`${f.finalConfidenceScore} / 100`:'미등록'],['결정적 근거',f.decidingEvidence],['핵심 반례',f.keyCounter],['맞았던 점',f.correct],['틀리거나 단순화한 점',f.incorrect],['적용 범위',f.applicationRange],['남은 한계',f.remainingLimitations],['새로 습득한 지식',f.learning],['후속 질문',f.nextQuestion],['종료일',f.closedAt]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v||'없음')}</dd></div>`).join('')}</dl></div>`}
 function ideaDetail(id){const x=data.ideas.find(v=>v.id===id);if(!x)return '<div class="empty">아이디어를 찾을 수 없습니다.</div>';const final=x.status==='종료'?`<section class="research-note-section final-section">${sectionLabel('10','Final View')}<h2>이 연구가 남긴 결론</h2>${finalView(x)}</section>`:'';return `<button class="text-link back-link" data-jump="ideas">← Idea Lab</button><article class="research-note"><header class="research-note-header"><div class="paper-series">IDEA LAB · RESEARCH NOTE</div><h1>${esc(x.title)}</h1><div class="idea-taxonomy">${ideaTags(x)}</div><div class="idea-meta">${ideaStatus(x)}${ideaDirection(x)}<span>최초 등록 ${esc(x.date)}</span><span>최근 판단 변경 ${esc(ideaDisplayDate(x))}</span>${x.lastReviewed?`<span>최근 검토 ${esc(x.lastReviewed)}</span>`:''}</div>${confidencePanel(x)}</header>${problemStatement(x)}${hypothesisBox(x)}${thesisRevision(x)}${mechanismMap(x)}${currentEvidence(x)}${narrativeBody(x)}${counterCase(x)}<section class="research-note-section implication-section">${sectionLabel('07','시장·투자 의미')}<h2>이 판단을 어디에 사용할 수 있는가</h2><div class="research-prose">${paragraphs(x.implication)}</div></section><section class="research-note-section decision-section">${sectionLabel('08','종료 조건')}<h2>어떤 결과에서 판단을 끝내는가</h2>${decisionThreshold(x)}<div class="next-validation"><h3>다음 검증 순서</h3>${bullets(x.nextValidation)}</div></section><section class="research-note-section history-section">${sectionLabel('09','업데이트 기록')}<div class="history-heading"><h2>판단은 어떻게 변해왔는가</h2><small>${(x.researchLog||[]).length}개의 Material Change</small></div>${researchLog(x)}</section>${final}</article>`}
 function portfolio(){return head('DECISION JOURNAL','Portfolio / Decision Log','포지션 변경 당시의 데이터와 논리를 기록해 결과론적 해석을 막습니다.')+`<div class="empty"><strong>아직 기록된 투자 결정이 없습니다</strong>포지션 확대·축소 또는 현금 비중 변경이 발생하면 당시 근거와 위험요인을 기록합니다.</div>`}
-let calendarMonth=(data.calendar?.today||new Date().toISOString().slice(0,10)).slice(0,7);
 const categoryClass=x=>({'물가':'inflation','고용':'labor','경기':'growth','생산성':'productivity','중앙은행':'central-bank','국채·유동성':'liquidity','한국':'korea-event','중국':'china','시장구조':'market-structure','기업실적':'earnings','산업이벤트':'industry'}[x]||'other');
 const stars=n=>'★'.repeat(n);
-function monthGrid(ym){const [y,m]=ym.split('-').map(Number),first=new Date(y,m-1,1),last=new Date(y,m,0).getDate(),mondayIndex=(first.getDay()+6)%7,cells=[];for(let i=0;i<mondayIndex;i++)cells.push(null);for(let d=1;d<=last;d++)cells.push(`${ym}-${String(d).padStart(2,'0')}`);while(cells.length%7)cells.push(null);return cells}
 function calendarEventButton(e){return `<button class="calendar-event ${categoryClass(e.category)}" data-event="${esc(e.id)}"><span>${esc(e.category)}</span><b>${esc(e.title)}</b><i>${stars(e.importance)}</i></button>`}
-function calendarCollectionStatus(){const s=ledger.calendarLive;if(!s)return '';return `<div class="dashboard-data-status"><span>일정 확인 ${esc(new Date(s.checkedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false}))} KST</span><span>${esc(s.coverage)}</span>${s.warnings.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`;}
-function macroCalendar(){const events=data.calendar.events,[y,m]=calendarMonth.split('-').map(Number),today=new Date(`${data.calendar.today}T00:00:00Z`),monday=new Date(today);monday.setUTCDate(today.getUTCDate()-((today.getUTCDay()+6)%7));const sunday=new Date(monday);sunday.setUTCDate(monday.getUTCDate()+6);const weekStart=monday.toISOString().slice(0,10),weekEnd=sunday.toISOString().slice(0,10),weekly=events.filter(e=>e.date>=weekStart&&e.date<=weekEnd).sort((a,b)=>b.importance-a.importance||a.date.localeCompare(b.date)).slice(0,7),cells=monthGrid(calendarMonth);return head('MONTHLY MARKET EVENT SYSTEM','Macro Calendar','일정, 해석 포인트, 전달경로와 발표 후 시장반응을 함께 축적합니다.',`${y}년 ${m}월`)+calendarCollectionStatus()+`<section class="calendar-week"><div><span>이번 주 핵심 이벤트</span><small>한국시장 귀속일은 상세보기에서 별도로 확인합니다.</small></div><div>${weekly.map(e=>`<button data-event="${e.id}"><time>${e.date.slice(5).replace('-','/')}</time><b>${esc(e.title)}</b><i>${stars(e.importance)}</i></button>`).join('')}</div></section><section class="calendar-shell"><div class="calendar-toolbar"><button data-cal-shift="-1">← 이전 달</button><div><strong>${y}년 ${m}월</strong><button data-cal-today>오늘</button></div><button data-cal-shift="1">다음 달 →</button></div><div class="calendar-weekdays">${['월','화','수','목','금','토','일'].map(x=>`<b>${x}</b>`).join('')}</div><div class="calendar-grid">${cells.map(date=>{if(!date)return '<div class="calendar-day outside"></div>';const dayEvents=events.filter(e=>e.date===date);return `<div class="calendar-day ${date===data.calendar.today?'today':''}"><time>${Number(date.slice(-2))}</time><div>${dayEvents.map(calendarEventButton).join('')}</div></div>`}).join('')}</div></section><dialog class="event-dialog" id="eventDialog"><button class="dialog-close" data-dialog-close aria-label="닫기">×</button><div id="eventDetail"></div></dialog>`}
-function eventDetail(id){const e=data.calendar.events.find(v=>v.id===id);if(!e)return '';return `<div class="event-detail-head"><span class="event-category ${categoryClass(e.category)}">${esc(e.category)}</span><span class="event-status">${esc(e.status)}</span><h2>${esc(e.title)}</h2><div>${esc(e.date)} · ${esc(e.kst)} · ${esc(e.dateBasis||"KST")} · ${esc(e.country)} · <b>${stars(e.importance)}</b></div></div><div class="event-numbers"><div><span>이전</span><b>${esc(e.previous)}</b></div><div><span>컨센서스</span><b>${esc(e.consensus)}</b></div><div><span>실제</span><b>${esc(e.actual)}</b></div><div><span>예상 대비</span><b>${esc(e.surprise)}</b></div></div>${e.scheduleNote?`<p class="snapshot-note">${esc(e.scheduleNote)}</p>`:""}<section><h3>왜 지금 중요한가</h3><p>${esc(e.why)}</p></section><section><h3>시장 전달경로</h3><p class="event-path">${esc(e.path)}</p></section><section><h3>세부 체크포인트</h3>${bullets(e.checkpoints)}</section><section><h3>발표 후 시장반응</h3><p>${esc(e.reaction)}</p></section><div class="event-links"><a href="${e.sourceUrl}" target="_blank" rel="noreferrer">${esc(e.source)} ↗</a><span>한국 Daily 귀속: ${esc(e.linkedDaily)}</span></div>`}
+function calendarDialog(){return `<dialog class="event-dialog" id="eventDialog" aria-label="일정 상세"><button class="dialog-close" data-dialog-close aria-label="닫기">×</button><div id="eventDetail"></div></dialog>`}
+function eventDetail(id){const e=data.scheduledEvents.find(v=>v.id===id);if(!e)return '';return `<div class="event-detail-head"><span class="event-category ${categoryClass(e.category)}">${esc(e.category)}</span><span class="event-status">${esc(e.status)}</span><h2>${esc(e.title)}</h2><div>${esc(e.date)} · ${esc(e.kst)} · ${esc(e.dateBasis||"KST")} · ${esc(e.country)} · <b>${stars(e.importance)}</b></div></div><div class="event-numbers"><div><span>이전</span><b>${esc(e.previous)}</b></div><div><span>컨센서스</span><b>${esc(e.consensus)}</b></div><div><span>실제</span><b>${esc(e.actual)}</b></div><div><span>예상 대비</span><b>${esc(e.surprise)}</b></div></div>${e.scheduleNote?`<p class="snapshot-note">${esc(e.scheduleNote)}</p>`:""}<section><h3>왜 지금 중요한가</h3><p>${esc(e.why)}</p></section><section><h3>시장 전달경로</h3><p class="event-path">${esc(e.path)}</p></section><section><h3>세부 체크포인트</h3>${bullets(e.checkpoints)}</section><section><h3>발표 후 시장반응</h3><p>${esc(e.reaction)}</p></section><div class="event-links"><a href="${e.sourceUrl}" target="_blank" rel="noreferrer">${esc(e.source)} ↗</a><span>한국 Daily 귀속: ${esc(e.linkedDaily)}</span></div>`}
 let cardNewsPage=0;
 let cardNewsDate=null;
 let cardNewsKind='daily';
@@ -256,8 +365,17 @@ function cardNews(){
   `<div class="cn-stage"><div class="cn-export"><span class="cn-export-status" role="status" aria-live="polite"></span><button type="button" data-cn-download data-cn-count="${news.cards.length}" ${cardNewsExporting?'disabled':''} aria-label="선택한 ${unit} 카드 전체 ZIP 다운로드">${cardNewsExporting?'이미지 생성 중…':`전체 이미지 다운로드 (${news.cards.length}장) ↓`}</button></div><article class="cn-card cn-kind-${esc(card.kind)}" aria-label="${number} / ${total}"><div class="cn-top"><span class="cn-mark">${esc(card.eyebrow)}</span><span>${number} / ${total}</span></div><h2>${esc(card.title)}</h2>${card.summary?`<section class="cn-summary"><span>핵심</span><p>${esc(card.summary)}</p></section>`:''}${rows?`<div class="cn-evidence"><div class="cn-evidence-head"><span>항목</span><span>내용</span></div>${rows}</div>`:''}<div class="cn-foot"><span>${esc(card.source)} · ${esc(card.sourceDate)}</span><button ${source}>원문 보기 ↗</button></div></article>`+
   `<div class="cn-controls"><button data-cn-page="${cardNewsPage-1}" ${cardNewsPage===0?'disabled':''}>← 이전 장</button><span>${number} / ${total}</span><button data-cn-page="${cardNewsPage+1}" ${cardNewsPage===news.cards.length-1?'disabled':''}>다음 장 →</button></div></div></div>`;
 }
-const renders={quant:()=>window.MarketQuant.render(),heatmap:()=>window.MarketHeatmap.render(),dashboard:()=>dashboard().replace('<div class="dashboard-report">',weeklySummary()+'<div class="dashboard-report">'),daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea,ideas,portfolio,calendar:macroCalendar,cardnews:cardNews};
-function show(view,push=true,render=renders[view]){nav.forEach(n=>n.classList.toggle('active',n.dataset.view===(view==='macro-reports'?'macro-events':view)));content.innerHTML=render();content.dataset.view=view;bind();window.scrollTo(0,0);if(push)location.hash=view}
+const renders={quant:()=>window.MarketQuant.render(),heatmap:()=>marketTabs('heatmap')+'<div class="market-heatmap">'+window.MarketHeatmap.render()+'</div>',dashboard,daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea:()=>marketTabs('korea')+korea(),ideas,portfolio,cardnews:cardNews};
+function selectNav(view){
+ const selected={heatmap:'korea','macro-reports':'macro-events'}[view]||view;
+ nav.forEach(item=>{
+  const active=item.dataset.view===selected;
+  item.classList.toggle('active',active);
+  if(active)item.setAttribute('aria-current','page');
+  else item.removeAttribute('aria-current');
+ });
+}
+function show(view,push=true,render=renders[view]){selectNav(view);content.innerHTML=render();content.dataset.view=view;bind();window.scrollTo(0,0);if(push)location.hash=view}
 
 function setCardNewsPage(page){
  if(!Number.isInteger(page)||page<0||page>=selectedCardNews().cards.length)return;
@@ -314,7 +432,22 @@ function bindReader(){
  });
  bindCardNews();
 }
-function bind(){bindReader();bindMacroTraderFilters();window.MarketQuant?.bind(content);if(content.querySelectorAll("[data-hm-market]").length)window.MarketHeatmap.bind(content);content.querySelectorAll("[data-week]").forEach(b=>b.onclick=()=>showWeek(b.dataset.week));content.querySelectorAll("[data-hypothesis]").forEach(b=>b.onclick=e=>{e.preventDefault();document.getElementById(b.dataset.hypothesis)?.scrollIntoView({behavior:"smooth"})});content.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>show(b.dataset.jump));content.querySelectorAll('[data-log]').forEach(b=>b.onclick=()=>{content.innerHTML=dailyDetail(b.dataset.log);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-idea]').forEach(b=>b.onclick=()=>{content.innerHTML=ideaDetail(b.dataset.idea);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{content.innerHTML=ideas(b.dataset.filter);bind()});content.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>{const dialog=document.getElementById('eventDialog'),detail=document.getElementById('eventDetail');detail.innerHTML=eventDetail(b.dataset.event);dialog.showModal()});content.querySelectorAll('[data-dialog-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());content.querySelectorAll('[data-cal-shift]').forEach(b=>b.onclick=()=>{const [y,m]=calendarMonth.split('-').map(Number),d=new Date(y,m-1+Number(b.dataset.calShift),1);calendarMonth=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;content.innerHTML=macroCalendar();bind()});content.querySelectorAll('[data-cal-today]').forEach(b=>b.onclick=()=>{calendarMonth=data.calendar.today.slice(0,7);content.innerHTML=macroCalendar();bind()})}
+function bindBriefingInfo(){
+ for(const trigger of content.querySelectorAll('[data-brief-info]')){
+  const group=trigger.parentElement;
+  const tip=document.getElementById(trigger.dataset.briefInfo);
+  let pinned=false;
+  const setOpen=open=>{tip.hidden=!open;trigger.setAttribute('aria-expanded',String(open))};
+  const close=()=>{pinned=false;setOpen(false)};
+  group.onpointerenter=e=>{if(e.pointerType==='mouse')setOpen(true)};
+  group.onpointerleave=()=>{if(!pinned&&!group.contains(document.activeElement))setOpen(false)};
+  trigger.onfocus=()=>{if(trigger.matches(':focus-visible'))setOpen(true)};
+  group.onfocusout=e=>{if(!group.contains(e.relatedTarget))close()};
+  trigger.onclick=()=>{if(pinned)close();else{pinned=true;setOpen(true)}};
+  group.onkeydown=e=>{if(e.key==='Escape'&&!tip.hidden){trigger.focus();close()}};
+ }
+}
+function bind(){bindReader();bindMacroTraderFilters();window.MarketQuant?.bind(content);bindBriefingInfo();const heatmap=content.querySelector(".market-heatmap");if(heatmap)window.MarketHeatmap.bind(heatmap);content.querySelectorAll("[data-week]").forEach(b=>b.onclick=()=>showWeek(b.dataset.week));content.querySelectorAll("[data-hypothesis]").forEach(b=>b.onclick=e=>{e.preventDefault();document.getElementById(b.dataset.hypothesis)?.scrollIntoView({behavior:"smooth"})});content.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>show(b.dataset.jump));content.querySelectorAll('[data-log]').forEach(b=>b.onclick=()=>{content.innerHTML=dailyDetail(b.dataset.log);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-idea]').forEach(b=>b.onclick=()=>{content.innerHTML=ideaDetail(b.dataset.idea);bind();window.scrollTo(0,0)});content.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{content.innerHTML=ideas(b.dataset.filter);bind()});content.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>{const dialog=document.getElementById('eventDialog'),detail=document.getElementById('eventDetail');detail.innerHTML=eventDetail(b.dataset.event);dialog.showModal()});content.querySelectorAll('[data-dialog-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close())}
 
 const viewPicker=document.getElementById('viewMode');
 let viewMode='auto';try{viewMode=localStorage.getItem('market-ledger-view')||'auto';}catch{}
@@ -329,9 +462,14 @@ document.getElementById('menuBackdrop').onclick=()=>document.getElementById('sid
 window.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('sidebar').classList.remove('open');});
 nav.forEach(n=>n.onclick=()=>{show(n.dataset.view);document.getElementById('sidebar').classList.remove('open')});document.getElementById('menuButton').onclick=()=>document.getElementById('sidebar').classList.toggle('open');document.getElementById('themeButton').onclick=()=>{document.body.classList.toggle('light');localStorage.setItem('market-ledger-theme',document.body.classList.contains('light')?'light':'dark')};if(localStorage.getItem('market-ledger-theme')==='light')document.body.classList.add('light');
 
-function showWeek(id,push=true){nav.forEach(n=>n.classList.toggle('active',n.dataset.view==='weekly'));content.innerHTML=weeklyDetail(id);content.dataset.view='weekly';content.dataset.week=id;bind();window.scrollTo(0,0);if(push)location.hash='weekly/'+id}
+function showWeek(id,push=true){show('weekly',false,()=>weeklyDetail(id));content.dataset.week=id;if(push)location.hash='weekly/'+id}
 function route(){
  const hash=location.hash.slice(1);
+ if(hash.startsWith('daily/')){
+  const date=hash.slice('daily/'.length);
+  show('daily',false,data.daily.some(x=>x.date===date)?()=>dailyDetail(date):daily);
+  return;
+ }
  if(hash.startsWith('quant?')){
   show('quant',false,()=>window.MarketQuant.render(hash.slice('quant?'.length)));
   return;
@@ -389,7 +527,7 @@ globalSearch.addEventListener('input',event=>{
  }
  const weeklyMatch=item=>JSON.stringify(item,(key,value)=>['ideaUpdates','ideaIds','validation','comparison','migrationNote'].includes(key)?undefined:value).toLowerCase().includes(q);
  const logs=data.daily.filter(match),weeks=data.weekly.filter(weeklyMatch),mrs=data.macroReports.filter(match),mes=data.macroEvents.filter(match);
- const posts=data.macroTrader.filter(entry=>matchMacroTrader(entry,q)),ds=data.decisions.filter(match),es=data.calendar.events.filter(match);
+ const posts=data.macroTrader.filter(entry=>matchMacroTrader(entry,q)),ds=data.decisions.filter(match),es=data.scheduledEvents.filter(match);
  const quantRows=window.MarketQuant?.search(q)||[];
  const count=logs.length+weeks.length+mrs.length+mes.length+posts.length+ds.length+es.length+quantRows.length;
  content.innerHTML=head('SEARCH','검색 결과',description,count+' RESULTS')
@@ -400,7 +538,7 @@ globalSearch.addEventListener('input',event=>{
   +(weeks.length?'<h2>Weekly</h2>'+weeklyArchive(weeks):'')
   +(mrs.length?'<h2>이전 매크로 리포트·자료</h2>'+window.MacroReports.rows(mrs):'')
   +(ds.length?'<h2>Portfolio</h2>'+ds.map(d=>'<div class="weekly-note">'+weeklyFields(d,{date:'날짜',title:'제목',reason:'근거',action:'결정',rationale:'판단'})+'<button data-jump="portfolio">Decision Log →</button></div>').join(''):'')
-  +(es.length?'<h2>Calendar</h2>'+es.map(calendarEventButton).join('')+'<dialog class="event-dialog" id="eventDialog"><button data-dialog-close>닫기</button><div id="eventDetail"></div></dialog>':'')
+  +(es.length?'<h2>일정</h2>'+es.map(calendarEventButton).join('')+calendarDialog():'')
   +(!count?empty:'');
  bind();
 });
