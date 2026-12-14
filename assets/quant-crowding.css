@@ -46,6 +46,7 @@
 .qc-industry-flows p { margin: 0; }
 .qc-industry-flows strong { color: var(--text); }
 .qc-flow-table { min-width: 535px; }
+.qc-flow-toolbar { padding: 0 0 8px; }
 body.light .qc-card { border-left-color: #4277b9; }
 body.light .qc-card.qc-market-1 { border-left-color: #31817b; }
 body.light .qc-kospi { background: #4277b9; }

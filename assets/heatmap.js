@@ -123,7 +123,7 @@ function koreaSummary(index){
  const source=window.MARKET_LEDGER?.heatmap?.indices?.[index],label=marketLabels[index];
  const rows=source?.rows||[];
  const s=summarize(rows),n=s.valid.length;
- const ranks=(title,items,value)=>items.length?`<div><h4>${title}</h4><ul>${items.map(r=>`<li><span>${esc(r.name)}</span><strong class="kr-change ${value(r)>=0?'up':'down'}">${pct(value(r))}</strong></li>`).join('')}</ul></div>`:'';
+ const ranks=(title,items,value)=>items.length?`<div><h5>${title}</h5><ul>${items.map(r=>`<li><span>${esc(r.name)}</span><strong class="kr-change ${value(r)>=0?'up':'down'}">${pct(value(r))}</strong></li>`).join('')}</ul></div>`:'';
  const ranking=[
   ranks('강세 테마',s.themes.filter(r=>r.value>0).slice(0,5),r=>r.value),
   ranks('약세 테마',s.themes.filter(r=>r.value<0).slice().reverse().slice(0,5),r=>r.value),
@@ -134,7 +134,7 @@ function koreaSummary(index){
  const sourceHint=['네이버 지수 구성목록',source?.countNote,source?.status==='failed'?'직전 수집값':''].filter(Boolean).join(' · ');
  return `<section class="kr-panel kr-breadth"><header><h3>${esc(label)}</h3><span title="${esc(sourceHint)}">${n?esc((s.missing?`${n}/${rows.length}`:n)+'종목'):'시세 미수집'}</span></header>
  ${n?`<div class="kr-breadth-stats"><div class="kr-breadth-bar" aria-hidden="true">${[['up',s.up],['down',s.down],['flat',s.flat]].map(([tone,count])=>`<i class="${tone}" style="width:${count/n*100}%"></i>`).join('')}</div><p>${summary}</p><span title="구성종목 전일 대비 등락률의 동일가중 평균">종목 평균 <strong>${pct(s.average)}</strong></span></div>`:''}
- ${ranking?`<details class="kr-ranks"><summary>테마·종목 순위</summary><div>${ranking}</div></details>`:''}</section>`;
+ ${ranking?`<div class="kr-ranks"><h4>테마·종목 순위</h4><div>${ranking}</div></div>`:''}</section>`;
 }
 window.MarketHeatmap={render,bind,layout,color,themeOf,summarize,koreaSummary,mosaic,displayWeights,mapColor,mapGroups};
 })();

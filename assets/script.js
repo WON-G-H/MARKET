@@ -230,7 +230,6 @@ html+=section('15','다음 주 이벤트 및 체크포인트',weeklyEvents(w));
 html+=section('16','최종 운용 판단',weeklyFields(w.conclusion,{environment:'현재 시장 환경',bullCase:'Bull Case',bearCase:'Bear Case',mainRisk:'가장 중요한 리스크',keyVariable:'가장 중요한 확인 변수',stance:'Portfolio stance',principle:'다음 주 운용 원칙'}));
 html+=`<footer class="paper-head"><h2>데이터 기준과 출처</h2><p>${esc(w.verificationNote)}</p>${(w.sourceDates||[]).map(d=>`<button class="text-link" data-log="${d}">${d} Daily →</button>`).join(' · ')}<ul>${(w.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.title||s.name)}</a></li>`).join('')}</ul></footer>${weeklyNav(w)}</article>`;return html}
 
-function marketTabs(active){return `<nav class="market-tabs" aria-label="시장 화면"><a href="#korea"${active==='korea'?' aria-current="page"':''}>Korea Market</a><a href="#heatmap"${active==='heatmap'?' aria-current="page"':''}>Heatmap</a></nav>`}
 function liveMarketTable(title,ids){
  const live=ledger.marketLive;if(!live)return '';
  const rows=ids.map(id=>live.cards[id]).filter(Boolean);if(!rows.length)return '';
@@ -365,9 +364,9 @@ function cardNews(){
   `<div class="cn-stage"><div class="cn-export"><span class="cn-export-status" role="status" aria-live="polite"></span><button type="button" data-cn-download data-cn-count="${news.cards.length}" ${cardNewsExporting?'disabled':''} aria-label="선택한 ${unit} 카드 전체 ZIP 다운로드">${cardNewsExporting?'이미지 생성 중…':`전체 이미지 다운로드 (${news.cards.length}장) ↓`}</button></div><article class="cn-card cn-kind-${esc(card.kind)}" aria-label="${number} / ${total}"><div class="cn-top"><span class="cn-mark">${esc(card.eyebrow)}</span><span>${number} / ${total}</span></div><h2>${esc(card.title)}</h2>${card.summary?`<section class="cn-summary"><span>핵심</span><p>${esc(card.summary)}</p></section>`:''}${rows?`<div class="cn-evidence"><div class="cn-evidence-head"><span>항목</span><span>내용</span></div>${rows}</div>`:''}<div class="cn-foot"><span>${esc(card.source)} · ${esc(card.sourceDate)}</span><button ${source}>원문 보기 ↗</button></div></article>`+
   `<div class="cn-controls"><button data-cn-page="${cardNewsPage-1}" ${cardNewsPage===0?'disabled':''}>← 이전 장</button><span>${number} / ${total}</span><button data-cn-page="${cardNewsPage+1}" ${cardNewsPage===news.cards.length-1?'disabled':''}>다음 장 →</button></div></div></div>`;
 }
-const renders={quant:()=>window.MarketQuant.render(),heatmap:()=>marketTabs('heatmap')+'<div class="market-heatmap">'+window.MarketHeatmap.render()+'</div>',dashboard,daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea:()=>marketTabs('korea')+korea(),ideas,portfolio,cardnews:cardNews};
+const renders={quant:()=>window.MarketQuant.render(),heatmap:()=>'<div class="market-heatmap">'+window.MarketHeatmap.render()+'</div>',dashboard,daily,weekly,'macro-events':macroCasebook,'macro-trader':()=>macroTraderArchive(),korea,ideas,portfolio,cardnews:cardNews};
 function selectNav(view){
- const selected={heatmap:'korea','macro-reports':'macro-events'}[view]||view;
+ const selected=view==='macro-reports'?'macro-events':view;
  nav.forEach(item=>{
   const active=item.dataset.view===selected;
   item.classList.toggle('active',active);

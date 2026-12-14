@@ -294,7 +294,6 @@ body.light{--brief-meta:#4f6059;--brief-link:#234e9a;--brief-calm:#1a6249;--brie
 .nav-item{position:relative;color:var(--brief-meta);font-size:13px;font-weight:600;line-height:1.4;min-height:38px;padding:8px 9px 8px 24px}
 .nav-item::before{content:"";position:absolute;top:17px;left:11px;width:4px;height:4px;border-radius:50%;background:var(--brief-meta)}
 .nav-item.active::before{background:var(--accent)}
-.nav-market-name{white-space:nowrap}
 .nav-tools{margin-top:auto;padding-top:13px;border-top:1px solid var(--line)}
 .sidebar-foot{margin-top:12px;padding-top:12px;color:var(--brief-meta)}
 
@@ -353,11 +352,7 @@ body.light{--brief-meta:#4f6059;--brief-link:#234e9a;--brief-calm:#1a6249;--brie
 .brief-arrow{grid-column:2;grid-row:1/3;align-self:center}
 .brief-empty{margin:0;padding:13px 15px;color:var(--brief-meta);font-size:12px;line-height:1.5}
 
-.market-tabs{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 17px;border-bottom:1px solid var(--line)}
-.market-tabs a{display:flex;align-items:center;min-height:42px;padding:4px 10px;border-bottom:2px solid transparent;color:var(--brief-meta);font-size:13px;font-weight:700;text-decoration:none}
-.market-tabs a[aria-current="page"]{border-color:var(--accent);color:var(--text)}
-.market-tabs a:hover{color:var(--text)}
-.market-briefing :is(a,button):focus-visible,.market-tabs a:focus-visible,.nav-item:focus-visible{outline:2px solid var(--brief-link);outline-offset:2px}
+.market-briefing :is(a,button):focus-visible,.nav-item:focus-visible{outline:2px solid var(--brief-link);outline-offset:2px}
 @container ledger (761px <= width < 950px){.brief-metric-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @container ledger (max-width:760px){
  .nav-item{min-height:44px}
@@ -386,7 +381,7 @@ body.light{--brief-meta:#4f6059;--brief-link:#234e9a;--brief-calm:#1a6249;--brie
 .kr-index .kr-change{font-size:12px}
 .kr-index-date,.korea-page header :is(time,span),.kr-table small{color:var(--brief-meta);font-size:11px;font-weight:400}
 .korea-page a{color:var(--brief-link);text-decoration:none}
-.korea-page a:hover,.kr-ranks summary:hover{text-decoration:underline;text-underline-offset:2px}
+.korea-page a:hover{text-decoration:underline;text-underline-offset:2px}
 .korea-page :is(a,summary):focus-visible{outline:2px solid var(--brief-link);outline-offset:2px}
 .korea-page .kr-change{font-variant-numeric:tabular-nums;font-weight:700}
 .korea-page .kr-change.up{color:var(--brief-up)}
@@ -424,9 +419,9 @@ body.light{--brief-meta:#4f6059;--brief-link:#234e9a;--brief-calm:#1a6249;--brie
 .kr-breadth-bar .down{background:#3978c2}
 .kr-breadth-bar .flat{background:#657084}
 .kr-ranks{border-top:1px solid var(--line)}
-.kr-ranks summary{padding:6px 11px;color:var(--brief-link);font-size:11px;cursor:pointer}
+.kr-ranks h4{padding:6px 11px;color:var(--text);font-size:12px}
 .kr-ranks>div{padding:0 11px 7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
-.kr-ranks h4{font-size:11px;color:var(--brief-meta)}
+.kr-ranks h5{margin:0;font-size:11px;color:var(--brief-meta)}
 .kr-ranks ul{padding:0;margin:3px 0 0;list-style:none}
 .kr-ranks li{display:flex;justify-content:space-between;gap:5px;padding:3px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.4}
 .kr-ranks li:last-child{border-bottom:0}

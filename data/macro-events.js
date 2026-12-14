@@ -9499,3 +9499,81 @@ window.MARKET_LEDGER.macroEvents.events.push({
   event.updatedAt=event.casebook.editedAt="2026-12-12";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-12";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-nscale-funding-pause-selloff");
+  event.sources.push(...[
+  {
+    "id": "dec14-neocloud-reaction",
+    "title": "SOX 반등과 네오클라우드 주가 하락",
+    "publisher": "미래에셋증권",
+    "publishedAt": "2026-12-14",
+    "observedAt": "미국 11일 정규장",
+    "url": "https://securities.miraeasset.com/bbs/download/2149020.pdf?attachmentId=2149020",
+    "verification": "사용자 제공 미국 마감 스냅샷"
+  },
+  {
+    "id": "dec14-gpu-financing",
+    "title": "AI 칩 담보 대출·리스 거래 집계",
+    "publisher": "FT 보도를 인용한 CoinDesk",
+    "publishedAt": "2026-12-14",
+    "observedAt": "FT 보도 미국 13일 · 한국 14일",
+    "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+    "verification": "SAVE 요약·공개 인용 보도와 대조"
+  }
+]);
+  const section = {
+  "title": "12월 14일 후속 · 반도체 반등 속 네오클라우드 추가 하락",
+  "paragraphs": [
+    "미국 11일 SOX +4.24%에도 CoreWeave -7.24%, Nebius 약 -6.6%였다. 한국 14일 코스피는 +1.32%, 코스닥은 +3.71%였지만 코스피 외국인은 7거래일째 순매도했다.",
+    "FT는 13일 미국 시간에 AI 칩 담보 대출·리스 거래를 약 2,320억달러로 집계했다. GPU 담보에 의존할 경우 가동 지연과 담보가격 하락은 차환 비용에 함께 영향을 준다. Monarch의 금융 종결이나 공사 재개를 뒷받침하는 새 회사 발표는 이번 자료에 없다."
+  ],
+  "sourceIds": [
+    "dec14-neocloud-reaction",
+    "dec14-gpu-financing"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-14",...section});
+  event.timeline.push({at:"2026-12-14",session:"한국 14일 자료 반영",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-14";
+})();
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-december-fed-dot-plot");
+  event.sources.push(...[
+  {
+    "id": "dec14-waller-january",
+    "title": "월러의 1월 인상 관련 발언",
+    "publisher": "Yahoo Finance",
+    "publishedAt": "2026-12-11",
+    "observedAt": "미국 11일 오후",
+    "url": "https://ca.finance.yahoo.com/news/feds-waller-fomc-locked-in-hawkish-signal-for-january-hike-matching-a-half-point-move-204128023.html",
+    "verification": "보도와 제공 시황 대조"
+  },
+  {
+    "id": "dec14-rmp-schedule",
+    "title": "뉴욕 연은 RMP 일정",
+    "publisher": "뉴욕 연은",
+    "publishedAt": "2026-12-11",
+    "observedAt": "12월 14일~1월 14일",
+    "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+    "verification": "공식 계획표"
+  }
+]);
+  const section = {
+  "title": "12월 14일 후속 · 1월 인상 발언과 연말 준비금 관리",
+  "paragraphs": [
+    "월러 이사는 미국 11일 1월의 추가 25bp 인상을 강하게 시사했다고 설명했다. 당일 2년물은 소폭 오르고 10년물은 내렸다.",
+    "뉴욕 연은은 12월 14일~1월 14일 재투자 매입 약 124억달러와 준비금 관리 매입 약 100억달러를 발표했다. 만기와 자금시장에 초점을 맞춘 매입은 연말 준비금 수요에 대응한다. 향후 금리 결정은 물가 지표에 달렸다."
+  ],
+  "sourceIds": [
+    "dec14-waller-january",
+    "dec14-rmp-schedule"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-14",...section});
+  event.timeline.push({at:"2026-12-14",session:"한국 14일 자료 반영",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-14";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-14";

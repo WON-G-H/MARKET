@@ -22,7 +22,8 @@
     const d=data(),params=new URLSearchParams(query),rows=d.snapshots.slice().sort((a,b)=>a.observedAt.localeCompare(b.observedAt));
     const s=rows.find(x=>x.observedAt===params.get('date'))||rows.at(-1);
     if(!s)return `<div class="qt-page">${tabs('crowding')}<h1>시장 쏠림·수급</h1><p>기록된 자료가 없습니다.</p></div>`;
-    const flow=d.flowReports.slice().sort((a,b)=>a.end.localeCompare(b.end)).filter(f=>f.publishedAt<=s.publishedAt).at(-1);
+    const flows=d.flowReports.slice().sort((a,b)=>b.end.localeCompare(a.end));
+    const flow=flows.find(f=>f.id===params.get('flow'))||flows[0];
     return `<div class="qt-page" data-crowding-root>${tabs('crowding')}
     <header class="qt-header"><h1>쏠림·수급</h1><span class="qt-unit">미래에셋 · ${s.publishedAt} ${s.publishedTime} 게시</span></header>
     <div class="qt-toolbar">
@@ -47,7 +48,8 @@
       <div class="qc-sector-chips">${s.sectorIncreaseMentions.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
     </section>
     ${flow?`<section class="qt-section">
-      <div class="qt-section-head"><h2>주간 수급</h2><span class="qt-unit">${flow.start} ~ ${flow.end} · 억원</span></div>
+      <div class="qt-section-head"><h2>주간 수급</h2><span class="qt-unit">억원</span></div>
+      <div class="qt-toolbar qc-flow-toolbar"><label>매매 기간<select id="qc-flow">${flows.map(f=>`<option value="${esc(f.id)}" ${f.id===flow.id?'selected':''}>${f.start} ~ ${f.end.slice(5)}</option>`).join('')}</select></label><span class="qt-unit">${flow.publishedAt} 게시</span></div>
       <div class="qt-heatmap-scroll" tabindex="0" role="region" aria-label="주간 수급 표. 가로 스크롤 가능"><table class="qc-table qc-flow-table">
         <thead><tr><th>상품</th><th>시장 · 기간</th><th>주체</th><th>순매수</th><th>변화·범위</th></tr></thead>
         <tbody>${flow.rows.map(r=>`<tr><td>${esc(r.group)}</td><th scope="row">${esc(r.scope)}</th><td>${esc(r.actor)}</td><td class="qc-number">${r.value>0?'+':''}${r.value.toLocaleString('ko-KR')}</td><td>${esc(r.comparison)}</td></tr>`).join('')}</tbody>
@@ -63,8 +65,20 @@
     </div></details></div>`;
   }
   function bind(root) {
-    const select=root.querySelector('#qc-date');
-    if(select)select.onchange=()=>{const query=new URLSearchParams({series:'crowding',date:select.value}).toString();history.replaceState(null,'','#quant?'+query);root.innerHTML=render(query);bind(root);root.querySelector('#qc-date').focus({preventScroll:true});};
+    for(const [id,key] of [['qc-date','date'],['qc-flow','flow']]){
+      const select=root.querySelector('#'+id);
+      if(!select)continue;
+      select.onchange=()=>{
+        const params=new URLSearchParams(location.hash.split('?')[1]);
+        params.set('series','crowding');
+        params.set(key,select.value);
+        const query=params.toString();
+        history.replaceState(null,'','#quant?'+query);
+        root.innerHTML=render(query);
+        bind(root);
+        root.querySelector('#'+id).focus({preventScroll:true});
+      };
+    }
     const button=root.querySelector('#qc-export');if(button)button.onclick=()=>{
       const rows=[['계열','게시일','관측일','시장','구간','비교 구간 관측일','지표값','검증 상태']];
       data().snapshots.forEach(s=>s.markets.forEach(m=>{m.comparisons.forEach(p=>rows.push([data().seriesId,s.publishedAt,s.observedAt,m.label,p.period,p.observedAt||'',p.value,s.verification]));rows.push([data().seriesId,s.publishedAt,s.observedAt,m.label,'현재',s.observedAt,m.value,s.verification]);}));
@@ -74,5 +88,5 @@
   }
   const previous=window.MarketQuant;
   window.MarketQuantSeriesTabs=tabs;
-  window.MarketQuant={...previous,render(query=''){return new URLSearchParams(query).get('series')==='crowding'?render(query):previous.render(query);},bind(root){if(root.querySelector('[data-crowding-root]'))bind(root);else previous.bind(root);},search(query){const q=query.toLowerCase(),s=data().snapshots.at(-1);return [...previous.search(query),...(s&&/quant|퀀트|쏠림|수급|kospi|kosdaq|운송|증권|호텔|에너지|미디어|유틸리티/i.test(q)?[{title:'시장·업종 쏠림과 주간 수급',summary:`미래에셋 · ${s.observedAt} 관측 · ${s.publishedAt} 게시 · 지표값·업종 언급·현물/선물/ETF`,url:'#quant?series=crowding'}]:[])];}};
+  window.MarketQuant={...previous,render(query=''){return new URLSearchParams(query).get('series')==='crowding'?render(query):previous.render(query);},bind(root){if(root.querySelector('[data-crowding-root]'))bind(root);else previous.bind(root);},search(query){const q=query.toLowerCase(),s=data().snapshots.at(-1),flow=data().flowReports.at(-1);return [...previous.search(query),...(s&&/quant|퀀트|쏠림|수급|kospi|kosdaq|운송|증권|호텔|에너지|미디어|유틸리티/i.test(q)?[{title:'시장·업종 쏠림과 주간 수급',summary:`미래에셋 · 쏠림 ${s.observedAt} 관측${flow?` · 수급 ${flow.start} ~ ${flow.end}`:''}`,url:'#quant?series=crowding'}]:[])];}};
 })();
