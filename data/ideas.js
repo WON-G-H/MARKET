@@ -274,8 +274,8 @@ window.MARKET_LEDGER.ideas={
       "id": "ai-roi",
       "title": "AI CapEx ROI와 장기금리",
       "date": "2026-09-02",
-      "updated": "2026-12-12",
-      "updatedAt": "2026-12-12T11:29:00+09:00",
+      "updated": "2026-12-15",
+      "updatedAt": "2026-12-15T23:22:12+09:00",
       "primaryCategory": "Industry",
       "industryTheme": "AI 인프라",
       "status": "검증 중",
@@ -283,9 +283,9 @@ window.MARKET_LEDGER.ideas={
       "direction": "강화",
       "confidenceScore": 74,
       "previousConfidenceScore": 70,
-      "confidenceRationale": "Nscale의 Monarch 공사 일시 중단은 프로젝트 자금조달이 공정에 영향을 준 직접 사례다. 같은 주 Broadcom의 실적과 가이던스는 공급망 수요가 이어졌음을 보여준다. 개별 사업의 조달 완료와 최종 고객 수익률이 확인될 때까지 74를 유지한다.",
-      "lastReviewed": "2026-12-12",
-      "lastChecked": "2026-12-12",
+      "confidenceRationale": "Oracle의 분기 FCF 적자와 계약상 선지출 이연이 함께 확인돼 공급 계약과 현금 회수의 시차를 구체화했다. Abilene 조기 완공·매출 성장은 투자 집행이 이어진다는 반론이다. 프로젝트 한계 ROIC와 최종 사용자 현금수취는 미확인으로 74를 유지한다.",
+      "lastReviewed": "2026-12-15",
+      "lastChecked": "2026-12-15",
       "adoption": "본문 반영",
       "source": "Axios·기업공시·9월 글로벌 전략·시장자료 · Oracle FY2027 Q1 실적 및 관련 시장자료 · 한국투자증권 SOFC 보고서 · 신한투자증권 ‘노동 없는 생산성’(2026-09-16) · Akamai 2026-09-24 SEC 8-K·보도자료 · Project Jupiter 관련 Reuters 보도 및 Oracle·Blue Owl 반론(2026-09-24) · Micron 2026-09-30 실적 · BOE FPC 2026-09-30 · BIS Bulletin 137 2026-10-01 · JERA 2026-10-01 · SAVE 2026-10-02",
       "currentView": "공급사 실적이 견조한 가운데 자금조달에 시간이 걸린 Nscale의 Monarch 캠퍼스는 공사를 일시 중단했다. 계약 수요가 실제 가동으로 이어질지는 자금 종결, 공사 재개, 고객 대금 수취에서 확인한다.",
@@ -303,7 +303,8 @@ window.MARKET_LEDGER.ideas={
         "10월 2일 SAVE 브리핑에는 Broadcom 관련 대주단의 총 600억달러 조달 보도와 Amazon의 약 80억달러 칩 자산 SPV 이전·재임차 검토가 실렸다. 전자는 선순위 420억달러·후순위 180억달러 패키지, 후자는 검토 단계다. 공급사가 고객 금융까지 지원하거나 보유 자산을 외부 투자자가 조달하면 투자는 이어질 수 있으나 신용·잔존가치·리스 비용이 다른 주체로 이동한다. 보도만으로 실제 집행이나 손실을 확정하지 않는다.",
         "JERA·Dell·RHAELM의 Chiba 프로젝트는 운영 발전소의 BTM 전력으로 계통 연결 시간을 줄이는 대안이다. 최대 400MW, 단계별 투자 150억달러 초과 예상, 약 2028년 가동 목표이며 Apollo는 금융 참여 의향을 밝혔다. MoU는 집행 완료가 아니다. 전력 병목이 모든 CapEx를 중단시키는 대신 LNG·발전·냉각·컴퓨팅과 금융을 묶는 구조로 바뀔 수 있다는 반론이며, 이 대안의 실제 비용과 가동률이 회수기간을 결정한다. <a href=\"https://www.jera.co.jp/en/news/information/20261001_2535\" target=\"_blank\" rel=\"noopener noreferrer\">JERA 발표</a>",
         "현재 자료는 수요 중단보다 수익과 위험의 비대칭적 귀속을 강화한다. 공급망 실적·계약·발전소 확보는 투자 지속의 근거인 반면 부채·리스·순환투자는 고객 경제성의 검증 부담을 늘린다. 최종 고객 FCF의 지속 부족과 주문 취소, 또는 자본비용을 넘는 한계 프로젝트 수익률이 확인되지 않았으므로 종료조건은 충족되지 않았다.",
-        "12월 9일 Nscale은 프로젝트 자금조달을 진행하는 동안 Monarch 캠퍼스 공사를 일시 중단한다고 밝혔다. 실제 공정에 조달 문제가 반영된 사례다. 같은 주 Broadcom의 매출과 향후 매출 전망은 공급망 수요가 이어진다는 반론을 제공한다. Monarch의 금융 종결과 공사 재개, 공급업체 인도와 최종 고객 현금수취를 후속 확인한다. <a href=\"https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/\" target=\"_blank\" rel=\"noopener noreferrer\">Nscale 회사 설명</a> · <a href=\"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom 실적 공시</a>"
+        "12월 9일 Nscale은 프로젝트 자금조달을 진행하는 동안 Monarch 캠퍼스 공사를 일시 중단한다고 밝혔다. 실제 공정에 조달 문제가 반영된 사례다. 같은 주 Broadcom의 매출과 향후 매출 전망은 공급망 수요가 이어진다는 반론을 제공한다. Monarch의 금융 종결과 공사 재개, 공급업체 인도와 최종 고객 현금수취를 후속 확인한다. <a href=\"https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/\" target=\"_blank\" rel=\"noopener noreferrer\">Nscale 회사 설명</a> · <a href=\"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Broadcom 실적 공시</a>",
+        "Oracle FY27 Q2는 Abilene 조기 완공과 IaaS 매출 100억달러(+146%)를 기록했다. 영업현금 64억달러보다 CAPEX 308억달러가 커 분기 FCF는 -244억달러였다. 고객 선급금·장비 제공·공급사 금융 약 1,100억달러는 선지출 시점을 늦추는 수단으로, 서비스 대금 수취나 신규 설비의 한계 ROIC와는 구분된다. <a href=\"https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle 공식 실적</a>"
       ],
       "coreMechanism": [
         "미국 장기금리가 상승하면 데이터센터 프로젝트의 차입비용과 가중평균자본비용이 높아지고 요구수익률도 상승한다.",
@@ -347,7 +348,8 @@ window.MARKET_LEDGER.ideas={
         "BOE FPC 9월 기록: 9월 초 AI 부채발행 4,500억달러 및 2026~28 데이터센터 사모신용 금융 7,000억달러 추정 인용.",
         "BIS 2021~25 투자 관계: AI 유입 투자금 55.2%가 다른 AI 기업, AI→AI 투자금 46.4%에 상업·공급망 관계.",
         "SAVE 보도의 Broadcom 대주단 600억달러 조달 및 Amazon 80억달러 칩 자산 SPV 검토; 실제 집행 미확인.",
-        "Nscale은 12월 9일 프로젝트 자금을 확보하는 동안 Monarch 캠퍼스 공사를 단계적으로 일시 중단한다고 밝혔다."
+        "Nscale은 12월 9일 프로젝트 자금을 확보하는 동안 Monarch 캠퍼스 공사를 단계적으로 일시 중단한다고 밝혔다.",
+        "Oracle FY27 Q2 FCF -244억달러. 계약된 고객 선급금 400억·고객 장비 제공 450억·공급사 금융 250억달러로 선지출을 이연할 전망이다."
       ],
       "counterEvidence": [
         "플랫폼 기업의 막대한 영업현금흐름",
@@ -367,7 +369,8 @@ window.MARKET_LEDGER.ideas={
         "Micron FY4Q26 매출 542.3억달러·조정 FCF 332억달러는 공급망의 실제 현금수익이며 투자 실패의 증거가 아니다.",
         "JERA 발전소 연계 Chiba 400MW MoU는 계통 접속 지연을 우회하는 대안이다. 공급사 지원·리스·프로젝트 금융도 투자를 지속시키므로 조달 복잡성만으로 ROI 실패를 판정하지 않는다.",
         "BIS 공급망 연계 투자 비율은 관계의 존재를 측정할 뿐 매출 허위성·독립 최종수요 부재나 전체 부채 부실을 입증하지 않는다.",
-        "Broadcom의 12월 실적과 매출 가이던스는 칩 구매 수요가 이어지고 있음을 뒷받침한다."
+        "Broadcom의 12월 실적과 매출 가이던스는 칩 구매 수요가 이어지고 있음을 뒷받침한다.",
+        "Oracle이 Abilene GW급 캠퍼스를 조기 완공했고 IaaS 매출은 +146%였다. 모든 프로젝트가 자금 문제로 지연되는 것은 아니다."
       ],
       "unresolved": [
         "AI 증분 매출과 CapEx의 직접 대응",
@@ -484,6 +487,15 @@ window.MARKET_LEDGER.ideas={
           "direction": "강화",
           "thesisRevision": "고객 매출 회수와 별도로 Monarch의 조달 종결과 실제 공사 재개를 추적한다.",
           "scoreChange": "74 유지. 조달이 영향을 준 개별 사례이며 산업 전반의 투자 감축과 최종 고객 한계 ROI는 추가 검증이 필요하다."
+        },
+        {
+          "date": "2026.12.15",
+          "information": "Oracle FY27 Q2 공시를 검토했다. IaaS 100억달러(+146%), FCF -244억달러, RPO 6,380억달러, 선지출 이연 예상액 약 1,100억달러.",
+          "source": "Oracle IR Q2 및 분기 현금흐름표",
+          "impact": "조기 가동과 매출 성장에도 신규 설비 선지출이 분기 현금회수를 앞선 직접 관측이다. 계약 기반 금융이 초기 현금 부담을 줄일 수 있다.",
+          "direction": "강화",
+          "thesisRevision": "조달 가능성·매출 인식·최종 현금 회수를 구분하는 기존 판단에 공시 근거를 추가했다.",
+          "scoreChange": "74 유지. 단일 분기 사업자 FCF로 AI 투자 전체의 한계 ROI를 판정할 수 없다."
         }
       ],
       "finalView": null

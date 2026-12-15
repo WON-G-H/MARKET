@@ -9577,3 +9577,119 @@ window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-12";
   event.updatedAt = event.casebook.editedAt = "2026-12-14";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-14";
+
+(() => {
+  const event=window.MARKET_LEDGER.macroEvents.events.find(x=>x.id==="2026-12-09-nscale-funding-pause-selloff");
+  event.sources.push(...[
+  {
+    "id": "dec15-oracle-q2",
+    "title": "Oracle 분기 실적 및 선지출 조달 구조",
+    "publisher": "Oracle IR",
+    "publishedAt": "2026-12-14",
+    "observedAt": "미국 14일 장후 · 한국 15일 개장 전",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+    "verification": "회사 실적·현금흐름표·자금조달 계획"
+  },
+  {
+    "id": "dec15-oracle-q1",
+    "title": "Oracle 직전 분기 RPO 6,640억달러",
+    "publisher": "Oracle IR",
+    "publishedAt": "2026-09-10",
+    "observedAt": "FY27 Q1",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/",
+    "verification": "회사 발표"
+  },
+  {
+    "id": "dec15-coreweave-facility",
+    "title": "CoreWeave 43억달러 지연인출 대출 가격",
+    "publisher": "CoreWeave IR",
+    "publishedAt": "2026-12-07",
+    "observedAt": "12/15 시황 재인용",
+    "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+    "verification": "회사 발표의 가격 조건. 전액 인출 불명"
+  }
+]);
+  const section={
+  "title": "12월 15일 후속 · Oracle 매출 급증과 분기 FCF 적자",
+  "paragraphs": [
+    "Oracle 클라우드 인프라 매출은 100억달러(+146% YoY)였고 분기 FCF는 -244억달러였다. RPO는 6,640억→6,380억달러로 약 3.9% 줄었지만 전년 동기보다 1,150억달러 늘었다.",
+    "고객 선급금·장비 현물제공·공급사 금융 약 1,100억달러는 초기 자금 부담을 뒤로 미루는 계약 구조다. CoreWeave가 공개한 43억달러 지연인출 시설은 SOFR+300bp였다. 개별 프로젝트의 경제성은 실제 설치·가동과 고객 지급에 달려 있으며 Monarch 금융 종결·공사 재개는 확인되지 않았다."
+  ],
+  "sourceIds": [
+    "dec15-oracle-q2",
+    "dec15-oracle-q1",
+    "dec15-coreweave-facility"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-15",...section});
+  event.timeline.push({at:"2026-12-15",session:"미국 14일 장후 · 한국 15일",...section});
+  event.updatedAt=event.casebook.editedAt="2026-12-15";
+})();
+(() => {
+  const event=window.MARKET_LEDGER.macroEvents.events.find(x=>x.id==="2026-12-09-december-fed-dot-plot");
+  event.sources.push(...[
+  {
+    "id": "dec15-november-ppi",
+    "title": "미국 11월 생산자물가",
+    "publisher": "BLS",
+    "publishedAt": "2026-12-15",
+    "observedAt": "미국 15일 08:30 EST · 한국 22:30",
+    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "verification": "공식 본문과 표 A"
+  }
+]);
+  const section={
+  "title": "12월 15일 후속 · 에너지 하락과 서비스 PPI의 반등",
+  "paragraphs": [
+    "미국 11월 최종수요 생산자물가는 전월비 -0.1%, 전년비 +5.7%였다. 에너지 -6.8%와 상품 -1.4%가 총지수를 끌어내렸고 서비스는 +0.5%, 식품·에너지·무역서비스 제외는 +0.4% MoM·+4.9% YoY였다.",
+    "PPI 10월 전월비 개정치는 +0.1%, 전년비 +6.3%다. 헤드라인이 완화됐지만 에너지와 서비스의 방향이 달랐다. 한국 15일 정규장 종가에 이 발표를 소급하지 않는다."
+  ],
+  "sourceIds": [
+    "dec15-november-ppi"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-15",...section});
+  event.timeline.push({at:"2026-12-15",session:"한국 15일 22:30 · 주식 마감 후",...section});
+  event.updatedAt=event.casebook.editedAt="2026-12-15";
+})();
+(() => {
+  const event=window.MARKET_LEDGER.macroEvents.events.find(x=>x.id==="2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec15-nv-shipment",
+    "title": "중국 대상 규정 준수 제품 일부 출하 중단 보도",
+    "publisher": "Reuters · SAVE 인용",
+    "publishedAt": "2026-12-15",
+    "observedAt": "한국 15일 보도",
+    "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+    "verification": "회사 발표 미확인. PDF 12쪽과 제공 텍스트 교차"
+  },
+  {
+    "id": "dec15-nv-terms",
+    "title": "고객별 AI 칩 지급기한 연장 보도",
+    "publisher": "Reuters · FT",
+    "publishedAt": "2026-12-15",
+    "observedAt": "한국 15일 보도",
+    "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports",
+    "verification": "Reuters 재게시 본문 확인. 계약 원문 미확인"
+  }
+]);
+  const section={
+  "title": "12월 15일 후속 · 대중 출하 보도와 지급기한 연장",
+  "paragraphs": [
+    "SAVE와 TNBfolio가 인용한 Reuters는 엔비디아가 미국 수출규정을 준수하는 일부 칩도 중국 고객 출하를 중단한다고 통보했다고 보도했다. 회사가 기간이나 매출 손실을 공시한 자료는 확인되지 않았다.",
+    "Reuters가 인용한 FT는 Amazon 364일·Meta 90일의 결제 조건을 전했다. 공급사의 매출과 현금 수취 시점이 달라질 수 있다는 내용이다. 고객별 계약 보도를 엔비디아 전체의 신용손실이나 통제 위반으로 확대하지 않는다."
+  ],
+  "sourceIds": [
+    "dec15-nv-shipment",
+    "dec15-nv-terms"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-15",...section});
+  event.timeline.push({at:"2026-12-15",session:"한국 15일 보도",...section});
+  event.updatedAt=event.casebook.editedAt="2026-12-15";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-15";
