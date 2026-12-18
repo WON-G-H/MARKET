@@ -9693,3 +9693,229 @@ window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-14";
   event.updatedAt=event.casebook.editedAt="2026-12-15";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt="2026-12-15";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec16-nv-ny",
+    "title": "뉴욕주 엔비디아 조사 보도",
+    "publisher": "WSJ · SAVE 10쪽",
+    "publishedAt": "2026-12-16",
+    "observedAt": "한국 16일 보도",
+    "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
+    "verification": "WSJ 관계자 보도, AP 별도 취재"
+  },
+  {
+    "id": "dec16-nv-china",
+    "title": "미·중 회동과 반도체 수출 확대 발언",
+    "publisher": "헤럴드경제 · 중국 측 발표",
+    "publishedAt": "2026-12-16",
+    "observedAt": "미국 15일 회동",
+    "url": "https://biz.heraldcorp.com/article/10971368",
+    "verification": "중국 측 설명. 신규 허가 미발표"
+  }
+]);
+  const section = {
+  "title": "12월 16일 후속 · 뉴욕주 조사 보도와 대중 수출 기대가 겹쳤다",
+  "paragraphs": [
+    "SAVE 16일판은 뉴욕주 법무장관이 Megaspeed 거래와 황 CEO 관련 사안을 조사 중이라는 WSJ 보도를 실었다. AP 후속 취재는 자료 요구가 이루어진 초기 민사 조사라고 전했다. 제재 여부와 최종 조사 결과는 미정이다.",
+    "중국 측은 G20 회동에서 트럼프가 대중 반도체 수출 확대 의향을 밝혔다고 전했다. 엔비디아는 미국 15일 -3.56% 이후 16일 +3.41%였다. 발언 보도 이후에도 허가 대상·시점은 미정이었고 민사 조사 역시 진행 단계였다."
+  ],
+  "sourceIds": [
+    "dec16-nv-ny",
+    "dec16-nv-china"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-16", ...section});
+  event.timeline.push({at:"2026-12-16", session:"한국 16일 보도 · 미국 16일 마감", ...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-17";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-nscale-funding-pause-selloff");
+  event.sources.push(...[
+  {
+    "id": "dec16-oracle-refundable",
+    "title": "Oracle FY27 Q2 10-Q 주석 1·유동성",
+    "publisher": "SEC EDGAR",
+    "publishedAt": "2026-12-15",
+    "observedAt": "2026-11-30 기말 및 FY27 상반기",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "verification": "회사 공시. 환불 예정 부채와 현금 지급 구분"
+  },
+  {
+    "id": "dec16-macquarie-anthropic",
+    "title": "IC3 SuperWest 계약 및 금융",
+    "publisher": "Macquarie Technology Group",
+    "publishedAt": "2026-12-15",
+    "observedAt": "2027년 6월 첫 과금 목표",
+    "url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-IC3SW-Investor-Presentation-.pdf",
+    "verification": "회사 발표. 단계별 과금은 전망"
+  }
+]);
+  const section = {
+  "title": "12월 16일 후속 · Oracle 133억달러 환불과 새 계약의 집행 시차",
+  "paragraphs": [
+    "Oracle 10-Q는 11월 미국 규제로 취한 조치에 따라 환불할 고객 선급금 133억달러를 공개했다. 유동부채 65억달러와 비유동부채 68억달러다. FY27 상반기 클라우드 순선급금 유입 119억달러와 회계 범위가 다르다. 계약의 대체가 이뤄져도 새 고객의 지급 조건에 따라 현금 유입은 지연될 수 있다.",
+    "Macquarie는 Anthropic과 55MW 시설을 15년간 임대하기로 했다. 초기 7MW 과금 목표는 2027년 6월이다. 수요가 유지되는 사업에서도 전력·금융·납품이 매출 인식 속도를 결정한다. 두 공시에는 Nscale Monarch의 금융 종결과 공사 재개 정보가 없다."
+  ],
+  "sourceIds": [
+    "dec16-oracle-refundable",
+    "dec16-macquarie-anthropic"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-16", ...section});
+  event.timeline.push({at:"2026-12-16", session:"미국 15~16일 · 16일 후속", ...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-17";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-december-fed-dot-plot");
+  event.sources.push(...[
+  {
+    "id": "dec16-williams",
+    "title": "Undiscovered Country",
+    "publisher": "뉴욕 연은",
+    "publishedAt": "2026-12-15",
+    "observedAt": "미국 15일 발언",
+    "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+    "verification": "연설 원문"
+  },
+  {
+    "id": "dec16-bowman",
+    "title": "Cross Currents in the U.S. Economy",
+    "publisher": "미 연준",
+    "publishedAt": "2026-12-16",
+    "observedAt": "미국 16일 발언",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "verification": "연설 원문. 근원 PCE는 연설의 추정"
+  },
+  {
+    "id": "dec16-mkt-ficc",
+    "title": "12/17 Global Market Briefing",
+    "publisher": "미래에셋증권",
+    "publishedAt": "2026-12-17",
+    "observedAt": "미국 16일 거래",
+    "url": "https://securities.miraeasset.com/bbs/download/2149085.pdf?attachmentId=2149085",
+    "verification": "브리핑 및 첨부 텍스트 대조"
+  }
+]);
+  const section = {
+  "title": "12월 16일 후속 · Williams 추가 긴축, Bowman AI 신용 악화 경계",
+  "paragraphs": [
+    "Williams는 AI 인프라 투자에 따른 물가 압력이 지속적이라며 2027년 추가 긴축을 기본 전망에 반영했다. Bowman은 11월 근원 PCE를 3.4%로 추정했지만 9·12월 누적 50bp 인상의 효과와 차입에 의존한 AI 프로젝트의 금융여건을 먼저 봐야 한다고 했다.",
+    "미국 16일 10년물은 4.897%로 6.4bp 올랐고 나스닥은 1.48% 상승했다. 메모리 계약·기업 가이던스 상향이 금리 상승과 같은 세션에 나왔다. 두 연설은 위원 개인의 정책 경로와 조건을 담았다."
+  ],
+  "sourceIds": [
+    "dec16-williams",
+    "dec16-bowman",
+    "dec16-mkt-ficc"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-16", ...section});
+  event.timeline.push({at:"2026-12-16", session:"미국 15~16일 연설 · 한국 16~17일", ...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-17";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-17";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec18-commerce-hearing",
+    "title": "Oversight of U.S. Export Controls",
+    "publisher": "미 상원 은행위원회",
+    "publishedAt": "2026-12-17",
+    "observedAt": "미국 17일 청문회",
+    "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+    "verification": "공식 청문회 페이지 및 서면 증언"
+  },
+  {
+    "id": "dec18-mirae-us17",
+    "title": "12월 18일 글로벌 마켓 브리핑",
+    "publisher": "미래에셋증권",
+    "publishedAt": "2026-12-18",
+    "observedAt": "미국 17일 정규장",
+    "url": "https://securities.miraeasset.com/bbs/download/2149092.pdf?attachmentId=2149092",
+    "verification": "첨부 텍스트와 18일 SAVE 교차"
+  },
+  {
+    "id": "dec18-anthropic-talks",
+    "title": "Anthropic 칩 구매 금융 협의 보도",
+    "publisher": "Bloomberg 인용",
+    "publishedAt": "2026-12-17",
+    "observedAt": "미국 16~17일 보도",
+    "url": "https://ca.finance.yahoo.com/news/anthropic-talks-buy-17-bln-054520701.html",
+    "verification": "협의 단계 보도"
+  }
+]);
+  const section = {
+  "title": "12월 18일 후속 · 상원 수출통제 청문회와 엔비디아 11.75% 반등",
+  "paragraphs": [
+    "미국 17일 상원 은행위원회 청문회에서 러트닉 상무장관은 첨단칩 수출통제 집행과 엔비디아 칩의 중국 우회 의혹에 답했다. 청문회와 직전의 미·중 수출 협력 보도가 맞물려 시장은 강경 규제 가능성을 일부 낮춰 반영했다.",
+    "엔비디아는 미국 17일 정규장에 11.75% 올랐고 SOX는 8.65% 상승했다. Anthropic의 약 170억달러 조달 협의·GPU 임대 금융 보도가 같은 창에 겹쳤다. 거래 성사와 허가 범위, 조사 결과는 미정이다."
+  ],
+  "sourceIds": [
+    "dec18-commerce-hearing",
+    "dec18-mirae-us17",
+    "dec18-anthropic-talks"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-18",...section});
+  event.timeline.push({at:"2026-12-18",session:"미국 17일 청문회·정규장, 한국 18일",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-18";
+})();
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-30-us-repo-funding-pressure");
+  event.sources.push(...[
+  {
+    "id": "dec18-tga-1215",
+    "title": "Daily Treasury Statement 12월 15일",
+    "publisher": "미 재무부",
+    "publishedAt": "2026-12-16",
+    "observedAt": "미국 15일 결제",
+    "url": "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261215.pdf",
+    "verification": "재무부 일일 잔액"
+  },
+  {
+    "id": "dec18-h41",
+    "title": "Factors Affecting Reserve Balances",
+    "publisher": "미 연준",
+    "publishedAt": "2026-12-17",
+    "observedAt": "16일 종료 주간 및 수요일",
+    "url": "https://www.federalreserve.gov/releases/h41/current/",
+    "verification": "주평균·시점 잔액 대조"
+  },
+  {
+    "id": "dec18-ny-sofr",
+    "title": "Secured Overnight Financing Rate",
+    "publisher": "뉴욕 연은 · FRED",
+    "publishedAt": "2026-12-18",
+    "observedAt": "미국 15~17일",
+    "url": "https://fred.stlouisfed.org/data/SOFR",
+    "verification": "기준금리 관측값"
+  }
+]);
+  const section = {
+  "title": "12월 18일 후속 · 세금·국채 결제 뒤 SOFR 4.20%에서 4.17%",
+  "paragraphs": [
+    "15일 미국 TGA는 법인세 납부와 국채 결제에 9,357억달러까지 늘었다. SOFR은 4.20%로 IORB 4.15%를 5bp 웃돌았다. YIELD & SPREAD 집계의 당일 SRF 이용은 0이었다.",
+    "17일 공표 H.4.1에서 수요일 준비금 잔액은 2.9195조달러로 전주 수요일보다 1,234억달러 줄었고, 16일 종료 주평균은 2.9957조달러로 소폭 늘었다. SOFR은 16일 4.18%, 17일 4.17%로 낮아져 결제일 압력이 완화됐다."
+  ],
+  "sourceIds": [
+    "dec18-tga-1215",
+    "dec18-h41",
+    "dec18-ny-sofr"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-18",...section});
+  event.timeline.push({at:"2026-12-18",session:"미국 15일 결제 · 16일 준비금 · 17일 SOFR",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-18";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-18";

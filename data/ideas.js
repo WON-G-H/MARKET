@@ -1749,3 +1749,27 @@ window.MARKET_LEDGER.ideas={
     "community"
   ]
 };
+
+(() => {
+  const idea = window.MARKET_LEDGER.ideas.items.find(item => item.id === "ai-roi");
+  Object.assign(idea, {
+  "updated": "2026-12-17",
+  "updatedAt": "2026-12-17T14:09:22.862Z",
+  "lastReviewed": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "currentView": "Oracle은 133억달러의 고객 선급금을 반환할 예정이다. 신규 수주와 선급금 유입이 어긋나면 인프라 투자를 떠받치는 현금이 줄어든다.",
+  "confidenceRationale": "Oracle 공시로 환불 예정 선급금 규모가 드러났다. Apple·Micron 구매약정과 Macquarie 임차 계약은 실물 수요가 유지되는 근거다. 대체 계약의 순현금 유입과 한계 ROIC가 공개되기 전까지 74를 유지했다."
+});
+  idea.currentThesis.push("Oracle 10-Q의 환불 예정 선급금 133억달러는 유동부채 65억달러와 비유동부채 68억달러에 잡혔다. 11월 미국 규제에 따른 조치로 기존 계약의 초기 현금 조달이 되돌아갈 수 있다. 신규 계약 가치와 대체 선급금, 환불 집행 사이의 시차가 운전자본 부담을 결정한다. Macquarie의 55MW·15년 계약은 수요가 유지되는 사례이며 7MW 최초 과금은 2027년 6월 목표다.");
+  idea.whatChanged.push("Oracle 고객 선급금의 환불 조건이 장부에 드러났다. 이전 갱신에서 반영한 선지출 이연 효과가 실제 현금 회수까지 이어지려면 대체 계약의 지급 조건이 중요하다.");
+  idea.supportingEvidence.push("Oracle FY27 Q2 10-Q의 환불 예정 선급금 133억달러. 이 금액은 11월 말 부채 잔액이다.");
+  idea.researchLog.push({
+  "date": "2026-12-17",
+  "information": "11월 규제와 관련해 Oracle은 환불 예정 고객 선급금 133억달러를 장부에 반영했다.",
+  "source": "Oracle FY27 Q2 10-Q 주석 1·유동성 · Macquarie Technology ASX 발표",
+  "impact": "계약 축소·교체가 운전자본으로 전달되는 직접 사례다. 환불 일정과 대체 계약 순선급금은 공개되지 않았다.",
+  "direction": "강화",
+  "thesisRevision": "기업별 선급·환불의 시차를 현재 판단과 근거에 반영.",
+  "scoreChange": "74 유지. 대체 계약의 실제 순현금 유입과 프로젝트의 한계 ROIC는 미공개."
+});
+})();

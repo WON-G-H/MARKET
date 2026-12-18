@@ -8872,3 +8872,675 @@ window.MARKET_LEDGER.weekly["2026"].push({
     }
   ]
 });
+
+window.MARKET_LEDGER.weekly["2026"].push({
+  "week": "2026-W51",
+  "period": "2026.12.14–12.18",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-18",
+  "createdAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "schemaVersion": 2,
+  "previousWeek": "2026-W50",
+  "title": "반도체는 반등했고, 단기금리와 신용 부담은 남았다",
+  "headline": "코스피 주간 +1.70% · 미국 17일 SOX +8.65% · HY OAS 389bp",
+  "coverage": "한국 12월 18일 정규장, 미국 17일 정규장·Micron 장후 실적까지. 미국 금요일 정규장 종가는 작성 시점 미확정이다. 미국 신용 16일 관측, 준비금 16일 종료 주간 및 수요일 잔액.",
+  "themes": [
+    "ECB·BOJ 인상",
+    "미국 PPI·PCE",
+    "반도체 반등",
+    "AI 신용",
+    "한국 외국인"
+  ],
+  "executiveSummary": {
+    "oneLine": "코스피는 주간 1.70% 올랐고 미국 반도체지수는 목요일 하루 8.65% 뛰었다. 미 10년물 4.99%와 HY OAS 389bp는 조달 부담이 남았음을 보여준다.",
+    "changes": [
+      "ECB는 예금금리를 2.75%로 올리고 2027년 물가 전망을 2.5%에서 3.1%로 높였다. BOJ는 7대 2로 1.50%까지 인상했고 BOE는 5대 4로 4.00%에서 동결했다.",
+      "미국 PPI는 전월비 -0.1%였지만 서비스는 +0.5%였다. 소매판매는 보합, 산업생산은 -0.1%였다.",
+      "Micron은 매출 636억달러였지만 시간외 약 6~7% 하락했다. 한국 금요일 코스피도 장중 5,236.44에서 5,150.48로 밀렸고 외국인은 11일 연속 팔았다."
+    ],
+    "regime": "반도체 주도 반등 · 높은 금리와 선별적 신용 부담",
+    "liquidity": "중립 · 주평균 안정, 주중 결제 압력",
+    "liquidityConfidence": "중간",
+    "liquidityReason": "준비금 주평균은 2.9923조→2.9957조달러였고 수요일 잔액은 3.0429조→2.9195조달러로 줄었다. 법인세·국채 결제일 이후 SOFR은 4.20%에서 17일 4.17%로 내려왔다.",
+    "financialConditions": "긴축 압력 잔존 · 국채금리와 신용 프리미엄",
+    "financialConditionsReason": "미 10년 CMT 4.88→4.99%, HY OAS 380→389bp(11→16일). 17일 VIX는 20.38까지 내려 주식의 위험 인식은 완화됐다.",
+    "stance": "실적보다 조달과 지급 조건의 불확실성이 큰 프로젝트에 위험을 덜 배분한다. 반도체는 계약가격과 현금 회수의 차이에 따라 선별한다.",
+    "regimeHold": "근원 PCE의 둔화가 약하고 외국인 순매도가 이어지면 반도체 반등의 국내 확산이 제한된다.",
+    "regimeBreak": "미국 단기금리·HY 스프레드가 함께 내려가고 국내 외국인 매도 완화와 상승 종목 우위가 이어지면 반등의 저변이 넓어진다."
+  },
+  "changeBoard": [
+    {
+      "topic": "금리·물가",
+      "before": "Fed 2027년 점도표 4.6%, 10년 4.88%",
+      "after": "미 10년 4.99%, ECB 2.75%·BOJ 1.50%",
+      "cause": "서비스 PPI +0.5%, ECB 2027년 근원 2.8%",
+      "marketImpact": "추가 긴축 기대가 단기·장기 금리를 함께 지지",
+      "assessment": "PCE와 에너지 전이 속도가 연초 금리 경로를 가른다",
+      "state": "강화",
+      "confidence": "높음"
+    },
+    {
+      "topic": "달러 단기 유동성",
+      "before": "준비금 주평균 2.9923조달러",
+      "after": "주평균 2.9957조, 16일 잔액 2.9195조달러",
+      "cause": "15일 세금 납부·국채 결제에 TGA 9,357억달러",
+      "marketImpact": "SOFR 15일 4.20% → 17일 4.17%",
+      "assessment": "결제일 압력은 누그러졌고 연말 자금 수요가 남았다",
+      "state": "약화",
+      "confidence": "중간"
+    },
+    {
+      "topic": "AI와 신용",
+      "before": "프로젝트 공사 지연, HY 376bp(10일)",
+      "after": "SOX 17일 +8.65%, HY 389bp(16일)",
+      "cause": "칩 계약·수출 기대와 고객 선급금 환불이 공존",
+      "marketImpact": "기술주 반등, 넓은 신용 회복은 최신 집계에서 제한적",
+      "assessment": "신규 수주와 대체 선급금의 가동·입금 시차가 중요하다",
+      "state": "유지",
+      "confidence": "중상"
+    },
+    {
+      "topic": "한국 매수 주체",
+      "before": "11일 코스피 5,064.32, 매도 사이드카",
+      "after": "18일 5,150.48, 외국인 11일 연속 매도",
+      "cause": "기관 순매수와 부품·조선·바이오 순환",
+      "marketImpact": "코스피 +1.70%, 코스닥 +5.52%",
+      "assessment": "18일 코스피 하락 종목이 다시 상승 종목을 앞섰다",
+      "state": "부분 개선",
+      "confidence": "높음"
+    }
+  ],
+  "changeBoardReview": {
+    "previousWeek": "2026-W50",
+    "items": [
+      {
+        "topic": "미국 정책금리",
+        "state": "강화",
+        "evidence": "서비스 PPI +0.5%, 미 2년 CMT 4.74→4.82%.",
+        "assessment": "Williams는 추가 긴축을 전망에 넣었고 Bowman은 속도를 조절하자고 했다."
+      },
+      {
+        "topic": "시스템 유동성",
+        "state": "약화",
+        "evidence": "주평균 +34억달러, 수요일 잔액 -1,234억달러.",
+        "assessment": "세금·이표채 결제가 주중 유동성을 흡수했다."
+      },
+      {
+        "topic": "민간 신용",
+        "state": "강화",
+        "evidence": "HY OAS 10일 376bp → 15일 391 → 16일 389bp.",
+        "assessment": "칩 반등보다 앞선 신용 관측이어서 17일 동행 여부는 후속 집계가 필요하다."
+      },
+      {
+        "topic": "한국 수급",
+        "state": "유지",
+        "evidence": "외국인 11일 연속 매도, 18일 기관 +4,228억원.",
+        "assessment": "외국인 매도 규모는 주중 축소했고 기관과 업종 순환이 반등을 받쳤다."
+      },
+      {
+        "topic": "국고채 만기",
+        "state": "유지",
+        "evidence": "16일 10년–3년 9.8bp. 미래대응기금 자산운용지침 의결.",
+        "assessment": "국고채 만기별 공급 계획과 기금의 실제 국내 채권 집행은 다른 일정으로 움직인다."
+      },
+      {
+        "topic": "AI·반도체",
+        "state": "강화",
+        "evidence": "Apple–Micron 85억달러 약정, Oracle 환불 예정 133억달러.",
+        "assessment": "계약 수요의 증가와 선급금 반환이 각각 출하와 운전자본에 영향을 준다."
+      }
+    ]
+  },
+  "coreNarrativeLong": [
+    "지난주는 연준 인상과 Nscale 공사 중단에 신용·주식이 함께 밀렸다. 이번 주 초에도 Oracle의 분기 FCF -244억달러와 수출 관련 환불 공시가 조달 부담을 드러냈다. 재무부 계정이 미 법인세·국채 결제일에 늘면서 수요일 준비금 잔액은 줄었으나 주평균과 SOFR을 보면 주간 전체의 달러 조달이 막힌 상태는 아니었다.",
+    "미국 PPI와 소비·생산은 다른 신호를 보냈다. 에너지가 최종수요 PPI를 끌어내렸지만 서비스 비용은 올랐다. 소매판매는 보합, 생산은 감소했다. ECB도 에너지 충격의 근원 전이를 반영해 성장률을 그대로 두고 물가 전망을 높였다. 일본의 예상된 인상까지 더해져 미국 기술주가 반등하는 동안 해외 국채금리 부담은 줄지 않았다.",
+    "미·중 수출 협력 기대와 Apple의 메모리 구매 약정이 손실 위험과 주문 기대를 함께 바꿨다. 미국 반도체가 16~17일 연속 올랐지만 17일 Micron 시간외 하락은 공급 부족만으로 높아진 실적 기대를 지탱하기 어려운 상황을 드러냈다. HBM·서버 공급계약과 범용 현물가격의 차이는 당분간 이익 추정의 분산으로 이어질 가능성이 크다.",
+    "국내에서는 기관 매수와 조선·전력·바이오 순환으로 지수가 회복했다. 외국인이 매도를 이어갔고 SK하이닉스 20조원 매입 프로그램이 소진돼, 17일의 시장 폭 개선이 다음 날 코스피에서 이어지지 않았다. 다음 주에는 PCE와 연말 수급이라는 두 조건이 반등의 지속성을 가른다."
+  ],
+  "coreChanges": {
+    "baseline": "한국 주식·환율 12/11→12/18, 미국 주식·CMT 12/11→12/17, 미국 OAS 12/11→12/16, 준비금 주간 12/9→12/16."
+  },
+  "ratesTable": [
+    {
+      "item": "미 2년 CMT",
+      "previous": "4.74%",
+      "current": "4.82%",
+      "change": "+8bp",
+      "read": "12/11→12/17. 추가 인상 위험 반영."
+    },
+    {
+      "item": "미 10년 CMT",
+      "previous": "4.88%",
+      "current": "4.99%",
+      "change": "+11bp",
+      "read": "성장·유가와 추가 인상 경계 동시 반영."
+    },
+    {
+      "item": "미 30년 CMT",
+      "previous": "5.26%",
+      "current": "5.38%",
+      "change": "+12bp",
+      "read": "12/11→12/17."
+    },
+    {
+      "item": "미 10년–2년 CMT",
+      "previous": "14bp",
+      "current": "17bp",
+      "change": "+3bp",
+      "read": "주간 비교. 17일 당일은 2년물이 더 올라 전일보다 좁아졌다."
+    },
+    {
+      "item": "미 10년 BEI",
+      "previous": "2.09%",
+      "current": "2.13%",
+      "change": "+4bp",
+      "read": "같은 기간 FRED. 10년 명목금리 상승 폭 중 약 7bp는 실질금리 쪽이다."
+    },
+    {
+      "item": "미 HY / IG OAS",
+      "previous": "380 / 99bp",
+      "current": "389 / 103bp",
+      "change": "+9 / +4bp",
+      "read": "12/11→12/16. ICE BofA 동일 계열."
+    },
+    {
+      "item": "원·달러 서울 15:30",
+      "previous": "1,327.7원",
+      "current": "1,338.1원",
+      "change": "+10.4원",
+      "read": "12/11→12/18. 16일 1,350원 고점권에서 후반 완화."
+    }
+  ],
+  "ratesDollar": [
+    "Williams는 AI 투자의 물가 영향이 지속적이라며 추가 긴축을 적절한 경로로 봤다. Bowman도 최근 물가가 높다고 봤지만 9·12월 합계 50bp 인상의 전달과 AI 금융의 취약성을 근거로 점진적 접근을 선호했다. 17일 미국 2년물 CMT 4.82%는 에너지 둔화만으로 인상 기대가 빠르게 사라지지 않았다는 근거다.",
+    "17일 DXY는 106.055(-0.53%), 유로·달러는 1.0725(+0.55%)였다. 미국 국채금리 상승일에도 유럽이 인상하면서 상대 통화 흐름이 달러의 하루 방향을 바꿨다."
+  ],
+  "rateDecomposition": "12/11→12/17 미국 명목 10년 +11bp와 10년 BEI +4bp를 맞춰 보면 실질금리 쪽이 약 7bp다. 별도 기간 프리미엄 추정치는 이 합계에 더하지 않았다.",
+  "marketShocks": [
+    {
+      "title": "미·중 칩 협력 기대와 Micron 공급 약정 이후 SOX 이틀 반등",
+      "eventDate": "2026-12-16~17",
+      "koreaAttributionDate": "2026-12-17~18",
+      "window": "미국 16일·17일 정규장, 17일 실적 시간외 및 한국 18일",
+      "paragraphs": [
+        "미국 15일 엔비디아 -3.56%로 연저점을 썼고 Oracle 10-Q는 환불 예정 고객 선급금 133억달러를 공개했다. 이후 중국이 G20 회동에서 미국의 칩 수출 확대 의향을 전했고 Apple은 Micron과 85억달러 규모 약정을 발표했다. 17일 러트닉 청문회의 발언과 공급사 금융 기대도 겹쳤다.",
+        "SOX는 16일 +5.99%, 17일 +8.65%로 약 15.2% 상승했다. 같은 주 Micron은 실적 공개 직후 약 6~7% 빠졌고 한국 18일 코스피는 장중 상승분을 반납했다. 계약·정책 기대가 단기 위험 프리미엄을 줄였고, 주문의 자금조달·수익성에는 확인할 조건이 남았다."
+      ],
+      "casebookId": "2026-11-12-nvidia-ceo-transition"
+    },
+    {
+      "title": "ECB가 인상과 물가 상향을 함께 내놨다",
+      "eventDate": "2026-12-17",
+      "koreaAttributionDate": "2026-12-18",
+      "window": "ECB 결정 및 미국 17일 거래",
+      "paragraphs": [
+        "ECB는 2027년 성장률을 1.4%로 유지하면서 헤드라인 물가를 2.5%에서 3.1%, 근원을 2.6%에서 2.8%로 높였다. 에너지의 생산비·임금·서비스 간접 전이를 고려해 예금금리를 25bp 인상했다.",
+        "미래에셋의 미국 마감 창에서 유로·달러는 0.55% 올랐다. 같은 날 BOE는 예상과 달리 4.00%에서 멈췄고, 미국에서는 유가 상승·견조한 청구건수가 금리 상승에 더해졌다. 향후 경로는 ECB 전망의 에너지 가정과 서비스·임금의 실제 발표에 민감하다."
+      ]
+    }
+  ],
+  "growthInflation": [
+    "미국 11월 PPI는 전월비 -0.1%·전년비 +5.7%다. 에너지 -6.8%가 헤드라인을 눌렀고 서비스는 +0.5%, 식품·에너지·무역서비스 제외는 +0.4%였다. 상품 에너지 하락과 서비스 비용 상승 사이의 격차가 추가 긴축 기대를 지지했다. PCE 가중치와 전가율은 PPI와 다르다.",
+    "11월 명목 소매·음식서비스 7,487억달러는 전월비 보합, 전년비 +6.2%였다. 주유소 판매가 줄었고 GDP 소비 산정에 쓰는 소매판매 통제그룹은 전월비 +0.7%였다. 산업생산은 10월 -0.4%에 이어 11월 -0.1%, 제조업 -0.2%였다. 가동률 76.7%는 장기 평균보다 2.7%p 낮지만 생산은 전년비 +1.8%다. 명목 판매의 구성과 생산량이 엇갈려 경기민감 업종 전반의 둔화로 읽기에는 근거가 제한적이다.",
+    "12일 종료 주간 신규 실업수당 18.1만건은 전주보다 1.4만건 적었다. 낮은 해고와 약한 생산이 동시에 나타나 고용·소비 급락보다 부문별 둔화에 가깝다."
+  ],
+  "commodities": [
+    "미래에셋 스냅샷에서 WTI 1월물은 미국 15일 76.08달러에서 17일 81.51달러로 되올랐다. 브렌트 2월물은 17일 89.66달러였다. 호르무즈 수송 위험이 재부각되면서 물가를 눌렀던 유가 흐름이 주 후반 바뀌었다.",
+    "17일 금 3,734.60달러(+2.26%)와 COMEX 구리 548.10센트/파운드(+3.72%)는 함께 올랐다. 금은 달러 약세와 동행했고 구리는 기술주·금속 수요 기대와 움직였다. 하루 동반 상승만으로 최종 산업 수요가 늘었다고 보기에는 물동량 근거가 부족하다."
+  ],
+  "riskAssetTable": [
+    {
+      "item": "S&P 500",
+      "previous": "7,066.17",
+      "current": "7,196.60",
+      "change": "+1.85%",
+      "read": "미국 12/11→12/17. 목요일 +3.19%."
+    },
+    {
+      "item": "나스닥 종합",
+      "previous": "23,587.96",
+      "current": "24,420.18",
+      "change": "+3.53%",
+      "read": "미국 12/11→12/17. 목요일 +4.14%."
+    },
+    {
+      "item": "다우",
+      "previous": "48,993.88",
+      "current": "48,973.79",
+      "change": "-0.04%",
+      "read": "미국 12/11→12/17. 목요일 +2.21%."
+    },
+    {
+      "item": "Russell 2000",
+      "previous": "2,646.16",
+      "current": "2,667.86",
+      "change": "+0.82%",
+      "read": "미국 12/11→12/17. 목요일 +2.34%."
+    },
+    {
+      "item": "코스피",
+      "previous": "5,064.32",
+      "current": "5,150.48",
+      "change": "+1.70%",
+      "read": "한국 12/11→12/18. 금요일 -0.06%."
+    },
+    {
+      "item": "코스닥",
+      "previous": "707.88",
+      "current": "746.92",
+      "change": "+5.52%",
+      "read": "한국 12/11→12/18. 금요일 +0.47%."
+    }
+  ],
+  "globalRiskAssets": [
+    "17일 미국 IT는 +5.50%, 필수소비재는 +0.32%였다. 동일 거래일 나스닥 +4.14%가 Russell 2000 +2.34%를 앞섰다. 반등은 여러 업종으로 넓어졌고 속도는 기술주에 집중됐다.",
+    "VIX는 15일 25.40에서 17일 20.38로 빠졌지만 HY OAS는 16일 389bp로 11일 380bp보다 넓었다. 신용 지표의 시차가 있어 17일 기술주 급등 이후의 조달 조건은 아직 열려 있다."
+  ],
+  "globalVariables": [
+    "BOJ는 7대 2로 1.50%까지 올렸다. 기자회견 뒤 일본 10년물은 장중 2.72%에서 2.69%로 낮아졌고 엔화는 초기 강세 일부를 반납했다. 다카타·다무라 위원의 임기는 2027년 7월까지다. 삼성리서치는 두 위원 교체 이후 하반기 인상 성향이 약해질 수 있다고 봤다. 후임 인선과 춘투가 추가 인상 속도를 가른다.",
+    "중국은 11월 생산 +4.6%, 소매 +0.5% YoY, 1~11월 고정투자 -8.9%였다. 첨단 제조·수출이 내수 약세를 가렸고, 미·중 공급 협력이 실제 허가와 발주로 연결되기까지 시차가 남는다."
+  ],
+  "koreaMarket": [
+    "코스피는 16일 4,862.12에서 반등해 주말 5,150.48에 마감했다. 17일 기관 8,375억원 순매수와 상승 종목 575개가 반등을 지지했다. 18일 상승 종목은 389개로 줄었고 외국인은 11일째 순매도했다. 코스닥은 금요일 외국인과 기관이 함께 매수해 주간 5.51% 상승했다.",
+    "SK하이닉스 20조원 자사주 매입이 16일 사실상 마무리됐다. 국내 국고채는 16일 3년 3.475%, 10년 3.573%로 내려갔다가 17일 10년물이 3.645%로 반등했다. 미래대응기금의 39.4조원 전입과 신한의 국내 주식 배분 추정 12.7조원에는 편입·운용 일정 차이가 있다.",
+    "신한 Chartbook 19쪽의 12/11→12/18 발행분 판독에서 IT PER은 약 -1.6→-1.7σ, PBR은 -0.7→-0.8σ, 금융 PER은 +1.2→+0.8σ였다. 섹터별 배수의 기준 대비 위치이며 관측일·기준 기간은 도표에 미기재다."
+  ],
+  "industries": [
+    "Micron FY27 1분기 매출 636.13억달러(+366% YoY), 조정 GPM 87.0%, 조정 EPS 39.93달러였다. 다음 분기 매출 665~695억달러의 중간값은 680억달러로 전분기 대비 약 7% 늘어날 전망이다. 전분기의 +17%에서 둔화하는 데다 높은 마진이 이어지려면 서버용 가격과 물량이 유지돼야 한다.",
+    "DDR5 16Gb 현물은 지난주 금요일 55.833달러에서 52달러로 하락했다. 반면 신한은 Micron의 직전 분기 DRAM ASP 약 +10%, NAND ASP 약 +21%를 집계했다. HBM·서버 판매 비중 상승이 범용 가격 약세를 흡수하는 기간은 장기 계약 갱신과 공급 확대에 달렸다.",
+    "Oracle의 133억달러 환불 예정 부채는 기존 계약 조달이 되돌아갈 수 있는 사례다. Anthropic–Macquarie 55MW의 15년 임차와 Apple–Micron 약정은 구체적 수요다. 7MW 첫 과금, 구매약정의 생산 일정, 대체 고객의 선급금 조건이 공급망 수주를 실제 현금으로 바꾼다. 국내 전력·건설의 텍사스 사업 참여 여지는 정부의 76억달러 2차 투자 집행 의결로 커졌다."
+  ],
+  "validationNarrative": [
+    "신한 해외채권은 2027년 ECB 동결을 기본으로 두면서 1~2월 서비스 물가가 3%를 웃돌 경우 25bp 추가 인상 가능성을 열었다. ECB의 기본 물가 경로에는 에너지 공급 차질 완화가 들어 있다. 가스·전력과 임금이 전망보다 빠르게 튀면 인상 확률이 다시 높아질 수 있다.",
+    "신한 채권전략의 2000년·2018년 비교는 추가 인상 여지와 커브 평탄화가 공존할 수 있다는 해석이다. 17일 단기물이 더 많이 올랐지만 11→17일 10년–2년 금리차는 14→17bp였다. 하루 평탄화와 주간 스프레드 변화를 함께 둬야 한다.",
+    "Macro Trader가 16일 재인용한 BofA 11월 설문에서 기술주 순비중확대는 37→12%, 현금은 3.9→3.6%였다. 이는 이번 주 신규 수급 통계와 표본이 다르다. 다만 반도체의 이틀 급등과 미국 HY 확대가 공존한 점은 주식 로테이션과 조달 개선 사이의 차이를 설명한다."
+  ],
+  "portfolio": {
+    "review": "제공된 자료로 시장 판단을 복기했다. 실계좌의 포지션·성과·거래 기록은 미제공이다.",
+    "correct": "계약 수요와 조달 가시성을 따로 본 접근이 Oracle 환불 부채와 Micron 구매 약정의 동시 출현을 설명했다.",
+    "incorrect": "국내 매수 저변은 목요일에 넓어졌지만 금요일엔 대형 메모리와 코스피 상승 종목 수가 주춤했다.",
+    "risks": "연말 거래량 감소, 높은 할인율, AI 공급사 금융 부담, 국내 외국인 매도 지속.",
+    "stance": "차환 여력과 지급 조건이 뚜렷한 기업 중심의 선별 대응. 반도체는 현물과 계약의 전이 속도에 맞춰 위험을 배분한다.",
+    "changeCondition": "PCE 둔화와 HY 스프레드 축소, 외국인 매도 감소와 시장 폭 개선 중 두 축 이상이 맞물릴 때 반등의 지속 가능성이 커진다."
+  },
+  "hypothesisReview": {
+    "previousWeek": "2026-W50",
+    "items": [
+      {
+        "hypothesisId": "2026-W50-h1",
+        "verdict": "실패",
+        "evidence": "HY OAS 15일 391bp, 16일 389bp. Monarch 재개 시점 미공개.",
+        "reason": "376bp 상회가 이어져 신용 안정 기준을 충족하지 못했다.",
+        "missedVariables": "칩 공급 계약·수출 정책 발언이 현물 주가를 따로 끌어올렸다."
+      },
+      {
+        "hypothesisId": "2026-W50-h2",
+        "verdict": "부분 적중",
+        "evidence": "서비스 PPI +0.5%, 미국 2년 CMT 4.82%.",
+        "reason": "금리 하락이 제한됐지만 사전 반증선 4.85%는 17일 비교에서 닿지 않았다.",
+        "missedVariables": "유가가 주 후반 반등해 에너지 둔화가 지속된다는 전제가 약해졌다."
+      },
+      {
+        "hypothesisId": "2026-W50-h3",
+        "verdict": "부분 적중",
+        "evidence": "외국인 순매도 16일 9,418억→18일 2,909억원, 17일 코스피 상승 575개 대 하락 287개.",
+        "reason": "매도는 줄었으나 18일 코스피는 하락 종목이 더 많아 이틀 연속 폭 개선을 충족하지 못했다.",
+        "missedVariables": "기관 매수와 SK하이닉스 자사주 프로그램 종료."
+      },
+      {
+        "hypothesisId": "2026-W50-h4",
+        "verdict": "부분 적중",
+        "evidence": "Micron 조정 GPM 87%와 메모리 판매단가 상승, DDR5 현물 55.833→52달러.",
+        "reason": "고성능 제품의 이익은 유지됐지만 범용 현물 낙폭은 확대됐다.",
+        "missedVariables": "중국 수출 규제 및 소비자 제품의 수요 차이."
+      }
+    ]
+  },
+  "nextWeekHypotheses": [
+    {
+      "id": "2026-W51-h1",
+      "priority": "Primary",
+      "title": "PCE가 높은 단기금리를 누를 수 있는가",
+      "claim": "근원 비용이 둔화하고 금리도 함께 내려갈 때 반등의 자본비용 부담이 완화된다.",
+      "evidence": "PPI 서비스 +0.5%, 미국 2년 CMT 4.82%, 11월 소매판매 보합.",
+      "confirmation": "근원 PCE 월간 0.2% 이하와 발표 뒤 미 2년물 4.80% 하회.",
+      "falsification": "근원 PCE 월간 0.3% 이상과 미 2년물 4.85% 이상 동행.",
+      "path": "서비스 비용 → 정책 기대 → 단기금리·달러 → 주식 할인율.",
+      "assets": "미 2년·DXY·나스닥",
+      "reviewWindow": "2026-12-21~12-25"
+    },
+    {
+      "id": "2026-W51-h2",
+      "priority": "Primary",
+      "title": "반도체 반등이 신용·국내 시장 폭으로 번지는가",
+      "claim": "매도 소진에 그친 반등은 신용 스프레드와 국내 수급의 개선 없이 오래가기 어렵다.",
+      "evidence": "SOX 17일 +8.65%, HY 16일 389bp, 외국인 11거래일 순매도.",
+      "confirmation": "HY OAS 380bp 이하와 코스피 상승 종목 이틀 우위 또는 외국인 순매수 전환.",
+      "falsification": "HY 391bp 상회와 국내 외국인 일 1조원 이상 매도 재등장.",
+      "path": "자금조달 위험 → 위험선호 → 외국인·기관 현물 → 종목 확산.",
+      "assets": "HY·SOX·코스피",
+      "reviewWindow": "2026-12-21~12-25"
+    },
+    {
+      "id": "2026-W51-h3",
+      "priority": "Secondary",
+      "title": "DDR5 현물 약세가 계약가격까지 전해지는가",
+      "claim": "현물 약세가 계약에 번지면 출하량 증가에도 공급사 마진 기대가 낮아진다.",
+      "evidence": "DDR5 현물 52달러·월 -14.29%, Micron 조정 GPM 87%.",
+      "confirmation": "현물 추가 하락과 계약가 재협상·이익 추정 하향이 함께 관측.",
+      "falsification": "현물이 안정되고 계약 체결 가격·물량 가시성이 유지.",
+      "path": "현물 재고 → 계약가격 → 제품 마진 → 메모리 상대강도.",
+      "assets": "Micron·삼성전자·SK하이닉스",
+      "reviewWindow": "2026-12-21~12-25"
+    }
+  ],
+  "scenarioMap": {
+    "note": "성장과 물가 조합별 전달경로. 미국 금리와 국내 수급을 함께 비교했다.",
+    "scenarios": [
+      {
+        "name": "AI 출하 유지와 비용 완화",
+        "growth": "성장 견조",
+        "inflation": "물가 둔화",
+        "rates": "단기금리 하락",
+        "dollar": "약세 압력",
+        "equities": "이익 전망과 시장 폭 개선",
+        "korea": "외국인 매도 완화",
+        "portfolio": "조달 조건이 확보된 종목 중심"
+      },
+      {
+        "name": "AI 출하 유지와 에너지 재상승",
+        "growth": "성장 견조",
+        "inflation": "물가 재가속",
+        "rates": "추가 인상 기대 상승",
+        "dollar": "금리차 지지",
+        "equities": "기술주 이익·할인율 경합",
+        "korea": "수출 호조와 환율 부담",
+        "portfolio": "현금흐름 우량 기업 선호"
+      },
+      {
+        "name": "소비 둔화와 가격 완화",
+        "growth": "성장 둔화",
+        "inflation": "물가 둔화",
+        "rates": "장기채 강세",
+        "dollar": "금리 하락과 안전자산 수요 경합",
+        "equities": "실적 추정 하향",
+        "korea": "원화·수출 전망 압박",
+        "portfolio": "신용도와 현금 여력 중시"
+      },
+      {
+        "name": "설비 지연과 서비스 물가 고착",
+        "growth": "성장 둔화",
+        "inflation": "물가 재가속",
+        "rates": "단기금리 부담 지속",
+        "dollar": "위험회피 지지",
+        "equities": "스프레드와 할인율 동반 확대",
+        "korea": "외국인 매도·원화 동반 부담",
+        "portfolio": "차환 취약과 레버리지 비중 제한"
+      }
+    ]
+  },
+  "nextWeekEvents": [
+    {
+      "id": "2026-W51-kr-ppi",
+      "date": "2026-12-22",
+      "kst": "06:00",
+      "title": "한국 11월 생산자물가",
+      "importance": 2,
+      "consensus": "공표 전",
+      "previous": "10월 대비",
+      "checkpoints": [
+        "공산품·서비스 전가",
+        "수입 비용"
+      ],
+      "hypothesisIds": [
+        "2026-W51-h1"
+      ],
+      "path": "공급가격 → 국내 금리",
+      "source": "한국은행",
+      "sourceUrl": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775",
+      "koreaAttributionDate": "2026-12-22"
+    },
+    {
+      "id": "2026-W51-us-pce",
+      "date": "2026-12-23",
+      "kst": "22:30",
+      "title": "미국 11월 PCE·3분기 GDP 확정치",
+      "importance": 3,
+      "consensus": "공표 전",
+      "previous": "10월 근원 PCE 3.3% YoY·3분기 GDP 2차 4.3% SAAR",
+      "checkpoints": [
+        "근원 서비스와 실질소비",
+        "GDP의 소비·투자 기여"
+      ],
+      "hypothesisIds": [
+        "2026-W51-h1",
+        "2026-W51-h2"
+      ],
+      "path": "물가·소비 → 금리·신용 → 기술주",
+      "source": "BEA",
+      "sourceUrl": "https://www.bea.gov/news/schedule",
+      "koreaAttributionDate": "2026-12-24"
+    },
+    {
+      "id": "2026-W51-us-early",
+      "date": "2026-12-25",
+      "kst": "03:00",
+      "title": "미국 24일 정규장 조기 종료",
+      "importance": 2,
+      "consensus": "13:00 ET 종료",
+      "previous": "정규장 16:00 ET",
+      "checkpoints": [
+        "연말 거래량과 호가",
+        "대형주 변동성"
+      ],
+      "hypothesisIds": [
+        "2026-W51-h2"
+      ],
+      "path": "거래 깊이 → 가격 변동 → 다음 한국장",
+      "source": "Nasdaq",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "koreaAttributionDate": "2026-12-28"
+    }
+  ],
+  "nextWeekEventNarrative": [
+    "23일 발표에서 물가 둔화가 실질소비 둔화와 겹치면 국채와 회사채의 방향이 갈릴 수 있다. 미국 24일 조기 종료·25일 휴장 전후에는 거래량이 줄어 반도체 단기 등락의 정보 가치가 낮아질 수 있다."
+  ],
+  "conclusion": {
+    "environment": "미국 반도체와 국내 코스닥은 반등했고 정책금리·신용 스프레드는 부담으로 남았다.",
+    "bullCase": "근원 PCE 둔화와 HY OAS 축소가 외국인 매도 완화 및 시장 폭 확대로 이어지는 경우.",
+    "bearCase": "유가·서비스 비용 상승과 계약가격 하락이 할인율과 이익 전망을 동시에 압박하는 경우.",
+    "mainRisk": "AI 수요 기대가 높아진 상황에서 조달 비용과 선급금 환불이 현금 회수 시점을 늦추는 것.",
+    "keyVariable": "미 2년물, PCE 서비스, HY OAS, 국내 외국인 현물과 DDR5 현물·계약가.",
+    "stance": "채권은 금리와 신용을 함께 보고, 주식은 지급 조건과 이익 가시성에 따라 선별한다.",
+    "principle": "반등의 강도는 종목 폭과 신용이, 메모리 이익은 제품별 계약가격과 현금 유입이 가른다."
+  },
+  "timeline": [
+    {
+      "date": "12/14",
+      "text": "한국 코스피 5,131.24 반등. 미국 장후 Oracle 실적 공개."
+    },
+    {
+      "date": "12/15",
+      "text": "코스피 5,010.04. 미국 PPI 서비스 +0.5%, Oracle 10-Q에 환불 예정 선급금 공개."
+    },
+    {
+      "date": "12/16",
+      "text": "코스피 4,862.12에서 반등. 미국 소매판매 보합·생산 감소. Apple–Micron 메모리 약정."
+    },
+    {
+      "date": "12/17",
+      "text": "코스피 +2.26%. ECB 인상·BOE 동결. 미국 SOX +8.65%, 장후 Micron 실적."
+    },
+    {
+      "date": "12/18",
+      "text": "BOJ 1.50%, 코스피 5,150.48·코스닥 746.92. 코스피 외국인 11일 연속 매도."
+    }
+  ],
+  "verificationNote": "한국 18일 종가, 미국 17일 종가를 사용했다. 한국 금요일 수급과 종목 폭은 신한 마감표, 미국 OAS는 16일까지, Quant 값은 신한 18일 PDF 19쪽의 근사 판독이다. 전망치와 실제 공표치를 본문에 표시했다.",
+  "sourceDates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "sources": [
+    {
+      "title": "ECB 결정",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "title": "ECB 스태프 전망",
+      "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html"
+    },
+    {
+      "title": "BOE 12월 의사록",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "title": "BOJ 결정문",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "title": "Reuters 일본 장세",
+      "url": "https://au.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327"
+    },
+    {
+      "title": "미국 11월 PPI · BLS",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+    },
+    {
+      "title": "미국 11월 소매판매 · Census",
+      "url": "https://www.census.gov/retail/sales.html"
+    },
+    {
+      "title": "소매판매 세부 항목 · Reuters",
+      "url": "https://www.streetinsider.com/Reuters/US%2Bretail%2Bsales%2Bunchanged%2Bin%2BNovember%2Bas%2Bexpected/27482498.html"
+    },
+    {
+      "title": "미국 11월 산업생산 · 연준",
+      "url": "https://www.federalreserve.gov/releases/g17/20261216/g17.pdf"
+    },
+    {
+      "title": "미 신규 실업수당 · 노동부",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "title": "미 국채 CMT",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "title": "NY Fed Williams 연설",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"
+    },
+    {
+      "title": "Fed Bowman 연설",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
+      "title": "H.4.1 · 12월 17일 공표",
+      "url": "https://www.federalreserve.gov/releases/h41/current/"
+    },
+    {
+      "title": "미 재무부 TGA · 12월 15일",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261215.pdf"
+    },
+    {
+      "title": "SOFR · FRED",
+      "url": "https://fred.stlouisfed.org/data/SOFR"
+    },
+    {
+      "title": "IG OAS · ICE/FRED",
+      "url": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
+    },
+    {
+      "title": "HY OAS · ICE/FRED",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+      "title": "미 증시 12월 11일 · AP",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+    },
+    {
+      "title": "미 증시 12월 17일 · AP",
+      "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
+    },
+    {
+      "title": "미래에셋 12월 18일 · 17일자 FICC",
+      "url": "https://securities.miraeasset.com/bbs/download/2149092.pdf?attachmentId=2149092"
+    },
+    {
+      "title": "미 상원 수출통제 청문회",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    },
+    {
+      "title": "미 상원 청문회 취재 · Axios",
+      "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+    },
+    {
+      "title": "Micron FY27 1분기 SEC 공시",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+    },
+    {
+      "title": "Micron 시간외 · Dow Jones",
+      "url": "https://au.marketscreener.com/news/asian-stocks-lose-steam-as-micron-guidance-puts-damper-on-tech-optimism-2nd-update-ce7850ddd18af221"
+    },
+    {
+      "title": "Apple 메모리 약정",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    },
+    {
+      "title": "Oracle 분기 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    },
+    {
+      "title": "Anthropic 조달 협의 보도",
+      "url": "https://ca.finance.yahoo.com/news/anthropic-talks-buy-17-bln-054520701.html"
+    },
+    {
+      "title": "중국 국가통계국 11월 실물",
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html"
+    },
+    {
+      "title": "국내 18일 종가",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261218124900008"
+    },
+    {
+      "title": "국내 18일 장중·외환",
+      "url": "https://www.pointdaily.co.kr/news/articleViewAmp.html?idxno=330604"
+    },
+    {
+      "title": "텍사스 발전 프로젝트 정부 발표",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978328"
+    },
+    {
+      "title": "미래대응기금 정부 발표",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978317"
+    },
+    {
+      "title": "한국은행 공표 일정",
+      "url": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775"
+    },
+    {
+      "title": "미 BEA 공표 일정",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "title": "나스닥 휴장 일정",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    },
+    {
+      "title": "미 10년 BEI · FRED",
+      "url": "https://fred.stlouisfed.org/data/T10YIE"
+    },
+    {
+      "title": "일본은행 위원 임기 · Asset Management One",
+      "url": "https://www.am-one.co.jp/pdf/english/194/Market_Outlook_Japan%202027.pdf#page=12"
+    },
+    {
+      "title": "신한 Weekly Insight Chartbook 12월 18일 19쪽",
+      "url": "data/quant/sources/2026-12-18-p19.png"
+    }
+  ]
+});
