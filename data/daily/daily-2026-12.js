@@ -1399,3 +1399,97 @@ Object.assign(window.MARKET_LEDGER.dailyAddenda,{
     "conclusion": "외국인 매도와 마이크론 가이던스 경계가 겹쳐 5,200선 안착이 밀렸다. 원·달러가 1,338.1원으로 내려 환율 부담은 줄었다."
   }
 });
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-21",
+  "month": "2026년 12월",
+  "createdAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "title": "코스피 5,290 · 기관 1.30조원 매수, 수출 +83.5%와 DDR5 -15.39%",
+  "tags": [
+    "외국인",
+    "반도체 수출",
+    "DDR5",
+    "자동차·로봇",
+    "국고채 수급",
+    "AI 칩 수출통제"
+  ],
+  "lead": [
+    "코스피 5,290.34(+2.72%), 코스닥 759.19(+1.64%). 기관이 코스피에서 1조 2,981억원을 사들였고 삼성전자 +4.2%, 현대차 +15.2%가 지수를 밀었다. 외국인은 12거래일째 팔았다.",
+    "12월 1~20일 수출은 +83.5%, 반도체는 +237.3%였다. 같은 날 DDR5 현물은 51.333달러로 한 달 새 15.39% 떨어졌다. 수출 호조 속에서도 범용 메모리 가격과 차기 계약에는 압력이 남았다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감 · 코스피 5,290, 기관 +1.30조원",
+      "paragraphs": [
+        "<strong>코스피 5,212.94 출발, 저점 5,156.03, 고점 5,305.79, 종가 5,290.34.</strong> 코스닥은 759.19로 1.64% 올랐다. 상승·하락 종목은 코스피 576·286개, 코스닥 1,080·578개였다. 신한 마감표에서 코스피 기관 +1조 2,981억원, 외국인 -4,239억원, 개인 -9,032억원이었다. 코스닥은 기관 +1,285억원, 외국인 -1,026억원, 개인 +47억원이었다. <a href=\"https://kr.investing.com/indices/kospi-historical-data\" target=\"_blank\" rel=\"noopener noreferrer\">코스피 일별 가격</a> · 신한 마감 시황 1쪽",
+        "<strong>현대차 +15.2%, 현대오토에버 +13.7%, 기아 +7.2%.</strong> 신한은 미국의 중국산 자동차 규제에 따른 반사이익 기대와 CES 로봇 발표를 상승 배경으로 꼽았다. 삼성전자 +4.2%, SK하이닉스 +1.8%로 대형 메모리주가 반등했다. 원전 협력 기대에 두산에너빌리티는 3.0% 올랐고 한화오션은 1.9% 내렸다. 비대면 진료 시행을 앞둔 마크로젠은 상한가를 기록했다. 신한 마감 시황 1쪽.",
+        "<strong>지난주 외국인 현물 -5.5조원, 코스피200 선물 +2.1조원.</strong> 코스피 현물은 -5.4조원, 반도체는 -3.2조원이었다. 기관은 전체 현물 +2.6조원으로 순매수 전환했고 반도체 +9,204억원, 자동차 +3,278억원을 담았다. 개인 ETF 순매수는 7,705억원에서 3,623억원으로 줄었다. 지수 선물 매수 확대에도 월요일 외국인 현물 매도는 이어졌다. <a href=\"https://han.gl/OEjNb\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 Weekly Flow 14~18일</a>"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "미국 금요일 · S&P 500 +1.46%, SOX +0.14%",
+      "paragraphs": [
+        "<strong>S&P 500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 다우 49,574.63(+1.23%).</strong> 옵션 만기일에 S&P 500 11개 업종이 모두 올랐다. 에너지 +2.37%, 경기소비재 +2.10%, IT +1.78%였고 VIX는 17.39로 14.67% 낮아졌다. 18일 종가까지 주간 수익률은 S&P 500 +3.33%, 나스닥 +5.51%였다. 미시간대 소비심리는 51.5에서 56.4로 올랐고 1년 기대인플레이션은 3.7%에서 3.5%로 내렸다. 같은 날 발표된 11월 경기선행지수는 전월 대비 0.5% 떨어졌다. <a href=\"https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac\" target=\"_blank\" rel=\"noopener noreferrer\">AP 정규장·주간 종가</a> · <a href=\"https://securities.miraeasset.com/bbs/download/2149128.pdf?attachmentId=2149128\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 21일 브리핑</a>",
+        "<strong>SOX 10,194.41(+0.14%), Micron -6.22%, Sandisk -4.38%.</strong> 메모리주는 지수 반등에서 소외됐다. Anthropic은 나스닥100 편입 직전 12.78% 올랐고 편입은 21일 미국 개장 전에 적용됐다. 지수 추종 수요가 생기는 날이므로 주가 반응만으로 고객 주문의 변화를 읽기 어렵다. 미 2년물 4.811%, 10년물 4.975%, 달러인덱스 106.292, WTI 1월물 80.69달러였다. <a href=\"https://indexes.nasdaqomx.com/Index/History/SOX?selectedDate=12%2F18%2F2026\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq SOX 가격</a> · <a href=\"https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual\" target=\"_blank\" rel=\"noopener noreferrer\">Nasdaq 편입 발표</a> · <a href=\"https://securities.miraeasset.com/bbs/download/2149128.pdf?attachmentId=2149128\" target=\"_blank\" rel=\"noopener noreferrer\">미래에셋 21일 브리핑</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "메모리 · 수출 +237.3%, DDR5 월간 -15.39%",
+      "paragraphs": [
+        "<strong>12월 1~20일 수출 788.58억달러(+83.5%), 반도체 392.79억달러(+237.3%).</strong> 반도체가 전체 수출의 49.8%를 차지했고 조업일수를 반영한 일평균 수출은 95.4% 늘었다. 삼성리서치의 월간 +86% 내외는 20일 이후 출하를 포함한 추정이다. <a href=\"https://www.yna.co.kr/view/AKR20261221025951002\" target=\"_blank\" rel=\"noopener noreferrer\">관세청 수출 잠정치</a> · 삼성리서치 정성태",
+        "<strong>DDR5 16Gb 51.333달러(일 -1.28%, 주 -6.38%, 월 -15.39%).</strong> DDR4 8Gb 37.073달러와 NAND MLC 64Gb 45.333달러는 일간 보합이었다. 중국의 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스에 장기 DRAM·NAND 계약 물량 축소를 요청했다는 보도가 나왔다. 요청이 계약 변경으로 이어지면 범용 메모리 판매가격과 공급사 손익에 압력이 커진다. 마이크론이 설명한 2027년 HBM 물량 소진은 고부가 제품의 수요를 보여준다. 제품과 고객 구성이 달라 범용 현물 하락과 HBM 계약 강세가 동시에 이어질 수 있다. <a href=\"https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix/\" target=\"_blank\" rel=\"noopener noreferrer\">장기계약 협상 원보도</a> · 신한 IT 21일 · DRAMeXchange",
+        "<strong>대덕전자 반도체 기판 5,040억원 추가 투자, 삼성전기 루빈용 기판 샘플 투입 보도.</strong> 증설은 향후 공급 능력을 늘리고 샘플은 고객 인증의 출발점이다. 기판 업체 이익은 실제 수주와 양산 가동률에 달렸다. <a href=\"https://www.bloter.net/news/articleViewAmp.html?idxno=681862\" target=\"_blank\" rel=\"noopener noreferrer\">대덕전자 투자 공시 보도</a> · <a href=\"https://alie.kr/7x9lXwT\" target=\"_blank\" rel=\"noopener noreferrer\">삼성전기 기판 보도</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "AI 수출통제 · 미국 상원 통과, 싱가포르 별도 조사",
+      "paragraphs": [
+        "<strong>미 상원이 20일 AI 칩 수출통제 패키지를 이의 없이 통과시켰다.</strong> 첨단 칩 허가에 대한 의회 감독과 동맹국 장비 통제 공조가 법안에 포함됐다. 한국장 마감 때 하원 절차가 남아 있었다. 별도로 싱가포르 내무부는 21일 공개한 인터뷰에서 검찰이 Megaspeed에 추가 조치를 취할 법적 근거를 찾았고 당국이 회사와 관련 기업을 들여다볼 조사관을 선임하기로 했다고 밝혔다. 추가 조사와 의회 절차가 진행되는 동안 신규 주문의 매출 전환 시점은 고객·거래 조건과 실제 허가에 달렸다. <a href=\"https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/\" target=\"_blank\" rel=\"noopener noreferrer\">미 상원 통과 발표</a> · <a href=\"https://www.mha.gov.sg/media-room/newsroom/transcript-of-senior-minister-k-shanmugam-interview-with-cna-regarding-chips-related-issues-on-17-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">싱가포르 내무부 인터뷰</a>"
+      ]
+    },
+    {
+      "no": "06",
+      "title": "채권·환율 · 국고 3년 3.528%, 원·달러 1,332.4원",
+      "paragraphs": [
+        "<strong>국고 3년 3.528%(-1.5bp), 10년 3.671%(-0.6bp), 서울 15:30 원·달러 1,332.4원(-5.7원).</strong> YIELD & SPREAD에 공유된 FI Weekly에서 2020년대 수급의 설명 비중은 단기 25.9%, 중기 40.7%, 장기 54.6%였다. 수급 요인을 100으로 놓으면 발행량 32~38%, 외국인 국채선물 31~41%였다. 기준금리 서베이를 넣은 분석에서는 통화정책이 전 구간에서 가장 컸다. 장기 발행 부담을 보면서도 기준금리 기대 변화의 영향을 함께 반영할 근거다. <a href=\"https://www.yna.co.kr/view/AKR20261221139300008?section=economy%2Ffinance\" target=\"_blank\" rel=\"noopener noreferrer\">국고채 마감</a> · <a href=\"https://www.news2day.co.kr/article/20261221500227?site_preference=mobile\" target=\"_blank\" rel=\"noopener noreferrer\">서울 환율 마감</a> · FI Weekly",
+        "<strong>BOJ 1.50% 인상 뒤 18일 뉴욕에서 엔화는 달러당 161엔대였다.</strong> 신한 해외채권은 인상 자체보다 후속 인상의 속도가 중요하다고 봤다. 중국은 21일 1년 LPR 3.0%, 5년 LPR 3.5%를 유지했다. <a href=\"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">BOJ 결정</a> · <a href=\"https://www.mizuhobank.co.jp/market/pdf/daily/Newreport20261221.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">미즈호 18일 환율</a> · <a href=\"https://www.cctvplus.com/news/20261221/8513812.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">중국 LPR</a> · 신한 해외채권 1쪽"
+      ]
+    },
+    {
+      "no": "07",
+      "title": "AI 자금 · 운영 자산에 6억달러 약정",
+      "paragraphs": [
+        "<strong>APG는 Digital Realty 북미 데이터센터 전략에 6억달러를 약정했다.</strong> 14일 공표한 거래의 대상은 운영이 안정된 데이터센터 자산이다. 21일 LP Tracker가 소개한 이 약정으로 운용 중 자산에 대한 기관 수요가 드러났다. 신규 프로젝트는 착공·임차·가동 시점의 불확실성까지 부담하므로 같은 조건으로 자금을 조달할 수 있다고 보기 어렵다. <a href=\"https://www.digitalrealty.com/about/newsroom/press-releases/3420645/apg-anchors-digital-realty-s-stabilized-hyperscale-data-center-strategy\" target=\"_blank\" rel=\"noopener noreferrer\">Digital Realty 14일 발표</a> · YIELD & SPREAD LP Tracker"
+      ]
+    }
+  ],
+  "watch": [
+    "12월 22일 06:00 한국 11월 생산자물가. 에너지 비용 하락이 제조업·서비스까지 확산되면 국내 금리 부담이 줄 수 있다.",
+    "12월 23일 22:30 미국 11월 PCE와 3분기 GDP 확정치. 근원 물가가 둔화하면 4.8%대 미국 2년물의 상방 압력이 약해질 수 있다. <a href=\"https://www.bea.gov/news/schedule?full=1\" target=\"_blank\" rel=\"noopener noreferrer\">미 BEA 일정</a>"
+  ]
+});
+Object.assign(window.MARKET_LEDGER.dailyAddenda,{
+  "2026-12-21": {
+    "changes": {
+      "maintained": [
+        "코스피 외국인은 12거래일 연속 순매도했고 DDR5 현물은 52달러에서 51.333달러로 더 내렸다."
+      ],
+      "new": [
+        "기관 코스피 순매수가 4,228억원에서 1조 2,981억원으로 늘어 코스피가 5,290.34까지 반등했다.",
+        "12월 1~20일 반도체가 전체 수출의 49.8%를 차지했고 월말 수출 증가율은 삼성리서치가 약 86%로 추정했다."
+      ]
+    },
+    "assessment": [
+      "기관 수급이 반도체와 자동차를 함께 밀어 올렸다. 외국인 현물 매도와 범용 메모리 현물가격 하락이 이어져 상승 폭을 누가 떠받치는지와 이익 추정의 지속성이 관건이다."
+    ],
+    "implications": [
+      "DDR5 현물 약세가 장기 계약의 판가나 수량 수정으로 이어지면 수출 호조에도 메모리 이익 추정이 낮아질 수 있다. HBM 수주와 실제 출하는 범용 가격 하락을 상쇄할 수 있다."
+    ],
+    "conclusion": "코스피는 기관 수급과 반도체 수출에 힘입어 5,300선에 접근했다. 외국인 현물 매도와 DDR5 하락이 이어져 지수 반등에 수급·가격의 동반 회복은 아직 나타나지 않았다."
+  }
+});

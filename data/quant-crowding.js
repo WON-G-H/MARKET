@@ -1,7 +1,7 @@
 window.MARKET_LEDGER = window.MARKET_LEDGER || {};
 window.MARKET_LEDGER.quantCrowding = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "seriesId": "mirae-market-crowding",
   "title": "미래에셋 시장·업종 쏠림 모니터",
   "methodology": {
@@ -411,6 +411,196 @@ window.MARKET_LEDGER.quantCrowding = {
         }
       ],
       "note": "현물·선물·옵션·ETF는 상품 및 집계 범위별 수치다. 12월 10일 만기 후 KOSPI200 선물 미결제약정은 14.4만 계약이었다. 원문이 조원 단위로 제시한 값은 원문 정밀도를 유지해 억원으로 환산했다."
+    },
+    {
+      "id": "mirae-flow-2026-12-14-18",
+      "publishedAt": "2026-12-21",
+      "publishedTime": "09:40",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "publisher": "미래에셋증권 김석환·윤재홍",
+      "url": "https://han.gl/OEjNb",
+      "verification": "사용자 제공 텔레그램 전문 · 연결 PDF 미열람",
+      "unit": "억원 · 기간/시장/상품별 범위 표시",
+      "rows": [
+        {
+          "group": "현물",
+          "scope": "전체 시장 · 5거래일",
+          "actor": "외국인",
+          "value": -55000,
+          "comparison": "순매도 지속 · 원문 5.5조원"
+        },
+        {
+          "group": "현물",
+          "scope": "KOSPI · 5거래일",
+          "actor": "외국인",
+          "value": -54000,
+          "comparison": "원문 5.4조원"
+        },
+        {
+          "group": "현물",
+          "scope": "전체 시장 · 5거래일",
+          "actor": "기관",
+          "value": 26000,
+          "comparison": "순매수 전환 · 원문 2.6조원"
+        },
+        {
+          "group": "프로그램",
+          "scope": "비차익 · 5거래일",
+          "actor": "전체",
+          "value": -20000,
+          "comparison": "순매도 지속 · 12/15 하루 -2.6조원"
+        },
+        {
+          "group": "선물",
+          "scope": "KOSPI200 Big+Mini · 5거래일",
+          "actor": "외국인",
+          "value": 21000,
+          "comparison": "순매수 확대 · 원문 2.1조원"
+        },
+        {
+          "group": "선물",
+          "scope": "KOSPI200 Big+Mini · 5거래일",
+          "actor": "금융투자",
+          "value": -33000,
+          "comparison": "순매도 전환 · 원문 3.3조원"
+        },
+        {
+          "group": "옵션",
+          "scope": "KOSPI200 콜 Big+Mini · 5거래일",
+          "actor": "외국인",
+          "value": 269,
+          "comparison": "순매수 지속"
+        },
+        {
+          "group": "옵션",
+          "scope": "KOSPI200 풋 Big+Mini · 5거래일",
+          "actor": "외국인",
+          "value": 51,
+          "comparison": "순매수 전환"
+        },
+        {
+          "group": "옵션",
+          "scope": "KOSPI200 콜 Big+Mini · 5거래일",
+          "actor": "금융투자",
+          "value": -280,
+          "comparison": "순매도 전환"
+        },
+        {
+          "group": "종목선물",
+          "scope": "SK하이닉스 · 5거래일",
+          "actor": "외국인",
+          "value": -2104,
+          "comparison": "순매도"
+        },
+        {
+          "group": "종목선물",
+          "scope": "삼성전자 · 5거래일",
+          "actor": "외국인",
+          "value": -485,
+          "comparison": "순매도"
+        },
+        {
+          "group": "종목선물",
+          "scope": "삼성전기 · 5거래일",
+          "actor": "외국인",
+          "value": 584,
+          "comparison": "순매수 전환"
+        },
+        {
+          "group": "ETF",
+          "scope": "전체 자산 · 5거래일",
+          "actor": "개인",
+          "value": 3623,
+          "comparison": "직전 7,705억원보다 감소"
+        },
+        {
+          "group": "ETF",
+          "scope": "한국 주식형 · 5거래일",
+          "actor": "개인",
+          "value": -11,
+          "comparison": "순매도 전환"
+        },
+        {
+          "group": "ETF",
+          "scope": "해외 주식형 · 5거래일",
+          "actor": "개인",
+          "value": 955,
+          "comparison": "순매수 지속"
+        },
+        {
+          "group": "ETF",
+          "scope": "금리물 · 5거래일",
+          "actor": "개인",
+          "value": 2246,
+          "comparison": "순매수 확대"
+        },
+        {
+          "group": "ETF",
+          "scope": "한국 대표 지수 · 5거래일",
+          "actor": "개인",
+          "value": 177,
+          "comparison": "순매수 축소"
+        },
+        {
+          "group": "ETF",
+          "scope": "대형(코스피) · 5거래일",
+          "actor": "개인",
+          "value": 1027,
+          "comparison": "한국 대표 지수 세부"
+        },
+        {
+          "group": "ETF",
+          "scope": "중소형(코스닥) · 5거래일",
+          "actor": "개인",
+          "value": -853,
+          "comparison": "한국 대표 지수 세부"
+        },
+        {
+          "group": "ETF",
+          "scope": "반도체 · 5거래일",
+          "actor": "개인",
+          "value": -593,
+          "comparison": "순매도 전환"
+        }
+      ],
+      "industryFlows": [
+        {
+          "actor": "외국인",
+          "items": [
+            [
+              "반도체",
+              -32000
+            ],
+            [
+              "자동차",
+              -3020
+            ],
+            [
+              "증권",
+              -2673
+            ]
+          ]
+        },
+        {
+          "actor": "기관",
+          "items": [
+            [
+              "반도체",
+              9204
+            ],
+            [
+              "자동차",
+              3278
+            ],
+            [
+              "건강관리",
+              3265
+            ]
+          ]
+        }
+      ],
+      "note": "KOSPI200 선물 미결제약정은 만기 이후 15.5만 계약으로 늘었다. 현물·선물·옵션·ETF는 상품과 범위가 다르며, 조원 단위 원문은 정밀도를 유지해 억원으로 환산했다."
     }
   ]
 };

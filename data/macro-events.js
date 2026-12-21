@@ -9919,3 +9919,54 @@ window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-17";
   event.updatedAt = event.casebook.editedAt = "2026-12-18";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-18";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec21-chip-bill",
+    "title": "상원 첨단 AI 칩 수출통제 패키지 가결",
+    "publisher": "AP",
+    "publishedAt": "2026-12-20",
+    "observedAt": "미국 20일 상원",
+    "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+    "verification": "상원 통과와 하원 절차를 구분"
+  },
+  {
+    "id": "dec21-singapore-agc",
+    "title": "K Shanmugam CNA 인터뷰",
+    "publisher": "싱가포르 내무부",
+    "publishedAt": "2026-12-21",
+    "observedAt": "17일 인터뷰·21일 공개",
+    "url": "https://www.mha.gov.sg/media-room/newsroom/transcript-of-senior-minister-k-shanmugam-interview-with-cna-regarding-chips-related-issues-on-17-december-2026/",
+    "verification": "내무부 원문"
+  },
+  {
+    "id": "dec21-memory-lta",
+    "title": "중국 고객 장기 메모리 구매 물량 축소 요청 보도",
+    "publisher": "The Information",
+    "publishedAt": "2026-12-17",
+    "observedAt": "17일 보도·20일 TNBfolio 공유",
+    "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix/",
+    "verification": "원보도 · 협의 결과 미공개"
+  }
+]);
+  const section = {
+  "title": "12월 21일 후속 · 미국 상원은 규제 법안 통과, 싱가포르는 Megaspeed 조사 확대",
+  "paragraphs": [
+    "미 상원이 20일 첨단 AI 칩 수출통제 패키지를 이의 없이 통과시켰다. AI OVERWATCH와 MATCH 등의 조치는 의회 감독과 동맹국 장비 통제 공조를 강화한다. 21일 한국장 마감 때 하원 절차가 남았다.",
+    "싱가포르 내무부가 21일 공개한 인터뷰에서 검찰은 Megaspeed 추가 조치의 법적 근거를 찾았고 당국은 회사와 관련 기업의 경영·재무 조사를 확대하기로 했다. 추가 조치의 범위와 조사 결과는 공개되지 않았다.",
+    "중국 대형 클라우드 사업자가 삼성전자·SK하이닉스의 장기 DRAM·NAND 구매 물량 축소를 요구했다는 보도가 나왔다. 계약 수정 여부는 미공개다. 국내 21일 삼성전자 +4.2%, SK하이닉스 +1.8%로 반등했고 DDR5 현물은 전일 대비 1.28% 내렸다. 주가에는 기관 매수와 수출 호조가 겹쳤고, 고객의 구매 축소 요구가 향후 출하량에 미칠 영향은 계약 조건에 달렸다."
+  ],
+  "sourceIds": [
+    "dec21-chip-bill",
+    "dec21-singapore-agc",
+    "dec21-memory-lta"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-21",...section});
+  event.timeline.push({at:"2026-12-21",session:"미국 20일 상원 · 싱가포르 21일 공개 · 한국 21일 마감",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-21";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-21";
