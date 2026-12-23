@@ -1,7 +1,7 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-12-21T14:32:14.587756+00:00",
-  "today": "2026-12-21",
+  "checkedAt": "2026-12-23T14:41:01.027132+00:00",
+  "today": "2026-12-23",
   "status": "partial",
   "sources": {
     "bea": {
@@ -15,7 +15,7 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "d3a01843bc082cc33e046cf98334d86ad664d7adff834a34502ba98178069a08",
+      "sha256": "9a567b26015b81189a418bd6b0f9a9d700ce19e6ce0e8dad689a9e21be0d5e7d",
       "events": 3
     },
     "te": {
@@ -3153,7 +3153,7 @@ window.MARKET_LEDGER.calendarLive={
       "category": "물가",
       "importance": 2,
       "country": "미국",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "previous": "확인 필요",
       "consensus": "확인 필요",
       "actual": "확인 필요",
@@ -3185,7 +3185,7 @@ window.MARKET_LEDGER.calendarLive={
       "category": "경기",
       "importance": 2,
       "country": "미국",
-      "status": "발표 예정",
+      "status": "예정시각 경과 · 발표 여부 확인 필요",
       "previous": "확인 필요",
       "consensus": "확인 필요",
       "actual": "확인 필요",

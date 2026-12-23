@@ -9970,3 +9970,132 @@ window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-18";
   event.updatedAt = event.casebook.editedAt = "2026-12-21";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-21";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec23-house-export",
+    "title": "수출통제 현대화법 하원 표결",
+    "publisher": "미 하원 외교위원회",
+    "publishedAt": "2026-12-21",
+    "observedAt": "미국 21일 장후",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+    "verification": "하원 발표 331대 0"
+  },
+  {
+    "id": "dec23-nvda-aa-minus",
+    "title": "NVIDIA 장기 발행자 등급 AA- 하향",
+    "publisher": "S&P Global Ratings",
+    "publishedAt": "2026-12-22",
+    "observedAt": "미국 22일 12:02 EST",
+    "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
+    "verification": "공식 등급·전망 평가"
+  },
+  {
+    "id": "dec23-us22-regular",
+    "title": "미국 22일 정규장",
+    "publisher": "Associated Press",
+    "publishedAt": "2026-12-22",
+    "observedAt": "미국 22일 마감",
+    "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+    "verification": "정규장 지수 · 개별주·SOX는 첨부 신한 및 SAVE 대조"
+  }
+]);
+  const section = {
+  "title": "12월 22~23일 후속 · 하원 331대 0 가결, S&P AA- 하향",
+  "paragraphs": [
+    "미 하원이 21일 정규장 종료 뒤 수출통제 현대화법을 331대 0으로 가결했다. 한국 22일 삼성전자 -3.6%, SK하이닉스 -5.2%였다. 하원 표결은 전날 상원 만장일치에 이은 절차였으며, 대통령 서명과 세부 규정 적용이 남았다.",
+    "미국 22일 12:02 EST S&P가 엔비디아 장기 발행자 등급을 AA에서 AA-로 낮추고 전망을 부정적으로 제시했다. 감독·내부통제 취약점, 수출 규제 관련 조사와 평판 위험이 반영됐다. S&P는 경쟁력과 재무 기반은 견조하다고 평가했다. 같은 날 정규장에서 엔비디아 -4.6%, SOX -4.57%였다. 하원 표결과 5%대 10년물도 가격에 영향을 준 만큼 주가 하락을 등급 변화에만 귀속하기 어렵다.",
+    "한국 23일에는 삼성전자 +1.1%, SK하이닉스 -0.4%로 반응이 갈렸다. 신용 등급이 투자적격 상위권을 유지하면서도 고객 금융 지원과 수출 허가의 조건에 따라 매출 시점과 자금 비용이 바뀔 수 있다."
+  ],
+  "sourceIds": [
+    "dec23-house-export",
+    "dec23-nvda-aa-minus",
+    "dec23-us22-regular"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-23",...section});
+  event.timeline.push({at:"2026-12-23",session:"미국 21일 장후 하원 · 미국 22일 등급 · 한국 22~23일",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-23";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-december-fed-dot-plot");
+  event.sources.push(...[
+  {
+    "id": "dec23-bea-pce",
+    "title": "11월 개인소득·소비지출",
+    "publisher": "BEA",
+    "publishedAt": "2026-12-23",
+    "observedAt": "2026년 11월 · 한국 23일 22:30",
+    "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1",
+    "verification": "헤드라인·근원 PCE 및 수정치"
+  },
+  {
+    "id": "dec23-bea-gdp",
+    "title": "3분기 실질 GDP 3차 추정",
+    "publisher": "BEA",
+    "publishedAt": "2026-12-23",
+    "observedAt": "2026년 3분기 · 한국 23일 22:30",
+    "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1",
+    "verification": "전분기 대비 연율"
+  }
+]);
+  const section = {
+  "title": "12월 23일 후속 · 근원 PCE 3.4%, 3분기 GDP 연율 4.3%",
+  "paragraphs": [
+    "BEA의 11월 PCE 헤드라인은 전월 대비 +0.1%·전년 대비 +3.8%였다. 근원은 전월 대비 +0.2%·전년 대비 +3.4%로 10월 3.3%보다 높았다. YIELD & SPREAD 집계의 주거·에너지 제외 서비스는 3.73%에서 3.84%로 올랐다. 에너지 가격이 빠진 가운데 서비스가 근원 물가를 지탱했다.",
+    "BEA의 3분기 실질 GDP 3차 추정은 전분기 대비 연율 4.3%로 직전 추정과 같았다. 월간 근원 상승률은 낮아졌지만 전년비 서비스 물가와 성장률은 연준의 추가 긴축 경계를 뒷받침한다. 공개가 한국장 마감 뒤였고 미국 23일 종가도 아직 나오지 않은 시점이다."
+  ],
+  "sourceIds": [
+    "dec23-bea-pce",
+    "dec23-bea-gdp"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-23",...section});
+  event.timeline.push({at:"2026-12-23",session:"미국 23일 08:30 EST · 한국 23일 22:30",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-23";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-30-us-repo-funding-pressure");
+  event.sources.push(...[
+  {
+    "id": "dec23-nyfed-sofr",
+    "title": "SOFR·TGCR·EFFR",
+    "publisher": "뉴욕 연은",
+    "publishedAt": "2026-12-22",
+    "observedAt": "미국 21일",
+    "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+    "verification": "익일물 금리 및 백분위 · YIELD & SPREAD 집계 대조"
+  },
+  {
+    "id": "dec23-tga-dts",
+    "title": "Daily Treasury Statement 12월 21일",
+    "publisher": "미 재무부",
+    "publishedAt": "2026-12-22",
+    "observedAt": "미국 21일 잔액",
+    "url": "https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261221.pdf",
+    "verification": "납세·출납 집계와 시점 잔액"
+  }
+]);
+  const section = {
+  "title": "12월 23일 후속 · SOFR–IORB +2bp, 납세 전보다 높은 수준",
+  "paragraphs": [
+    "미국 21일 SOFR은 4.17%, IORB는 4.15%였다. 스프레드는 15일 +5bp에서 +2bp로 좁아졌지만 납세 뒤 5거래일 연속 양수였다. TGCR과 EFFR은 4.14%였다. SOFR 상위 1% 거래금리는 4.24%로 SRF 4.25% 아래에 머물렀다.",
+    "TGA는 18일 9,017억달러에서 21일 9,162억달러로 늘었다. YIELD & SPREAD 집계의 SRF 이용은 18일 10억달러 외에 미미했다. 당일 지표는 광범위한 자금 경색보다 제한된 담보 자금 압력과 맞는다. YIELD & SPREAD가 비교한 전년 12월 말에는 31일 SRF 이용 746억달러와 SOFR–IORB +22bp가 나타났다. 올해도 결제 수요가 몰리는 기간에 스프레드와 SRF 이용이 동시에 오르면 국면이 달라진다."
+  ],
+  "sourceIds": [
+    "dec23-nyfed-sofr",
+    "dec23-tga-dts"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-23",...section});
+  event.timeline.push({at:"2026-12-23",session:"미국 15~21일 단기자금 관측 · 한국 23일 자료",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-23";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-23";

@@ -2252,3 +2252,47 @@ Object.assign(window.MARKET_LEDGER.korea.current,{
     }
   ]
 });
+
+Object.assign(window.MARKET_LEDGER.korea,{
+  "asOf": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "verificationNote": "신한 23일 마감표 · 원·달러 서울 15:30"
+});
+Object.assign(window.MARKET_LEDGER.korea.current,{
+  "asOf": "2026-12-23",
+  "narrative": "코스피 <strong>5,223.44(+0.97%)</strong>, 코스닥 <strong>740.53(-0.50%)</strong>. 코스피는 5,312.77까지 올랐으나 외국인이 마감 순매도로 돌아서며 상승폭을 줄였다. 원전·산업재 주도로 코스피 682개 종목이 올랐다. 원·달러는 1,338.9원(-0.4원)이었다.",
+  "flows": [
+    {
+      "actor": "외국인",
+      "focus": "장중 매수 뒤 마감 순매도",
+      "reading": "코스피 -27억원(14거래일째) · 코스닥 -862억원."
+    },
+    {
+      "actor": "기관",
+      "focus": "코스피 9,590억원 순매수",
+      "reading": "코스피 +9,590억원 · 코스닥 -534억원."
+    },
+    {
+      "actor": "개인",
+      "focus": "코스닥 순매수",
+      "reading": "코스피 -9,835억원 · 코스닥 +1,292억원."
+    }
+  ],
+  "sectors": [
+    {
+      "name": "원전",
+      "state": "EU 지원 승인",
+      "detail": "두산에너빌리티 +7.7%, 한전기술 +10.2%. EU가 두코바니 신규 원전 2기의 체코 정부 지원을 승인했다."
+    },
+    {
+      "name": "반도체",
+      "state": "삼성전자·하이닉스 엇갈림",
+      "detail": "삼성전자 +1.1%, SK하이닉스 -0.4%. 미국 SOX는 전일 4.57% 하락했다."
+    },
+    {
+      "name": "조선·금융",
+      "state": "비반도체 강세",
+      "detail": "HD한국조선해양 +2.6%, KB금융 +1.9%."
+    }
+  ]
+});

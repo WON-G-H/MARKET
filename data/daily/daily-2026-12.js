@@ -1493,3 +1493,163 @@ Object.assign(window.MARKET_LEDGER.dailyAddenda,{
     "conclusion": "코스피는 기관 수급과 반도체 수출에 힘입어 5,300선에 접근했다. 외국인 현물 매도와 DDR5 하락이 이어져 지수 반등에 수급·가격의 동반 회복은 아직 나타나지 않았다."
   }
 });
+
+window.MARKET_LEDGER.daily["2026-12"].push(...[
+  {
+    "date": "2026-12-22",
+    "month": "2026년 12월",
+    "createdAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "title": "코스피 -2.21% · 미 10년물 5%와 반도체 동반 약세",
+    "tags": [
+      "미 10년물",
+      "외국인",
+      "반도체 수출통제",
+      "생산자물가",
+      "운전자본"
+    ],
+    "lead": [
+      "코스피 5,173.41(-2.21%), 코스닥 744.27(-1.97%). 외국인이 코스피에서 1조 1,318억원을 팔면서 13거래일 연속 순매도했다. 삼성전자 -3.6%, SK하이닉스 -5.2%로 전날 반등을 반납했다.",
+      "미 10년물은 5.0135%로 올랐다. 미국 하원이 수출통제 패키지를 정규장 마감 뒤 331대 0으로 통과시켰고, 한국장 마감 기준 대통령 서명이 남았다."
+    ],
+    "report": [
+      {
+        "no": "02",
+        "title": "한국장 · 코스피 5,289.79 고점에서 5,173.41 마감",
+        "paragraphs": [
+          "<strong>코스피는 5,261.63에 출발해 5,289.79까지 올랐다가 5,152.49까지 밀렸다.</strong> 코스피 외국인 -1조 1,318억원, 기관 +63억원, 개인 +1조 44억원이었다. 코스닥 외국인 -1,493억원, 기관 -1,499억원, 개인 +3,168억원이었다. 코스피 상승 486개·하락 377개로 종목 수는 상승 우위였지만, 코스닥은 상승 578개·하락 1,069개였다. 원·달러는 서울 15:30 1,339.3원으로 6.9원 올랐다. <a href=\"https://www.investing.com/indices/kospi-historical-data\" target=\"_blank\" rel=\"noopener noreferrer\">코스피 일별 가격</a> · <a href=\"https://www.yna.co.kr/amp/view/AKR20261223136000002\" target=\"_blank\" rel=\"noopener noreferrer\">서울 환율</a> · 신한 마감 시황 1쪽",
+          "<strong>삼성전자 -3.6%, SK하이닉스 -5.2%, 삼성전기 -5.7%, SK스퀘어 -5.9%.</strong> 반도체·그룹 대형주가 낙폭을 키웠다. 기아 +3.7%, 현대차 +0.6%, HD현대중공업 +1.5%로 일부 자동차와 조선에 매수가 남았다. 코스닥에서는 소부장·배터리·로봇 약세 속 안랩 +3.8%, 쿠콘 +6.9%로 종목별 차이가 컸다. 신한 마감 시황 1쪽."
+        ]
+      },
+      {
+        "no": "03",
+        "title": "미국 21일 · 나스닥 +0.52%, SOX -0.67%",
+        "paragraphs": [
+          "<strong>S&P 500 +0.66%, 나스닥 종합 25,017.28(+0.52%), SOX 10,125.62(-0.67%).</strong> 알파벳 +2.72%와 아마존 +1.98%가 지수를 받쳤다. 마이크론 -0.79%, 코어위브 -1.17%였고 앤트로픽은 나스닥100 편입 첫날 4.24% 내렸다. 미 2년물 4.8582%(약 +4.7bp), 10년물 5.0135%(약 +3.8bp)로 단기물이 더 올랐다. VIX는 17.00, 브렌트 2월물은 90.61달러였다. <a href=\"https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">AP 정규장</a> · 미래에셋 22일 브리핑",
+          "<strong>미 하원이 정규장 마감 후 수출통제 현대화법을 331대 0으로 통과시켰다.</strong> 첨단 칩 수출 허가에 대한 의회 감독과 동맹국 장비 통제 공조가 포함됐다. 장중 SOX 하락에는 표결을 앞둔 규제 경계와 금리 상승이 겹쳤다. 한국 거래일에는 하원 표결 결과를 반영할 수 있었고, 개별 한국 기업의 중국 공장에는 허가와 적용 범위가 변수가 됐다. <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026\" target=\"_blank\" rel=\"noopener noreferrer\">미 하원 외교위 발표</a>"
+        ]
+      },
+      {
+        "no": "04",
+        "title": "한국 생산자물가 -0.4%, 국고채 수급 공백 17.9조원 추정",
+        "paragraphs": [
+          "<strong>11월 국내 PPI 129.27, 전월 대비 -0.4%·전년 동월 대비 +6.6%.</strong> 10월 전월비는 기존 -0.1%에서 보합으로 수정됐다. 11월 석탄·석유제품 -1.4%와 화학제품 -0.7%가 지수를 눌렀지만 산업용 도시가스는 +2.3%였다. 월간 생산비가 낮아져도 누적 원가와 가스 요금의 소비자물가 전가가 남았다. <a href=\"https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11068050&oldMenuNo=201150&programType=newsData&relate=Y\" target=\"_blank\" rel=\"noopener noreferrer\">한국은행 PPI</a> · <a href=\"https://www.news1.kr/economy/trend/6394064\" target=\"_blank\" rel=\"noopener noreferrer\">품목별 수치</a>",
+          "<strong>FI Comment는 2027년 국고채 순증 88.3조원 중 보험사·외국인 흡수분을 32.8조원(37%)으로 추정했다.</strong> 이 경우 다른 주체가 통상보다 17.9조원을 더 소화해야 한다. 보험사의 초장기물 수요는 평소의 56%로 가정했고 WGBI 편입에 따른 추가 매수 효과는 줄 것으로 봤다. 미래대응기금의 MMF는 20년 이상 채권을 직접 담을 수 없어 해당 만기의 부담이 남는다. 추정치는 실제 발행 배분과 기금 집행에 따라 달라진다. YIELD & SPREAD 22일 FI Comment."
+        ]
+      },
+      {
+        "no": "05",
+        "title": "대만 AI 공급망 · 영업이익 +54.7%, FCF 적자 9,869억 대만달러",
+        "paragraphs": [
+          "<strong>대만 중앙은행 표본 12곳은 1~3분기 매출이 51.0%, 영업이익이 54.7% 늘었다.</strong> 같은 기간 영업현금흐름은 +330억에서 -6,760억 대만달러로 돌아섰고, 설비투자는 1,937억에서 3,109억 대만달러로 늘었다. 잉여현금흐름 적자는 1,607억에서 9,869억 대만달러로 커졌다. GPU·메모리 선구매와 파운드리 생산능력 예약금이 현금 지출을 앞당겼다. 은행의 AI 관련 제조업 대출 잔액 증가율은 2025년 말 13.4%에서 10월 말 53.5%로 올랐다. 일부 고객 선급금은 출하 지연의 자금 부담을 줄일 수 있다. 표본은 서버 조립 8곳과 ASIC 설계 서비스 4곳이다. <a href=\"https://www.cbc.gov.tw/tw/dl-231274-ff51da96a9e446a2b75558c072272e6e.html#page=72\" target=\"_blank\" rel=\"noopener noreferrer\">대만 중앙은행 표 1·그림 6</a> · TNBfolio"
+        ]
+      }
+    ],
+    "watch": [
+      "23일 22:30 미국 11월 PCE·3분기 GDP 확정치. 월간 근원 물가가 둔화해도 서비스 물가가 버티면 단기금리 부담이 남는다.",
+      "반도체 추가 약세에도 상승 종목 수가 유지되면 대형주와 비반도체 수급의 격차가 이어질 수 있다."
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "month": "2026년 12월",
+    "createdAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "title": "코스피 5,223 반등 · 외국인 매도 지속, 밤 근원 PCE 3.4%",
+    "tags": [
+      "근원 PCE",
+      "엔비디아 AA-",
+      "원전",
+      "외국인",
+      "SOFR",
+      "BOJ"
+    ],
+    "lead": [
+      "코스피 5,223.44(+0.97%), 코스닥 740.53(-0.50%). 코스피는 장중 5,312.77까지 올랐지만 외국인이 매도로 돌아서며 상승폭을 줄였다. 기관이 코스피에서 9,590억원을 사들였다.",
+      "한국장 마감 뒤 공개된 11월 미국 PCE는 3.8%, 근원은 3.4%였다. 에너지 하락이 헤드라인을 낮췄지만 서비스 물가 압력은 커졌다. 3분기 실질 GDP 확정치는 연율 4.3%였다."
+    ],
+    "report": [
+      {
+        "no": "02",
+        "title": "한국장 · 기관 9,590억원 매수, 외국인 장중 매수 뒤 -27억원",
+        "paragraphs": [
+          "<strong>코스피 5,200.64 출발, 5,312.77 고점, 5,223.44 마감.</strong> 외국인이 오전에는 매수했지만 신한 마감표에서 외국인 -27억원, 기관 +9,590억원, 개인 -9,835억원이었다. 외국인 순매도는 14거래일째였으나 전날 1조 1,318억원보다 크게 줄었다. 코스닥은 외국인 -862억원·기관 -534억원·개인 +1,292억원이었다. 상승·하락 종목은 코스피 682·190개, 코스닥 788·866개였다. 서울 15:30 원·달러는 1,338.9원(-0.4원)이었다. <a href=\"https://www.investing.com/indices/kospi-historical-data\" target=\"_blank\" rel=\"noopener noreferrer\">코스피 일별 가격</a> · <a href=\"https://www.yna.co.kr/amp/view/AKR20261223136000002\" target=\"_blank\" rel=\"noopener noreferrer\">환율·외국인 마감</a> · 신한 마감 시황 1쪽",
+          "<strong>두산에너빌리티 +7.7%, 한전기술 +10.2%, HD한국조선해양 +2.6%.</strong> EU 집행위가 체코 두코바니 신규 원전 2기, 합계 1,900MW 이상에 대한 정부 지원을 승인했다. 삼성전자 +1.1%, SK하이닉스 -0.4%로 대형 반도체의 반등은 엇갈렸다. 신한 집계로 두 종목의 코스피 시총 비중은 6월 말 58.9%에서 45.7%로 낮아졌다. 원전과 산업재가 지수를 받쳤지만 코스닥은 하락했다. <a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891\" target=\"_blank\" rel=\"noopener noreferrer\">EU 보조금 승인</a> · 신한 마감 시황 1쪽"
+        ]
+      },
+      {
+        "no": "03",
+        "title": "미국 22일 · SOX -4.57%, 엔비디아 AA에서 AA-",
+        "paragraphs": [
+          "<strong>S&P 500 7,318.07(-0.42%), 나스닥 종합 -1.08%, SOX 9,662.64(-4.57%).</strong> 엔비디아 -4.6%, AMD -5.80%, 마이크론 -3.26%, 샌디스크 -6.00%로 하락이 칩과 메모리 전반으로 번졌다. SAVE 브리핑 기준 미 10년물은 5.02% 부근이었다. 12월 콘퍼런스보드 소비자신뢰는 103.3에서 92.2로 내려왔고 일자리가 풍부하다는 응답은 30.1%에서 26.3%로 줄었다. <a href=\"https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304\" target=\"_blank\" rel=\"noopener noreferrer\">AP 22일 정규장</a> · <a href=\"https://apnews.com/article/e581fc0c4543d232c2475d5ab2a6a493\" target=\"_blank\" rel=\"noopener noreferrer\">미 소비자신뢰</a> · 23일 SAVE 3쪽",
+          "<strong>S&P가 엔비디아 장기 발행자 등급을 AA에서 AA-로 내리고 전망을 부정적으로 제시했다.</strong> 경영진 감독·내부통제 취약점과 진행 중인 수출 관련 조사가 신용 판단에 반영됐다. S&P는 경쟁력과 재무 기반을 여전히 높게 평가했다. 양원 가결 뒤 대통령 서명과 세부 집행이 남아 있었고, 신용등급 하락은 신규 차입 조건과 고객 금융 지원에 영향을 줄 수 있다. <a href=\"https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945\" target=\"_blank\" rel=\"noopener noreferrer\">S&P 등급 결정</a> · <a href=\"https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026\" target=\"_blank\" rel=\"noopener noreferrer\">미 하원 발표</a>"
+        ]
+      },
+      {
+        "no": "04",
+        "title": "22:30 KST 미국 지표 · 헤드라인 3.8%, 근원 3.4%",
+        "paragraphs": [
+          "<strong>11월 PCE 전월비 +0.1%·전년비 +3.8%, 근원 전월비 +0.2%·전년비 +3.4%.</strong> BEA가 10월 전년비 헤드라인을 3.8%에서 3.9%로 높였다. 11월에는 에너지 하락으로 헤드라인이 낮아졌지만 근원 전년비는 3.3%에서 높아졌다. 명목 소비는 전월비 0.4% 늘고 저축률은 4.2%였다. 3분기 실질 GDP 전분기 대비 연율 4.3%는 2차 추정과 같았다. 두 지표 모두 한국장 마감 뒤 발표됐다. <a href=\"https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">BEA 11월 소득·소비</a> · <a href=\"https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">BEA GDP 3차 추정</a>",
+          "<strong>YIELD & SPREAD 세부 계산에서 에너지는 전월비 -4.65%, 서비스는 전년비 +3.74%였다.</strong> 주거·에너지 제외 서비스는 3.73%에서 3.84%로 올랐고 최근 3개월 연율은 4.45%였다. 전기요금은 전월비 +0.72%였다. 유가가 헤드라인을 낮춰도 서비스가 버티면 연준이 물가 둔화를 확신할 근거는 약하다. 서비스·슈퍼코어는 YIELD & SPREAD 집계 기준."
+        ]
+      },
+      {
+        "no": "05",
+        "title": "단기자금 · SOFR 4.17%, BOJ 10월 동결 기록",
+        "paragraphs": [
+          "<strong>미국 21일 SOFR 4.17%, IORB 4.15% 대비 +2bp.</strong> 15일 +5bp보다는 좁아졌지만 세금 납부 뒤 5거래일 연속 IORB를 웃돌았다. TGA는 15일 9,357억달러에서 18일 9,017억달러로 내렸다가 21일 9,162억달러로 반등했다. 16일 수요일 준비금은 약 2.9195조달러였다. 21일 기준 상위 1% SOFR 거래금리는 4.24%로 SRF 금리 4.25% 아래였다. 18일 SRF 사용 10억달러를 제외하면 이용은 미미했다. 세금 납부기보다 압력은 낮아졌고, 연말 결제 때 스프레드와 SRF 사용이 함께 뛰면 자금 사정은 달라질 수 있다. <a href=\"https://www.newyorkfed.org/markets/reference-rates/sofr\" target=\"_blank\" rel=\"noopener noreferrer\">뉴욕 연은 SOFR</a> · <a href=\"https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20261221.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">미 재무부 일일 잔액</a> · <a href=\"https://www.federalreserve.gov/releases/h41/20261217/\" target=\"_blank\" rel=\"noopener noreferrer\">연준 준비금</a> · YIELD & SPREAD",
+          "<strong>BOJ가 23일 공개한 10월 회의에서 1.25% 동결이 다수 의견이었다.</strong> 다카타 위원은 1.50%를 주장했고, 다수 위원은 기조 물가가 2% 부근이고 금융여건이 완화적이라고 봤다. 12월 회의에서 이미 1.50%로 인상했으므로 문서는 추가 인상의 속도와 중립금리의 불확실성을 보여주는 당시 기록이다. <a href=\"https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">BOJ 10월 회의 의사록</a>"
+        ]
+      },
+      {
+        "no": "06",
+        "title": "한국 이익 전망 · 신한의 2027년 장부가 +30% 가정",
+        "paragraphs": [
+          "<strong>신한은 코스피 주당순자산 증가율을 2026년 27.9%, 2027년 30.4%로 전망했다.</strong> 2005~2025년 평균 6.9%를 크게 웃돈다. 배당·자사주 취득 등 자본 변동을 고정하고 내년 순이익을 전망보다 20% 낮추면 연말 자기자본은 23% 늘어난다는 시나리오다. 2006~2025년 EPS는 연초 전망을 평균 24.5% 밑돌았고 BPS는 1.0% 밑돌았다. 당기 전망 오차가 누적 장부가에 미치는 영향은 작을 수 있지만, 반도체의 수익률과 이익 지속성이 떨어지면 시장이 지불하는 PBR도 낮아질 수 있다. 신한 국내 주식전략 1~2쪽."
+        ]
+      }
+    ],
+    "watch": [
+      "근원 서비스 물가가 높은 동안 미국 2년물과 AI 신용 스프레드가 같이 오르면 차환 의존주에 부담이 커진다.",
+      "연말에는 SOFR–IORB가 납세일의 +5bp를 다시 넘는지와 SRF 사용이 늘어나는지가 단기자금 압력을 가른다."
+    ]
+  }
+]);
+Object.assign(window.MARKET_LEDGER.dailyAddenda,{
+  "2026-12-22": {
+    "changes": {
+      "maintained": [
+        "코스피 외국인 현물 순매도가 13거래일째 이어졌다."
+      ],
+      "new": [
+        "미 하원 가결과 미 10년물 5% 재진입 이후 코스피에서 삼성전자와 SK하이닉스가 동반 하락했다.",
+        "국내 PPI는 월간 하락 전환했다."
+      ]
+    },
+    "assessment": [
+      "코스피 종목 수는 상승 우위였지만 시총이 큰 반도체가 지수의 하락을 키웠다. 코스닥에서는 외국인·기관 동반 매도와 하락 종목 우위가 겹쳤다."
+    ],
+    "implications": [
+      "대만 공급사의 자금 소요가 매출보다 빠르게 늘었다. 선매입이 장기화하면 수주가 늘어도 자금 비용과 회수 기간이 손익을 깎을 수 있다."
+    ],
+    "conclusion": "20일선 부근에서 지수가 멈췄지만 반도체와 외국인 현물 매도가 흔들렸다. 업종별 반등과 지수 차원의 수급 개선에는 온도 차가 컸다."
+  },
+  "2026-12-23": {
+    "changes": {
+      "maintained": [
+        "외국인 현물은 14거래일째 순매도였고 미국 10년물은 5% 부근이었다."
+      ],
+      "new": [
+        "기관 코스피 순매수가 63억원에서 9,590억원으로 늘었고 원전·산업재가 강했다.",
+        "미 11월 근원 PCE 연간 상승률은 3.4%로 다시 높아졌다."
+      ]
+    },
+    "assessment": [
+      "국내는 산업재와 기관 매수가 반등을 이끌었다. 미국은 수출 규제와 엔비디아 신용 하향이 반도체를 압박했고, 한국장 이후 나온 근원 서비스 물가는 금리 하락을 제약했다."
+    ],
+    "implications": [
+      "수출 허가의 실제 적용 범위와 조달 조건이 공급망 이익의 경로를 바꾼다. 원전 지원 승인 이후 장비 수주와 공사 진도에 따라 매출 인식 시점도 달라진다."
+    ],
+    "conclusion": "코스피는 5,200선을 회복했다. 외국인 마감 순매도와 코스닥 하락이 이어진 만큼 매수세의 확산은 코스피 상승 종목에서 먼저 나타났다."
+  }
+});

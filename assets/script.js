@@ -188,9 +188,9 @@ function macroTraderDetail(id){
    ${entry.points.map(point=>`<h3>${esc(point.title)}</h3><p>${esc(point.text)}</p>`).join('')}
   </div></section>
   <section class="paper-section"><div><h2>해석할 때 볼 점</h2><p>${esc(entry.limits)}</p></div></section>
-  <section class="paper-section"><div><h2>${pdf?'PDF 원문':'텔레그램 원문'}</h2>
+  <section class="paper-section"><div><h2>${pdf?'PDF 원문':entry.excerpt?'텔레그램 발췌':'텔레그램 원문'}</h2>
    ${pdf?`<p><a class="text-link" href="${esc(pdf)}" target="_blank" rel="noopener noreferrer">원본 PDF 열기 ↗</a></p>`:''}<details class="mt-original">
-   <summary>${pdf?'검색용 텍스트 펼치기':'전문 펼치기'}</summary><div><h3>${esc(entry.originalTitle)}</h3>${raw}<p class="mt-metadata">• ${esc(entry.source)}.</p></div>
+   <summary>${pdf?'검색용 텍스트 펼치기':entry.excerpt?'발췌문 펼치기':'전문 펼치기'}</summary><div><h3>${esc(entry.originalTitle)}</h3>${raw}<p class="mt-metadata">• ${esc(entry.source)}.</p></div>
   </details></div></section>
  </article>`;
 }
