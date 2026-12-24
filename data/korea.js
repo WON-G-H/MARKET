@@ -2296,3 +2296,47 @@ Object.assign(window.MARKET_LEDGER.korea.current,{
     }
   ]
 });
+
+Object.assign(window.MARKET_LEDGER.korea,{
+  "asOf": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "verificationNote": "신한 24일 정규장 마감표 · 원·달러 서울 15:30"
+});
+Object.assign(window.MARKET_LEDGER.korea.current,{
+  "asOf": "2026-12-24",
+  "narrative": "코스피 <strong>5,246.43(+0.44%)</strong>, 코스닥 <strong>737.23(-0.45%)</strong>. 코스피는 5,293.32에 열고 상승폭을 줄였다. 368개가 오르고 490개가 내렸다. 거래대금은 10.4조원, 원·달러는 <strong>1,335.4원(-3.5원)</strong>이었다.",
+  "flows": [
+    {
+      "actor": "외국인",
+      "focus": "코스피 순매도 확대",
+      "reading": "코스피 -4,075억원 · 코스닥 +344억원."
+    },
+    {
+      "actor": "기관",
+      "focus": "코스피 1.54조원 순매수",
+      "reading": "코스피 +1조 5,424억원 · 코스닥 -507억원."
+    },
+    {
+      "actor": "개인",
+      "focus": "코스닥 순매수",
+      "reading": "코스피 -1조 1,799억원 · 코스닥 +589억원."
+    }
+  ],
+  "sectors": [
+    {
+      "name": "자동차·로봇",
+      "state": "CES 공개 기대",
+      "detail": "현대차 +3.2%, 현대모비스 +3.6%, 현대오토에버 +9.2%, 레인보우로보틱스 +2.1%. 현대차그룹이 Atlas·로보택시 티저를 공개했다."
+    },
+    {
+      "name": "반도체",
+      "state": "삼성전자 상대 강세",
+      "detail": "삼성전자 +1.6%, SK하이닉스 +0.1%. 미국 SOX는 전일 1.75% 올랐다."
+    },
+    {
+      "name": "IT 서비스·전기전자",
+      "state": "LG그룹 강세",
+      "detail": "LG전자 +5.5%, LG CNS +7.1%. 원전·조선에는 최근 상승 이후 매물이 나왔다."
+    }
+  ]
+});

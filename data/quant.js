@@ -2,7 +2,7 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.quant={
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-24",
   "seriesId": "shinhan-korea-sector-valuation-chartbook",
   "title": "섹터 밸류에이션 Z-Score",
   "sectors": [
@@ -274,6 +274,50 @@ window.MARKET_LEDGER.quant={
       "sourceImage": "data/quant/sources/2026-12-18-p19.png",
       "sourceUrl": "",
       "reviewedAt": "2026-12-18",
+      "seriesId": "shinhan-korea-sector-valuation-chartbook"
+    },
+    {
+      "id": "shinhan-sector-z-2026-12-24",
+      "publishedAt": "2026-12-24",
+      "observedAt": null,
+      "title": "신한 Weekly Insight · Chartbook 국내 주식시장",
+      "publisher": "신한투자증권 / 에프앤가이드",
+      "page": 19,
+      "sha256": "c611776121f47c69718473b16ad6c42fa303ad33f818dd444d1c339d600dc31f",
+      "method": "vector-chart-reading",
+      "precision": 1,
+      "dateBasis": "보고서 발행일 · 차트의 별도 관측일 미표기",
+      "lookback": null,
+      "values": {
+        "per": {
+          "energy": -0.8,
+          "materials": 0.8,
+          "industrials": 0.2,
+          "consumer-discretionary": -0.3,
+          "consumer-staples": -1.0,
+          "healthcare": -1.4,
+          "financials": 1.0,
+          "it": -1.7,
+          "communication": -1.0,
+          "utilities": 0.1
+        },
+        "pbr": {
+          "energy": -1.1,
+          "materials": -0.9,
+          "industrials": 0.6,
+          "consumer-discretionary": -0.7,
+          "consumer-staples": -0.1,
+          "healthcare": -1.2,
+          "financials": 0.7,
+          "it": -0.8,
+          "communication": -1.1,
+          "utilities": 0.1
+        }
+      },
+      "sourceFile": "bbs_1798097220486.pdf",
+      "sourceImage": "data/quant/sources/2026-12-24-p19.png",
+      "sourceUrl": "",
+      "reviewedAt": "2026-12-24",
       "seriesId": "shinhan-korea-sector-valuation-chartbook"
     }
   ]

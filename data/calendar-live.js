@@ -1,7 +1,7 @@
 window.MARKET_LEDGER=window.MARKET_LEDGER||{};
 window.MARKET_LEDGER.calendarLive={
-  "checkedAt": "2026-12-23T14:41:01.027132+00:00",
-  "today": "2026-12-23",
+  "checkedAt": "2026-12-24T14:21:11.213871+00:00",
+  "today": "2026-12-24",
   "status": "partial",
   "sources": {
     "bea": {
@@ -15,7 +15,7 @@ window.MARKET_LEDGER.calendarLive={
     },
     "fed": {
       "status": "success",
-      "sha256": "9a567b26015b81189a418bd6b0f9a9d700ce19e6ce0e8dad689a9e21be0d5e7d",
+      "sha256": "6f42897265c3701e1f6ac8d864a5718a10c457833f600490e9889ff42ec92ccc",
       "events": 3
     },
     "te": {

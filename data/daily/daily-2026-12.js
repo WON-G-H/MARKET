@@ -1653,3 +1653,89 @@ Object.assign(window.MARKET_LEDGER.dailyAddenda,{
     "conclusion": "코스피는 5,200선을 회복했다. 외국인 마감 순매도와 코스닥 하락이 이어진 만큼 매수세의 확산은 코스피 상승 종목에서 먼저 나타났다."
   }
 });
+
+window.MARKET_LEDGER.daily["2026-12"].push({
+  "date": "2026-12-24",
+  "createdAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "month": "2026년 12월",
+  "title": "코스피 5,246 · 기관 1.54조원 매수, 무역휴전 6개월 연장",
+  "tags": [
+    "미·중 통상",
+    "외국인",
+    "피지컬 AI",
+    "미 10년물",
+    "미래대응기금",
+    "우에다"
+  ],
+  "lead": [
+    "코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%). 코스피는 1.34% 높게 출발했지만 외국인 4,075억원 순매도와 하락 종목 우위 속에 상승폭을 줄였다. 기관은 1조 5,424억원을 사들였다.",
+    "미·중은 무역휴전을 2027년 7월 10일까지 연장했다. 미국 23일 SOX는 1.75%, 엔비디아는 4.36% 올랐지만 미 10년물은 5.02% 부근에 머물렀다."
+  ],
+  "report": [
+    {
+      "no": "02",
+      "title": "한국 마감 · 5,297.60 고점에서 5,246.43 종가",
+      "paragraphs": [
+        "<strong>코스피 5,293.32 출발, 고점 5,297.60, 저점 5,230.48.</strong> 신한 마감표에서 코스피는 기관 +1조 5,424억원, 외국인 -4,075억원, 개인 -1조 1,799억원이었다. 코스닥은 외국인 +344억원, 기관 -507억원, 개인 +589억원이었다. 상승·하락 종목은 코스피 368·490개, 코스닥 728·919개였다. 신한 집계 코스피 거래대금은 10.4조원으로 연중 최저였다. 서울 15:30 원·달러는 1,335.4원(-3.5원)이었다. <a href=\"https://www.investing.com/indices/kospi-historical-data\" target=\"_blank\" rel=\"noopener noreferrer\">코스피 시·고·저·종가</a> · <a href=\"https://files.newsis.com/view/NISX20261224_0003923363\" target=\"_blank\" rel=\"noopener noreferrer\">서울 마감·환율</a> · 신한 마감 시황 1쪽",
+        "<strong>삼성전자 +1.6%, SK하이닉스 +0.1%, 현대차 +3.2%, 현대오토에버 +9.2%.</strong> 미국 반도체 반등에도 국내 대형주 상승률은 엇갈렸다. 현대차그룹은 CES 공개를 앞두고 Atlas와 아이오닉 5 로보택시가 등장하는 영상을 내놨다. 현대모비스 +3.6%, LG전자 +5.5%, LG CNS +7.1%, 레인보우로보틱스 +2.1%로 관련주가 올랐다. 원전·조선에는 최근 강세 이후 매물이 나왔다. <a href=\"https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327\" target=\"_blank\" rel=\"noopener noreferrer\">현대차그룹 발표</a> · 신한 마감 시황 1쪽"
+      ]
+    },
+    {
+      "no": "03",
+      "title": "미국 23일 · SOX +1.75%, 미 10년물 5.02%",
+      "paragraphs": [
+        "<strong>S&P 500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), 다우 50,106.46(+0.65%).</strong> S&P 500의 11개 업종이 모두 올랐고 IT +1.35%, 산업재 +1.31%였다. SOX +1.75%, 엔비디아 +4.36%, 브로드컴 +2.75%였지만 마이크론은 0.37% 내렸다. 미래에셋 집계 VIX는 15.68, 달러인덱스는 106.332였다. WTI는 약 3.5% 내린 81.29달러였고 10년물은 5.02% 부근을 유지했다. <a href=\"https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd\" target=\"_blank\" rel=\"noopener noreferrer\">AP 정규장</a> · 미래에셋 24일 브리핑",
+        "<strong>11월 PCE 전년비 +3.8%, 근원 +3.4%, 실질 소비 전월비 +0.3%.</strong> 3분기 GDP 확정치는 전분기 대비 연율 4.3%였고 애틀랜타 연은의 4분기 GDPNow는 23일 기준 0.8%였다. 소비가 늘고 근원 물가가 높은 가운데 당분기 성장 추정은 낮아졌다. GDPNow는 남은 월별 지표에 따라 바뀐다. <a href=\"https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">BEA 소비·물가</a> · <a href=\"https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">BEA GDP</a> · <a href=\"https://www.atlantafed.org/data/research-data\" target=\"_blank\" rel=\"noopener noreferrer\">애틀랜타 연은 GDPNow</a>"
+      ]
+    },
+    {
+      "no": "04",
+      "title": "통상 · 휴전은 7월 10일까지, 칩 법안은 대통령 결정 대기",
+      "paragraphs": [
+        "<strong>미·중은 2027년 1월 10일 만료 예정이던 무역휴전을 7월 10일까지 연장했다.</strong> 미국은 23일 현지시간에 발표했고 중국 상무부는 24일 연장을 공식 확인했다. 관세 재인상 위험이 6개월 뒤로 밀렸고, 21일 양원을 통과한 첨단 칩 규제는 별도 절차를 밟는다. 트럼프는 법안의 파장을 우려했으며 한국장 마감까지 서명·거부권 행사는 확인되지 않았다. 미국 반도체의 반발 매수와 한국 시초가 반등 뒤 국내 외국인 매도는 이어졌다. <a href=\"https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html\" target=\"_blank\" rel=\"noopener noreferrer\">중국 상무부</a> · <a href=\"https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061\" target=\"_blank\" rel=\"noopener noreferrer\">AP 양국 발표</a> · <a href=\"https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters 법안 상태</a>",
+        "<strong>미 에너지부도 외국산 대규모 전력망 장비 거래 심사안을 냈다.</strong> 변압기 등 대상 장비의 조달 심사가 늘 수 있다는 내용으로 아직 제안 단계다. 최종 규칙의 대상과 심사 기간에 따라 미국 전력망 프로젝트의 납기와 공급사별 수주가 달라질 수 있다. <a href=\"https://www.energy.gov/sites/default/files/2026-12/Securing_the_US_Bulk-Power_System.pdf#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">미 에너지부 제안서</a>"
+      ]
+    },
+    {
+      "no": "05",
+      "title": "국내 금리 · 3년물 3.456%, 기금 수요는 크레딧에 집중될 가능성",
+      "paragraphs": [
+        "<strong>국고 3년 3.456%(-0.7bp), 5년 3.543%(-1.4bp).</strong> 12월 소비자심리지수는 102.0으로 전월 대비 1.1p 낮아졌다. 연기금투자풀의 미래대응기금 위탁 운용은 23일 시작됐다. 연내 전입 예정액은 39.4조원이고, 운용지침상 채권 61.9%·목표 수익률 연 4.2%다. 정부는 세부 매수 종목과 시점을 공개하지 않았다. <a href=\"https://news.einfomax.co.kr/news/articleView.html?idxno=4451291\" target=\"_blank\" rel=\"noopener noreferrer\">채권 마감</a> · <a href=\"https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11068078&programType=newsData&relate=Y\" target=\"_blank\" rel=\"noopener noreferrer\">한국은행 CCSI</a> · <a href=\"https://www.korea.kr/news/policyNewsView.do?newsId=148978317\" target=\"_blank\" rel=\"noopener noreferrer\">운용지침</a> · <a href=\"https://www.yna.co.kr/amp/view/AKR20261223088000002\" target=\"_blank\" rel=\"noopener noreferrer\">위탁 운용 개시</a>",
+        "<strong>신한은 2027년 여유자금 129.2조원과 국내채권 배분 50~60%를 바탕으로 연간 신규 크레딧 수요 30조원 이상을 추정했다.</strong> 국내채권의 절반가량을 크레딧에 배분한다는 가정이다. 초기 운용이 MMF·레포 및 3년 이하 크레딧에 집중하면 AA급 회사채와 여전채 수급에 유리하고, 20년 이상 국고채에는 직접 수요가 제한된다. 실제 효과는 만기별 집행과 순발행 증가에 달렸다. 신한 국내크레딧 24일 1~2쪽."
+      ]
+    },
+    {
+      "no": "06",
+      "title": "BOJ · 단기 AI 수요발 물가, 중장기 생산성발 공급 확대",
+      "paragraphs": [
+        "<strong>우에다는 경제·물가·금융 여건에 맞춘 추가 인상 방침을 유지했다.</strong> 단기에는 AI 투자로 메모리·구리 수요가 늘고 엔화 약세가 겹쳐 기업 간 가격 상승이 PC·태블릿 가격까지 전해졌다고 설명했다. 중장기에는 업무 재편과 인력 재배치가 생산성을 높이면 공급 여력이 늘고 물가 압력이 낮아질 수 있다고 봤다. 데이터센터 회사채와 AI 기업 간 투자·구매가 얽힌 만큼 매출 증가가 수익과 현금으로 이어지지 않으면 자산가격 조정이 금융시스템으로 번질 수 있다고 지적했다. <a href=\"https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">BOJ 우에다 연설</a> · YIELD & SPREAD",
+        "<strong>Counterpoint는 로봇·드론·차량을 합친 피지컬 AI 기기 출하량을 2025년 280만대에서 2035년 3,500만대 이상으로 전망했다.</strong> CES의 시연이 양산과 장기 부품 수주로 이어지는지는 액추에이터 비용, 가동 시간, 신뢰성과 생산 규모에 달렸다. 전망의 모집단에는 휴머노이드 이외 기기가 포함된다. <a href=\"https://counterpointresearch.com/en/insights/key-trends-and-expectations-from-ces-2027\" target=\"_blank\" rel=\"noopener noreferrer\">Counterpoint CES 전망</a> · TNBfolio"
+      ]
+    }
+  ],
+  "watch": [
+    "미국 24일 주식 정규장은 한국시간 25일 03:00에 조기 종료한다. 한국과 미국은 25일 성탄절 휴장이다. <a href=\"https://www.nyse.com/trade/hours-calendars\" target=\"_blank\" rel=\"noopener noreferrer\">NYSE 일정</a>",
+    "미국 칩 규제의 대통령 결정과 실제 허가 범위에 따라 휴전 연장의 안도 효과가 반도체 주문에도 이어질지가 갈린다."
+  ]
+});
+Object.assign(window.MARKET_LEDGER.dailyAddenda,{
+  "2026-12-24": {
+    "changes": {
+      "maintained": [
+        "미 10년물은 5% 부근이었고 코스닥은 이틀째 내렸다."
+      ],
+      "new": [
+        "미·중 휴전 만료가 2027년 7월 10일로 연장됐다.",
+        "코스피 기관 순매수는 9,590억원에서 1조 5,424억원으로 늘었고, 외국인 순매도는 27억원에서 4,075억원으로 커졌다."
+      ]
+    },
+    "assessment": [
+      "관세 재인상 우려가 줄고 미국 반도체의 낙폭도 일부 되돌렸지만 국내 코스피 상승 종목은 하락 종목보다 적었다. 10.4조원에 그친 거래대금과 외국인 순매도가 지수 상승폭을 제한했다."
+    ],
+    "implications": [
+      "미래대응기금의 운용 개시로 단기 우량 크레딧 수요가 늘 여지가 생겼다. 장기 국고채의 수급은 만기별 발행과 보험·외국인 매수에 계속 민감하다."
+    ],
+    "conclusion": "코스피는 5,200선 위를 지켰다. 미국 반도체 반등과 무역휴전 연장이 안도 재료였고, 거래 감소와 매수 주체의 편중은 연말 반등의 폭을 좁혔다."
+  }
+});

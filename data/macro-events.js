@@ -10099,3 +10099,141 @@ window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-21";
   event.updatedAt = event.casebook.editedAt = "2026-12-23";
 })();
 window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-23";
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-11-12-nvidia-ceo-transition");
+  event.sources.push(...[
+  {
+    "id": "dec24-mofcom",
+    "title": "미·중 통상 조치 연장",
+    "publisher": "중국 상무부",
+    "publishedAt": "2026-12-24",
+    "observedAt": "2027년 1월 10일에서 7월 10일까지",
+    "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+    "verification": "중국 상무부 공식 발표"
+  },
+  {
+    "id": "dec24-veto-status",
+    "title": "미 대통령의 서명 관련 발언",
+    "publisher": "Reuters",
+    "publishedAt": "2026-12-22",
+    "observedAt": "양원 가결 뒤 발언",
+    "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+    "verification": "서명·거부권 행사와 발언 구분"
+  },
+  {
+    "id": "dec24-us-close",
+    "title": "미국 23일 정규장",
+    "publisher": "Associated Press",
+    "publishedAt": "2026-12-23",
+    "observedAt": "미국 23일 마감",
+    "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+    "verification": "정규장 지수 · 종목·SOX는 미래에셋 및 SAVE 집계"
+  }
+]);
+  const section = {
+  "title": "12월 24일 후속 · 휴전 6개월 연장, 엔비디아 4.36% 반등",
+  "paragraphs": [
+    "미·중은 2027년 1월 10일이던 무역휴전 만료일을 7월 10일로 연장했다. 미국의 23일 발표 뒤 중국 상무부가 24일 확인했다. 양원에서 가결한 첨단 반도체 수출통제 법안은 대통령 결정 대기 상태였다. 트럼프가 법안의 무역 파장을 우려했지만 한국 24일 마감까지 거부권 행사나 서명은 확인되지 않았다.",
+    "미국 23일 엔비디아 +4.36%, 브로드컴 +2.75%, SOX +1.75%, 마이크론 -0.37%였다. 한국 24일 삼성전자 +1.6%, SK하이닉스 +0.1%로 반응의 강도가 달랐다. 신용등급 하향 다음 날 주가는 반등했지만 조달 비용과 출하에 영향을 주는 조건은 실제 상환·보증 부담과 수출 허가에 달렸다."
+  ],
+  "sourceIds": [
+    "dec24-mofcom",
+    "dec24-veto-status",
+    "dec24-us-close"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-24",...section});
+  event.timeline.push({at:"2026-12-24",session:"미국 23일 정규장·휴전 발표, 한국 24일",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-24";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-09-december-fed-dot-plot");
+  event.sources.push(...[
+  {
+    "id": "dec24-fed-us-close",
+    "title": "미국 23일 시장 반응",
+    "publisher": "Associated Press",
+    "publishedAt": "2026-12-23",
+    "observedAt": "미국 23일 마감",
+    "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+    "verification": "정규장 지수 · 금리 및 SOX는 당일 브리핑 대조"
+  },
+  {
+    "id": "dec24-gdpnow",
+    "title": "4분기 GDPNow 0.8%",
+    "publisher": "애틀랜타 연은",
+    "publishedAt": "2026-12-23",
+    "observedAt": "2026년 4분기 모형 추정",
+    "url": "https://www.atlantafed.org/data/research-data",
+    "verification": "12월 23일 모형 추정치"
+  }
+]);
+  const section = {
+  "title": "12월 24일 후속 · PCE 뒤 미 10년물 5.02%, S&P 500 +0.82%",
+  "paragraphs": [
+    "미 11월 헤드라인 PCE는 전년비 3.8%였고 근원은 3.4%였다. 실질 소비는 전월 대비 0.3% 늘었다. 미국 23일 정규장에 S&P 500은 0.82%, SOX는 1.75% 올랐고 10년물은 전장과 비슷한 5.02% 부근이었다. 무역휴전과 유가 하락이 겹쳐 당일 가격만으로 PCE의 독립 효과를 분리하기 어렵다.",
+    "같은 날 발표된 3분기 GDP 확정치는 연율 4.3%였고 애틀랜타 연은의 4분기 모형 추정은 0.8%였다. 분기 성장 추정이 낮아진 상황에서 11월 소비와 근원 물가는 긴축 경계를 남겼다."
+  ],
+  "sourceIds": [
+    "dec24-fed-us-close",
+    "dec24-gdpnow"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-24",...section});
+  event.timeline.push({at:"2026-12-24",session:"미국 23일 PCE·GDP 및 정규장, 한국 24일",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-24";
+})();
+
+(() => {
+  const event = window.MARKET_LEDGER.macroEvents.events.find(item => item.id === "2026-12-08-korea-ktb-tenor-supply");
+  event.sources.push(...[
+  {
+    "id": "dec24-fund-mandate",
+    "title": "미래대응기금 출범·자산운용지침",
+    "publisher": "기획예산처·정책브리핑",
+    "publishedAt": "2026-12-17",
+    "observedAt": "12월 17일 지침",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978317",
+    "verification": "전입액·목표 배분"
+  },
+  {
+    "id": "dec24-fund-start",
+    "title": "미래대응기금 위탁 운용 개시",
+    "publisher": "연합뉴스",
+    "publishedAt": "2026-12-23",
+    "observedAt": "한국 23일",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261223088000002",
+    "verification": "운용 개시 · 세부 매수 비공개"
+  },
+  {
+    "id": "dec24-ktb-close",
+    "title": "국고채 24일 최종호가수익률",
+    "publisher": "연합인포맥스",
+    "publishedAt": "2026-12-24",
+    "observedAt": "한국 24일 마감",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451291",
+    "verification": "금투협 만기별 최종호가"
+  }
+]);
+  const section = {
+  "title": "12월 24일 후속 · 미래대응기금 위탁 개시와 중단기 수급",
+  "paragraphs": [
+    "미래대응기금 여유자금 위탁 운용이 23일 시작됐다. 연내 전입 예정액 39.4조원에 채권 61.9%·운용 목표 연 4.2% 지침을 적용한다. 24일 국고채 3년 3.456%(-0.7bp), 5년 3.543%(-1.4bp)였다. 시장은 기금과 외국인 수급을 강세 배경으로 꼽았으며 거래별 기금 집행 내역은 미공개였다.",
+    "신한은 국내채권의 절반가량을 크레딧에 배분할 경우 2027년 신규 수요가 30조원을 넘는다고 추정했다. 초기 MMF·레포와 3년 이하 중심 집행이 장기 발행 부담을 직접 해소하긴 어렵다. 20년 이상 국고채의 수급은 실제 발행 물량과 보험사·외국인의 소화 여력에 달렸다."
+  ],
+  "sourceIds": [
+    "dec24-fund-mandate",
+    "dec24-fund-start",
+    "dec24-ktb-close"
+  ]
+};
+  event.casebook.sections.push(section);
+  event.updates.push({date:"2026-12-24",...section});
+  event.timeline.push({at:"2026-12-24",session:"한국 23일 위탁 시작·24일 채권 마감",...section});
+  event.updatedAt = event.casebook.editedAt = "2026-12-24";
+})();
+window.MARKET_LEDGER.macroEvents.updatedAt = "2026-12-24";
